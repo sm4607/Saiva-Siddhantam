@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>தானே தோன்றித் தானே அழியுமா? — பாடல் 27</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --bg-deep:#f3ede3; --surface:#fffdf9;
+  --ink:#2b2622; --ink-soft:#5c534a; --dim:#8a7f73;
+  --line:rgba(43,38,34,.13); --line-strong:rgba(43,38,34,.28);
+  --author:#b4441f; --author-dim:#f6e6de;
+  --book:#a9761a; --book-dim:#f7eed9;
+  --guru:#1b5a68; --guru-dim:#e0ecef;
+  --sage:#4f6b1e; --sage-dim:#eaf0dd;
+  --plum:#6b3f5e; --plum-dim:#f0e6ee;
+  --font-body:'Noto Sans Tamil','Latha',system-ui,sans-serif;
+  --font-head:'Noto Serif Tamil','Noto Sans Tamil',serif;
+  --font-mono:'IBM Plex Mono','Noto Sans Tamil',monospace;
+  --maxw:1040px; --radius:10px;
+  --shadow:0 1px 2px rgba(43,38,34,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 8% -6%,var(--bg-deep),transparent 70%);
+  background-repeat:no-repeat;background-attachment:fixed}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.32;font-weight:600}
+h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.62rem)}
+h3{font-size:1.1rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+a{color:var(--author);text-decoration:none}
+a:hover{text-decoration:underline}
+small{font-size:.86em;color:var(--dim)}
+.site-head{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;
+  background:rgba(250,247,242,.94);backdrop-filter:blur(10px)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:600;font-size:.98rem;color:var(--ink);margin-right:auto}
+.site-head nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-head nav a{color:var(--dim);font-size:.87rem;padding:.22rem .5rem;border-radius:6px}
+.site-head nav a:hover{color:var(--ink);background:var(--bg-deep);text-decoration:none}
+.site-head nav a.here{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.hero{padding:clamp(2rem,4.6vw,3.2rem) 0 1rem;max-width:800px}
+.hero h1{margin:.35rem 0 .85rem}
+.hero .sub{color:var(--ink-soft);font-size:1.02rem;line-height:1.95;margin:0}
+.crumbs{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);
+  margin:1.4rem 0 0;text-transform:uppercase}
+.crumbs span{margin:0 .4rem;opacity:.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0}
+.chip{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);
+  background:var(--surface);border-radius:100px;padding:.3rem .75rem;color:var(--ink-soft)}
+.chip a{color:var(--ink-soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:2rem 0 .5rem}
+@media(max-width:760px){.legend{grid-template-columns:1fr}}
+.voice{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:.95rem 1.05rem;border-top:3px solid var(--line)}
+.voice.v1{border-top-color:var(--author)} .voice.v2{border-top-color:var(--book)} .voice.v3{border-top-color:var(--guru)}
+.voice .vn{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.voice .vt{font-family:var(--font-head);font-weight:600;font-size:.96rem;margin:.25rem 0 .15rem}
+.voice .vd{font-size:.85rem;color:var(--ink-soft);line-height:1.7;margin:0}
+.callout{background:var(--bg-deep);border:1px solid var(--line);border-left:3px solid var(--dim);
+  border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;font-size:.89rem;
+  color:var(--ink-soft);line-height:1.8}
+.callout strong{color:var(--ink)}
+.sec{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0 .3rem}
+.sec .tagn{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.sec-note{color:var(--dim);font-size:.89rem;margin:.15rem 0 1.1rem;max-width:72ch}
+.verse{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--author);
+  border-radius:var(--radius);padding:1.35rem 1.5rem;margin:0 0 1rem;box-shadow:var(--shadow)}
+.verse p{font-family:var(--font-head);font-size:1.02rem;line-height:2.05;margin:0 0 .1em}
+.verse .vtag{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--author);
+  text-transform:uppercase;display:block;margin-bottom:.7rem}
+.artha{color:var(--ink-soft);font-size:.95rem;line-height:1.95;max-width:74ch;margin:1.1rem 0 0}
+.artha b{color:var(--ink);font-weight:600}
+.tree{display:grid;gap:.85rem;margin:0 0 .5rem}
+.branch{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden}
+.branch-head{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.15rem .85rem;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--book-dim),transparent)}
+.bnum{font-family:var(--font-mono);font-size:.7rem;color:var(--book);border:1px solid var(--book);
+  border-radius:50%;width:1.5rem;height:1.5rem;display:grid;place-items:center;flex:none;margin-top:.15rem}
+.branch-head h4{margin:0 0 .15rem}
+.branch-head .bh-sub{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media(max-width:700px){.nodes{grid-template-columns:1fr}}
+.node{padding:.75rem 1.15rem;border-bottom:1px solid var(--line);min-width:0}
+.node:nth-child(odd){border-right:1px solid var(--line)}
+@media(max-width:700px){.node:nth-child(odd){border-right:none}}
+.node:last-child,.node:nth-last-child(2):nth-child(odd){border-bottom:none}
+.nk{display:block;font-family:var(--font-head);font-weight:600;font-size:.93rem;color:var(--book);margin-bottom:.12rem}
+.nv{display:block;font-size:.86rem;color:var(--ink-soft);line-height:1.75}
+.gcards{display:grid;gap:.85rem}
+.gcard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--guru);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);min-width:0}
+.gcard h4{margin:.15rem 0 .45rem}
+.gcard p{font-size:.92rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .55em}
+.gcard p:last-child{margin-bottom:0}
+a.gmeta{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;color:var(--guru);
+  text-transform:uppercase;display:inline-block;margin-bottom:.3rem;border-bottom:1px dotted var(--guru)}
+a.gmeta:hover{text-decoration:none;background:var(--guru-dim)}
+.gcard.quote{border-left-color:var(--sage);background:linear-gradient(180deg,var(--sage-dim),var(--surface) 55%)}
+.gcard.quote a.gmeta{color:var(--sage);border-bottom-color:var(--sage)}
+.pull{font-family:var(--font-head);font-size:.99rem;line-height:1.85;color:var(--ink);margin:.2rem 0 .5rem}
+.pull::before{content:"\201C"} .pull::after{content:"\201D"}
+.meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 0}
+@media(max-width:760px){.meet{grid-template-columns:1fr}}
+.mbox{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;background:var(--surface);min-width:0}
+.mbox.same{border-top:3px solid var(--sage)} .mbox.more{border-top:3px solid var(--guru)}
+.mbox h4{margin:0 0 .55rem;font-size:.92rem}
+.mbox ul{margin:0;padding-left:1.05rem;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.mbox li{margin-bottom:.4rem} .mbox li:last-child{margin-bottom:0}
+.mine{background:var(--bg-deep);border:1px dashed var(--line-strong);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.1rem 0 0}
+.mine .mtag{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--dim);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.mine p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0}
+/* lens */
+.lens{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);
+  margin:1.2rem 0 0;overflow:hidden;box-shadow:var(--shadow)}
+.lens-head{padding:1.05rem 1.25rem .9rem;background:linear-gradient(180deg,var(--plum-dim),transparent);
+  border-bottom:1px solid var(--line)}
+.lens-head .lh{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;
+  color:var(--plum);text-transform:uppercase;display:block;margin-bottom:.2rem}
+.lens-head h4{font-size:1.05rem;margin:0 0 .2rem}
+.lens-head p{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.lbody{padding:1.1rem 1.25rem 1.25rem}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;margin:0 0 1.05rem}
+.step:last-of-type{margin-bottom:0}
+.snum{font-family:var(--font-mono);font-size:.66rem;color:var(--plum);border:1px solid var(--line-strong);
+  border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;flex:none;margin-top:.2rem}
+.step h5{font-family:var(--font-head);font-size:.93rem;margin:.05rem 0 .3rem;font-weight:600}
+.step p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .45em}
+.step p:last-child{margin:0}
+.step em.en{font-style:normal;color:var(--ink);font-weight:500}
+.breaks{background:var(--bg-deep);border-left:3px solid var(--author);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0 0;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.breaks b{color:var(--author);font-weight:600;display:block;margin-bottom:.2rem;
+  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase}
+.hypo{border:1px solid var(--plum);border-radius:var(--radius);background:var(--plum-dim);
+  padding:1rem 1.2rem;margin:1.2rem 0 0}
+.hypo .ht{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--plum);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.hypo p{font-size:.89rem;line-height:1.85;margin:0 0 .5em;color:var(--ink-soft)}
+.hypo p:last-child{margin:0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin:.8rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:560px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);background:var(--bg-deep)}
+tbody tr:nth-child(even){background:rgba(43,38,34,.018)}
+tbody tr:last-child td{border-bottom:none}
+td code{font-family:var(--font-mono);font-size:.75rem;background:var(--bg-deep);
+  padding:.1rem .3rem;border-radius:4px;overflow-wrap:anywhere}
+.conf{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:.12rem .45rem;border-radius:100px;white-space:nowrap;display:inline-block}
+.conf.hi{background:var(--sage-dim);color:var(--sage)}
+.conf.mid{background:var(--book-dim);color:var(--book)}
+.conf.own{background:var(--bg-deep);color:var(--dim);border:1px solid var(--line)}
+footer{margin:3rem 0 0;padding:1.6rem 0 3rem;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.83rem;line-height:1.8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.branch,.gcard,.lens{animation:fadeUp .45s ease both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.site-head{display:none}body{background:#fff;font-size:11pt}
+ .branch,.gcard,.lens,.verse{box-shadow:none}}
+
+details.enblock{margin:1.6rem 0 0;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:0 1.15rem .2rem}
+details.enblock>summary{cursor:pointer;list-style:none;padding:.85rem 0;
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--plum)}
+details.enblock>summary::-webkit-details-marker{display:none}
+details.enblock>summary::before{content:"\25B8  "}
+details.enblock[open]>summary::before{content:"\25BE  "}
+details.enblock[open]{padding-bottom:1rem}
+.enbody{border-top:1px solid var(--line);padding-top:1rem}
+.enbody h5{font-family:var(--font-head);font-size:.95rem;margin:1.1rem 0 .35rem;font-weight:600;color:var(--ink)}
+.enbody h5:first-child{margin-top:0}
+.enbody p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:0 0 .7em}
+.enbody p:last-child{margin-bottom:0}
+.enbody table{min-width:520px}
+.enbody .breaks{margin-top:.7rem}
+
+.seednote{background:var(--bg-deep);border-left:3px solid var(--plum);border-radius:8px;
+  padding:.85rem 1.05rem;font-size:.86rem;line-height:1.85;color:var(--ink-soft);margin:0 0 1rem}
+.seednote strong{color:var(--ink);font-weight:600}
+.seednote a{color:var(--plum);text-decoration:underline;text-decoration-color:rgba(107,63,94,.35)}
+</style></head>
+<body>
+<header class="site-head"><div class="wrap"><span class="brand">சிவஞான சித்தியார் · சுபக்கம்</span>
+<nav><a href="padal-01-vinayaka-vanakkam.html">1</a><a href="padal-02-paraciva-vanakkam.html">2</a><a href="padal-03-nulin-vazhi.html">3</a><a href="padal-04-nutaliya-porul.html">4</a><a href="padal-05-avaiyadakkam-1.html">5</a><a href="padal-06-avaiyadakkam-2.html">6</a><a href="padal-07-muvakai-alavai.html">7</a><a href="padal-08-alavai-ilakkanam.html">8</a><a href="padal-09-naalvakai-kaatchi.html">9</a><a href="padal-10-paakupaadu.html">10</a><a href="padal-11-iyalpu-vaikal.html">11</a><a href="padal-12-indiriya-maanatha.html">12</a><a href="padal-13-thanvedhanai-yoga.html">13</a><a href="padal-14-thanporuttu-anumanam.html">14</a><a href="padal-15-moovagai-pakkam.html">15</a><a href="padal-21-pathi-unmai.html">21</a><a href="padal-22-ulagam-thotra-naasam.html">22</a><a href="padal-23-thotra-naasam-karutha.html">23</a><a href="padal-24-ithuvum-athu.html">24</a><a href="padal-25-ilporul-thondradhu.html">25</a><a href="padal-26-ullathu-thondrum.html">26</a><a class="here" href="padal-27-thaan-thondri.html">27</a><a href="padal-28-kaayam-pol.html">28</a><a href="class-verse-map.html">வரைபடம்</a><a href="#seeds">விதைகள்</a><a href="#sources">ஆதாரம்</a><a href="https://github.com/sm4607/Saiva-Siddhantam" target="_blank" rel="noopener">தொகுப்பு ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="crumbs">முதற் சூத்திரம் <span>/</span> பாடல் 27 <span>/</span> பக். 68</p>
+  <h1>தானே தோன்றுவது தானே அழிய முடியாது</h1>
+  <p class="sub">தானே தோன்றும் ஆற்றல் உள்ள பொருள் அழியாது; தானே அழியும் பொருள் மீளத் தோன்றாது. இரண்டும் முரண் — ஆகவே தோற்றுவிக்க ஒருவன் வேண்டும்.</p>
+  <div class="chips"><span class="chip">பாடல் 27 · மையம்</span><span class="chip">முதலதிகரணம் · (c)</span><span class="chip">2 முரண்கள்</span><span class="chip"><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/27-thaan-thondri/index.html" target="_blank" rel="noopener">மூலப் பக்கம் ↗</a></span></div>
+</section>
+<section>
+  <div class="legend">
+    <div class="voice v1"><span class="vn">குரல் 1</span><div class="vt">அருணந்தி சிவாச்சாரியார்</div><p class="vd">பாடல். நான்கு அடிகள்.</p></div>
+    <div class="voice v2"><span class="vn">குரல் 2</span><div class="vt">திரு. மு. திருவிளங்கம்</div><p class="vd">உரை. வாதம், இரண்டு முரண்கள், காரணத்தின் நிலையிலிருந்து விடை.</p></div>
+    <div class="voice v3"><span class="vn">குரல் 3</span><div class="vt">கம்பவாரிதி இலங்கை திரு. ஜெயராஜ் அய்யா</div><p class="vd">வகுப்பு 25 · 00:32 – 00:46. முதலில் “ஒரு பொருள் இருக்க வேண்டும்”, பின்புதான் அது என்ன என்பது.</p></div>
+  </div>
+  <div class="callout"><strong>இந்தப் பக்கத்தை நம்பும் முன்.</strong> இந்தப் பக்கத்தின் குரல் 3 வகுப்பு 25-இலிருந்து (00:32:17 – 00:46:00). மறுவாசிப்பின்போது (00:42 – 00:45) இந்தப் பகுதியின் நோக்கத்தைப் பற்றிப் பொதுவாகப் பேசுகிறார்; அதுவும் இங்கே உள்ளது. வகுப்பு 28-இல் இந்தப் பாடலின் மீள்பார்வை உண்டு; அதைப் பேசுபவர் அய்யா தானா என்பது உறுதியாகத் தெரியாததால் (இறுதியில் “ஐயா” என்று விளிக்கிறார்), அது இங்கே சேர்க்கப்படவில்லை. வகுப்புக் குறிப்புகள் தானியங்கி எழுத்துவடிவம் (ASR); கலைச்சொற்கள் மட்டும் பகுதியாகத் திருத்தப்பட்டவை — ஒலியோடு ஒப்பிடவில்லை. மாணவர் பகிர்வுகள் அய்யாவின் குரலில் சேர்க்கப்படவில்லை. பாடல் வரிகள் 1971 அச்சுப்படியின் ஸ்கேனோடு ஒப்பிடப்பட்டவை.</div>
+</section>
+<section class="song">
+  <div class="verse"><span class="vtag">குரல் 1 · மூலம்</span>
+    <p>ஒருபொரு ளொருவ னின்றி யுளதில தாகு மென்னின்</p>
+    <p>தருபொரு ளுண்டே லின்றாந் தன்மையின் றின்றே லுண்டாய்</p>
+    <p>வருதலின் றிலது காரிய முதலுள தாகு மென்னிற்</p>
+    <p>கருதுகா ரியமு முண்டாய்த் தோற்றமுங் கருத்தா வாலாம்.</p>
+  </div>
+  <p class="artha"><b>சுருக்கம்.</b> ஒரு காரியப்பொருள் கருத்தாவின்றித் தானே தோன்றித் தானே அழியும் என்னின் — தோன்றுமாயின் அழியாது, அழியுமாயின் மீளத் தோன்றாது. ஆதலால் கருத்தா ஒருவன் வேண்டப்படும். இனிக் காரியம் இல்லது காரணமே உள்பொருள் என்னின், காரணம் உள்பொருளாகவே அதனிடத்துச் சத்திரூபமாய் அடங்கியிருக்கும் காரியமும் உள்பொருளாகும்; அதன் தோற்றம் ஒரு கருத்தாவினால் ஆம்.</p>
+
+  <div class="sec"><span class="tagn">குரல் 2</span><h3>உரையாசிரியரின் மனவரைபடம்</h3></div>
+  <p class="sec-note">பாடலின் முதல் மூன்று அடிகள் ஒரு முரணை அமைக்கின்றன; நான்காம் அடி காரணத்தின் நிலையிலிருந்து விடை தருகிறது.</p>
+  <div class="tree"><div class="branch"><div class="branch-head"><span class="bnum">1</span><div><h4>வாதம்</h4>
+<p class="bh-sub">ஒருவன் இன்றி — பொருள் தானே தோன்றித் தானே அழியும்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">ஒரு கருத்தா இன்றி</span><span class="nv">தனது காரணத்தினின்று தானே தோன்றித் தானே அழியும் என்னும் கூற்று.</span></div><div class="node"><span class="nk">தருபொருள் உண்டேல்</span><span class="nv">அப்படித் தானே தோன்றும் பொருள் ஒன்று உண்டாயின்…</span></div><div class="node"><span class="nk">உளது இலது ஆகும்</span><span class="nv">உள்ளதாகியும் இல்லதாகியும் — தானே மாறி மாறி.</span></div><div class="node"><span class="nk">தன்மை</span><span class="nv">தோன்றும் தன்மையும் அழியும் தன்மையும் ஒரே பொருளில் சேருமா என்பதே கேள்வி.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">2</span><div><h4>இரண்டு முரண்கள்</h4>
+<p class="bh-sub">தானே தோன்றுவதும் தானே அழிவதும் ஒரே பொருளில் சேர முடியாது.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">தோன்றுமாயின் அழியாது</span><span class="nv">தானே தோன்றும் பொருளுக்கு அழியும் தன்மை கூடாது.</span></div><div class="node"><span class="nk">அழியுமாயின் தோன்றாது</span><span class="nv">தானே அழியுமாயின், மீளத் தோன்றி வருதல் கூடாது.</span></div><div class="node"><span class="nk">ஆதலால் கருத்தா</span><span class="nv">இரு முனைகளும் முரண் ஆதலால், தோற்றத்தைச் செய்யும் கருத்தா வேண்டப்படும்.</span></div><div class="node"><span class="nk">பொழிப்பின் வரிசை</span><span class="nv">வாதம் → முதல் முரண் → இரண்டாம் முரண் → முடிவு.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">3</span><div><h4>காரணத்தின் நிலை</h4>
+<p class="bh-sub">காரியம் அழியினும் காரணம் அழியாது என்னின்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">காரணம் உள்பொருள்</span><span class="nv">காரணம் உள்பொருளாகவே, காரியம் அதனிடத்துச் சத்திரூபமாய் அடங்கி நிற்கிறது.</span></div><div class="node"><span class="nk">கருது காரியமும் உண்டாய்</span><span class="nv">ஆகவே காரியமும் உள்பொருள்.</span></div><div class="node"><span class="nk">தோற்றம் கருத்தாவால்</span><span class="nv">அது தூலரூபமாய் வெளிப்பட்டுத் தோன்றுதலும் ஒரு கருத்தாவினாலே ஆம்.</span></div><div class="node"><span class="nk">சூக்குமம் → தூலம்</span><span class="nv">அடங்கிய நிலை சூக்குமம்; வெளிப்பட்ட நிலை தூலம்.</span></div></div></div></div>
+
+  <div class="sec"><span class="tagn">குரல் 3</span><h3>அய்யாவின் வகுப்பு</h3></div>
+  <p class="sec-note">வகுப்பு 25 · 00:33:00 – 00:44:55. ஒவ்வொரு அட்டையின் தலைப்பும் அந்த வரியின் இணைப்பு.</p>
+  <div class="gcards"><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L326" target="_blank" rel="noopener">வகுப்பு 25 · 00:33:00</a><h4>காரணமும் காரியமும்</h4><p class="pull">காரணத்துக்கு வடிவம் இல்லை காரியத்துக்கு வடிவம் உண்டு</p><p>காரணம் காரியத்தைத் தன்னுள் அடக்கி நிற்பது; அதற்கு இன்னும் வடிவம் இல்லை. காரியத்துக்கு வடிவம் உண்டு — தோற்றம் என்பது வடிவம் பெறுவது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L334" target="_blank" rel="noopener">வகுப்பு 25 · 00:33:25</a><h4>தானாக வெளிவராது</h4><p class="pull">தானாக வெளிவராமல் அதை அடித்து வெளிப்படுத்துவதற்கு ஒரு கருத்தா தேவைப்படுவார்</p><p>ஒரு பொருளுக்குள் இன்னொன்று அடங்கிக் கிடக்கிறது; அது தானாக வெளிவருவதில்லை; வெளிப்படுத்த ஒருவர் வேண்டும்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L352" target="_blank" rel="noopener">வகுப்பு 25 · 00:36:44</a><h4>எதிர்த்தரப்பின் நியாயமான கேள்வி</h4><p class="pull">ஏன் அது தானாக வெளிவரக்கூடாது என்று கேட்கிறார்கள்</p><p>காரணத்திலிருந்து காரியம் வருவதை எதிர்த்தரப்பும் ஏற்கிறது; அவர்களுடைய கேள்வி ஒன்றே — அது ஏன் தானாக வரக்கூடாது?</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L370" target="_blank" rel="noopener">வகுப்பு 25 · 00:39:08</a><h4>இரண்டு முனைகளும் உடைகின்றன</h4><p class="pull">தானாக தன்னை தோற்றுவிக்க கூடிய பொருளுக்கு அழிவி இருக்காது</p><p>(ASR “அழிவி” = அழிவு.) தன்னைத் தானே தோற்றுவிக்கும் பொருளுக்கு அழிவு இருக்காது; அழியும் என்றால் அது தன்னைத் தோற்றுவிக்கும் பொருள் அல்ல. இரண்டும் சாத்தியமில்லை; ஆகவே கருத்தா தேவை என்று நிறுவுகிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L392" target="_blank" rel="noopener">வகுப்பு 25 · 00:42:46</a><h4>முதலில் “இருக்கிறது”, பின்பு “என்ன”</h4><p class="pull">சிவபெருமான் என்று கூட நான் சொல்ல மாட்டேன் அப்படி சித்தாந்தம் சொல்லவில்லை</p><p>இந்தப் பாடல்கள் நிறுவுவது ஒரு மூலப்பரம்பொருள் இருக்க வேண்டும் என்பதை மட்டுமே; அது என்ன செய்கிறது, அது யார் என்பது அதன் பிறகுதான் என்கிறார். (வகுப்பு 30-இன் சுருக்கத்தின்படி, நூலின் அமைப்பும் இதுவே: 21–37 இருப்பை நிறுவுதல், 38 முதல் இலக்கணம்.)</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L398" target="_blank" rel="noopener">வகுப்பு 25 · 00:43:20</a><h4>தர்க்கம் புத்தியைக் கூர்மையாக்கும்</h4><p class="pull">இவருடைய அந்த தர்க்கவாதங்கள் புத்தியை கூர்மைப்படுத்தும்</p><p>இவை எதிராளிகளைச் சமாளிக்கும் பாடல்கள்; இவற்றைத் தாண்டிய பிறகுதான் தத்துவ ஞானத்துக்குள் முறைப்படி நுழைவோம். ஆனாலும் இவற்றை அறிவதில் நட்டமில்லை என்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L400" target="_blank" rel="noopener">வகுப்பு 25 · 00:43:37</a><h4>பூ, பிஞ்சு, காய், கனி</h4><p class="pull">பூ பூத்து விட்டால் அதிலிருந்து பிஞ்சுண்டாகி பிஞ்சு காயாகி காய் கனியாகும்</p><p>இப்போது முழுதாக விளங்காவிட்டாலும், செய்திகள் புத்தியில் போய் அமர்கின்றன; நாளடைவில் அவை கனியாகும் — இதைத் தன் அனுபவத்திலிருந்து சொல்வதாகச் சொல்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md#L410" target="_blank" rel="noopener">வகுப்பு 25 · 00:44:14</a><h4>இரண்டு செய்திகள்</h4><p class="pull">தானாக ஒரு பொருள் உண்டாகும் என்றால் அதற்கு அழிவில்லை</p><p>பாடல் 26, 27-இலிருந்து எடுத்துச் செல்ல வேண்டியதைத் தொகுக்கிறார்: உள்பொருளிலிருந்து தோன்றும் காரியமும் உள்பொருள்; தானாக உண்டாகும் பொருளுக்கு அழிவில்லை, ஆகவே தானாக உண்டாக முடியாது.</p></div></div>
+
+  <div class="meet">
+    <div class="mbox same"><h4>இருவரும் சந்திக்கும் இடம்</h4><ul>
+      <li>தானே தோன்றித் தானே அழியும் என்பது முரண்.</li>
+      <li>தோன்றுமாயின் அழியாது; அழியுமாயின் மீளத் தோன்றாது.</li>
+      <li>காரணம் உள்பொருள்; அதில் அடங்கிய காரியமும் உள்பொருள்.</li>
+      <li>வெளிப்பாடு ஒரு கருத்தாவினால்.</li>
+    </ul></div>
+    <div class="mbox more"><h4>அய்யா சேர்ப்பது</h4><ul>
+      <li>எதிர்த்தரப்பின் கேள்வியை (“ஏன் தானாக வரக்கூடாது?”) நியாயமாக முன்வைக்கிறார்.</li>
+      <li>இந்தப் பாடல்கள் ஒரு பொருள் இருப்பதை மட்டுமே நிறுவுகின்றன; “சிவபெருமான்” என்று கூடத் தான் சொல்லமாட்டேன் என்கிறார்.</li>
+      <li>தர்க்கம் புத்தியைக் கூர்மையாக்கும் என்று இந்தப் பகுதியின் பயனைச் சொல்கிறார்.</li>
+      <li>பூ–பிஞ்சு–காய்–கனி: முழுதாக விளங்காததும் நாளடைவில் கனியும்.</li>
+    </ul></div>
+  </div>
+
+  <div class="mine"><span class="mtag">என் புரிதல் · உதவியாளர் எழுதியது</span>
+    <p>பாடலின் கூர்மை ஒரு சொல்லில் உள்ளது — “தன்மை”. ஒரு பொருளுக்குத் தானே தோன்றும் தன்மை இருந்தால், அதே பொருளுக்குத் தானே அழியும் தன்மை இருக்க முடியாது. அய்யாவின் “சிவபெருமான் என்று கூட நான் சொல்ல மாட்டேன்” என்ற வரி இந்தப் பகுதி முழுவதையும் படிக்க ஒரு திறவுகோல்: இங்கே நிறுவப்படுவது ஒரு கருத்தா இருக்க வேண்டும் என்பது மட்டுமே; அவன் யார், எப்படிப்பட்டவன் என்பது பின்னால் வரும் பாடல்களின் வேலை. இது உதவியாளரின் வாசிப்பு — நூலின் கூற்று அல்ல.</p></div>
+
+  <div class="sec" id="seeds"><span class="tagn">விதைகள் · Seeds</span><h3>இந்தப் பாடலின் வடிவம் இன்று எங்கே தெரிகிறது</h3></div>
+  <p class="seednote"><strong>இது ஒரு விதை — ஒரு கண்டுபிடிப்பு அல்ல.</strong> இங்கே சொல்வது ஒரு கட்டமைப்பு ஒற்றுமை மட்டுமே; நூலின் கூற்று அல்ல, பரிந்துரையும் அல்ல.</p>
+
+  <div class="lens" id="seed-27b"><div class="lens-head"><span class="lh">விதை 27B · Seed</span>
+    <h4>வணிகம் — முதலில் “இருக்கிறதா”, பின்பு “எப்படிப்பட்டது”</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">அய்யா பிரிக்கும் வரிசை — முதலில் ஒன்று இருக்க வேண்டும் என்பதை நிறுவுவது, அதன் பின்புதான் அதன் இயல்பைப் பேசுவது — ஒரு புதிய தயாரிப்புக்கும் பொருந்தும்: முதலில் அந்தப் பிரச்சினை உண்மையில் இருக்கிறதா என்று நிறுவு; பின்புதான் தீர்வின் அம்சங்களைப் பேசு.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">பல திட்டங்கள் அம்சங்களைப் பற்றி வாதிட்டு, பிரச்சினை இருக்கிறதா என்பதை நிறுவாமலேயே தொடங்குகின்றன.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        நூலின் வரிசை தர்க்க ரீதியானது, ஒருமுறை நிறுவினால் போதும். சந்தையில் “இருக்கிறதா” என்பதும் “எப்படிப்பட்டது” என்பதும் சேர்ந்தே, மீண்டும் மீண்டும் சோதிக்கப்படுகின்றன; பிரச்சினையின் இருப்பே காலத்தோடு மாறலாம்.</div>
+    </div></div>
+
+  <div class="lens" id="seed-27s"><div class="lens-head"><span class="lh">விதை 27S · Seed</span>
+    <h4>அறிவியல் — தூண்டுதல் இல்லாமல் நிலை மாறுமா</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">நிலையான ஒரு நிலை, வெளித் தூண்டுதல் இல்லாமல் தானாக மாறுவதில்லை என்பது இயற்பியலின் அடிப்படை (நியூட்டனின் முதல் விதி; நிலைப்புள்ள சமநிலைகள் மாற ஒரு தூண்டுதல் வேண்டும்).</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">பாடலின் வடிவம் ஒத்தது: தானே தோன்றி தானே அழிவது முரண்; மாற்றத்துக்கு வெளியிலிருந்து ஒன்று வேண்டும்.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        கதிரியக்கச் சிதைவு எந்த வெளித் தூண்டுதலும் இன்றி, தானாகவே, நிகழ்தகவின்படி நிகழ்கிறது — பாடலின் வடிவத்துக்கு நேர் எதிரான ஓர் உண்மை. ஆகவே இந்த ஒப்புமை சில அமைப்புகளுக்கு மட்டுமே பொருந்தும்; பொது விதியாக அல்ல.</div>
+    </div></div>
+
+  <details class="enblock"><summary>English version — the two seeds</summary><div class="enbody">
+  <p><em>Each of these is a seed: a structural echo, not a recommendation.</em></p>
+  <h5>Seed 27B — Business: first “does it exist”, then “what is it like”</h5>
+  <p>The order the Guru draws, first establish that something exists and only then discuss its nature, fits a new product: first show the problem is real, then argue about the features.</p>
+  <p>Many projects debate features without ever establishing that the problem exists.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  The book's order is logical and proved once. In a market, existence and nature are tested together and again and again, and the problem itself can change over time.</div>
+  <h5>Seed 27S — Science: does a state change without a trigger?</h5>
+  <p>A stable state does not change without an outside push (Newton's first law; a metastable state needs a trigger).</p>
+  <p>The verse has a similar shape: to arise by itself and perish by itself is a contradiction, and change needs something from outside.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  Radioactive decay happens with no outside trigger at all, spontaneously and by probability, a plain counter-example to the verse's shape. The echo fits some systems, not as a general law.</div>
+  </div></details>
+
+  <div class="sec" id="sources"><span class="tagn">ஆதாரம்</span><h3>எங்கிருந்து வந்தது, எவ்வளவு நம்பலாம்</h3></div>
+  <div class="tblwrap"><table>
+  <thead><tr><th>பகுதி</th><th>மூலம்</th><th>நிலை</th></tr></thead><tbody>
+  <tr><td>பாடல் வரிகள், பொருள், மனவரைபடம்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/27-thaan-thondri/index.html" target="_blank" rel="noopener"><code>27-thaan-thondri/index.html</code></a><br><small>உரை: திரு. மு. திருவிளங்கம், 1971, பக். 68</small></td>
+    <td><span class="conf hi">உறுதி</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-25/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-25/transcript.md</code></a><br><small>வகுப்பு 25 · 00:32:17 – 00:46:00</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>“என் புரிதல்”</td><td>இந்தப் பக்கத்திற்காக எழுதப்பட்ட வாசிப்பு — உதவியாளர் எழுதியது</td><td><span class="conf own">வாசிப்பு</span></td></tr>
+  <tr><td>விதைகள்</td><td>மேலே உள்ள மூலங்களிலிருந்து எழுதப்பட்ட ஒப்புமை</td><td><span class="conf mid">ஒப்புமை</span></td></tr>
+  </tbody></table></div>
+  <footer>தானே தோன்றித் தானே அழியுமா? · முதற் சூத்திரம் · சிவஞான சித்தியார் சுபக்கம். இந்தப் பக்கம் ஒரு துணை, மாற்று அல்ல.</footer>
+</section></main></body></html>

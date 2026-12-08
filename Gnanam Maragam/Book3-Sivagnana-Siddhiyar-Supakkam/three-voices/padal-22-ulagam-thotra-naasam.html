@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>உலகம் தோற்றநாசங்களையுடையது — பாடல் 22</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --bg-deep:#f3ede3; --surface:#fffdf9;
+  --ink:#2b2622; --ink-soft:#5c534a; --dim:#8a7f73;
+  --line:rgba(43,38,34,.13); --line-strong:rgba(43,38,34,.28);
+  --author:#b4441f; --author-dim:#f6e6de;
+  --book:#a9761a; --book-dim:#f7eed9;
+  --guru:#1b5a68; --guru-dim:#e0ecef;
+  --sage:#4f6b1e; --sage-dim:#eaf0dd;
+  --plum:#6b3f5e; --plum-dim:#f0e6ee;
+  --font-body:'Noto Sans Tamil','Latha',system-ui,sans-serif;
+  --font-head:'Noto Serif Tamil','Noto Sans Tamil',serif;
+  --font-mono:'IBM Plex Mono','Noto Sans Tamil',monospace;
+  --maxw:1040px; --radius:10px;
+  --shadow:0 1px 2px rgba(43,38,34,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 8% -6%,var(--bg-deep),transparent 70%);
+  background-repeat:no-repeat;background-attachment:fixed}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.32;font-weight:600}
+h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.62rem)}
+h3{font-size:1.1rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+a{color:var(--author);text-decoration:none}
+a:hover{text-decoration:underline}
+small{font-size:.86em;color:var(--dim)}
+.site-head{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;
+  background:rgba(250,247,242,.94);backdrop-filter:blur(10px)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:600;font-size:.98rem;color:var(--ink);margin-right:auto}
+.site-head nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-head nav a{color:var(--dim);font-size:.87rem;padding:.22rem .5rem;border-radius:6px}
+.site-head nav a:hover{color:var(--ink);background:var(--bg-deep);text-decoration:none}
+.site-head nav a.here{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.hero{padding:clamp(2rem,4.6vw,3.2rem) 0 1rem;max-width:800px}
+.hero h1{margin:.35rem 0 .85rem}
+.hero .sub{color:var(--ink-soft);font-size:1.02rem;line-height:1.95;margin:0}
+.crumbs{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);
+  margin:1.4rem 0 0;text-transform:uppercase}
+.crumbs span{margin:0 .4rem;opacity:.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0}
+.chip{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);
+  background:var(--surface);border-radius:100px;padding:.3rem .75rem;color:var(--ink-soft)}
+.chip a{color:var(--ink-soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:2rem 0 .5rem}
+@media(max-width:760px){.legend{grid-template-columns:1fr}}
+.voice{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:.95rem 1.05rem;border-top:3px solid var(--line)}
+.voice.v1{border-top-color:var(--author)} .voice.v2{border-top-color:var(--book)} .voice.v3{border-top-color:var(--guru)}
+.voice .vn{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.voice .vt{font-family:var(--font-head);font-weight:600;font-size:.96rem;margin:.25rem 0 .15rem}
+.voice .vd{font-size:.85rem;color:var(--ink-soft);line-height:1.7;margin:0}
+.callout{background:var(--bg-deep);border:1px solid var(--line);border-left:3px solid var(--dim);
+  border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;font-size:.89rem;
+  color:var(--ink-soft);line-height:1.8}
+.callout strong{color:var(--ink)}
+.sec{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0 .3rem}
+.sec .tagn{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.sec-note{color:var(--dim);font-size:.89rem;margin:.15rem 0 1.1rem;max-width:72ch}
+.verse{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--author);
+  border-radius:var(--radius);padding:1.35rem 1.5rem;margin:0 0 1rem;box-shadow:var(--shadow)}
+.verse p{font-family:var(--font-head);font-size:1.02rem;line-height:2.05;margin:0 0 .1em}
+.verse .vtag{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--author);
+  text-transform:uppercase;display:block;margin-bottom:.7rem}
+.artha{color:var(--ink-soft);font-size:.95rem;line-height:1.95;max-width:74ch;margin:1.1rem 0 0}
+.artha b{color:var(--ink);font-weight:600}
+.tree{display:grid;gap:.85rem;margin:0 0 .5rem}
+.branch{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden}
+.branch-head{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.15rem .85rem;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--book-dim),transparent)}
+.bnum{font-family:var(--font-mono);font-size:.7rem;color:var(--book);border:1px solid var(--book);
+  border-radius:50%;width:1.5rem;height:1.5rem;display:grid;place-items:center;flex:none;margin-top:.15rem}
+.branch-head h4{margin:0 0 .15rem}
+.branch-head .bh-sub{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media(max-width:700px){.nodes{grid-template-columns:1fr}}
+.node{padding:.75rem 1.15rem;border-bottom:1px solid var(--line);min-width:0}
+.node:nth-child(odd){border-right:1px solid var(--line)}
+@media(max-width:700px){.node:nth-child(odd){border-right:none}}
+.node:last-child,.node:nth-last-child(2):nth-child(odd){border-bottom:none}
+.nk{display:block;font-family:var(--font-head);font-weight:600;font-size:.93rem;color:var(--book);margin-bottom:.12rem}
+.nv{display:block;font-size:.86rem;color:var(--ink-soft);line-height:1.75}
+.gcards{display:grid;gap:.85rem}
+.gcard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--guru);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);min-width:0}
+.gcard h4{margin:.15rem 0 .45rem}
+.gcard p{font-size:.92rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .55em}
+.gcard p:last-child{margin-bottom:0}
+a.gmeta{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;color:var(--guru);
+  text-transform:uppercase;display:inline-block;margin-bottom:.3rem;border-bottom:1px dotted var(--guru)}
+a.gmeta:hover{text-decoration:none;background:var(--guru-dim)}
+.gcard.quote{border-left-color:var(--sage);background:linear-gradient(180deg,var(--sage-dim),var(--surface) 55%)}
+.gcard.quote a.gmeta{color:var(--sage);border-bottom-color:var(--sage)}
+.pull{font-family:var(--font-head);font-size:.99rem;line-height:1.85;color:var(--ink);margin:.2rem 0 .5rem}
+.pull::before{content:"\201C"} .pull::after{content:"\201D"}
+.meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 0}
+@media(max-width:760px){.meet{grid-template-columns:1fr}}
+.mbox{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;background:var(--surface);min-width:0}
+.mbox.same{border-top:3px solid var(--sage)} .mbox.more{border-top:3px solid var(--guru)}
+.mbox h4{margin:0 0 .55rem;font-size:.92rem}
+.mbox ul{margin:0;padding-left:1.05rem;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.mbox li{margin-bottom:.4rem} .mbox li:last-child{margin-bottom:0}
+.mine{background:var(--bg-deep);border:1px dashed var(--line-strong);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.1rem 0 0}
+.mine .mtag{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--dim);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.mine p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0}
+/* lens */
+.lens{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);
+  margin:1.2rem 0 0;overflow:hidden;box-shadow:var(--shadow)}
+.lens-head{padding:1.05rem 1.25rem .9rem;background:linear-gradient(180deg,var(--plum-dim),transparent);
+  border-bottom:1px solid var(--line)}
+.lens-head .lh{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;
+  color:var(--plum);text-transform:uppercase;display:block;margin-bottom:.2rem}
+.lens-head h4{font-size:1.05rem;margin:0 0 .2rem}
+.lens-head p{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.lbody{padding:1.1rem 1.25rem 1.25rem}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;margin:0 0 1.05rem}
+.step:last-of-type{margin-bottom:0}
+.snum{font-family:var(--font-mono);font-size:.66rem;color:var(--plum);border:1px solid var(--line-strong);
+  border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;flex:none;margin-top:.2rem}
+.step h5{font-family:var(--font-head);font-size:.93rem;margin:.05rem 0 .3rem;font-weight:600}
+.step p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .45em}
+.step p:last-child{margin:0}
+.step em.en{font-style:normal;color:var(--ink);font-weight:500}
+.breaks{background:var(--bg-deep);border-left:3px solid var(--author);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0 0;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.breaks b{color:var(--author);font-weight:600;display:block;margin-bottom:.2rem;
+  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase}
+.hypo{border:1px solid var(--plum);border-radius:var(--radius);background:var(--plum-dim);
+  padding:1rem 1.2rem;margin:1.2rem 0 0}
+.hypo .ht{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--plum);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.hypo p{font-size:.89rem;line-height:1.85;margin:0 0 .5em;color:var(--ink-soft)}
+.hypo p:last-child{margin:0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin:.8rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:560px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);background:var(--bg-deep)}
+tbody tr:nth-child(even){background:rgba(43,38,34,.018)}
+tbody tr:last-child td{border-bottom:none}
+td code{font-family:var(--font-mono);font-size:.75rem;background:var(--bg-deep);
+  padding:.1rem .3rem;border-radius:4px;overflow-wrap:anywhere}
+.conf{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:.12rem .45rem;border-radius:100px;white-space:nowrap;display:inline-block}
+.conf.hi{background:var(--sage-dim);color:var(--sage)}
+.conf.mid{background:var(--book-dim);color:var(--book)}
+.conf.own{background:var(--bg-deep);color:var(--dim);border:1px solid var(--line)}
+footer{margin:3rem 0 0;padding:1.6rem 0 3rem;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.83rem;line-height:1.8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.branch,.gcard,.lens{animation:fadeUp .45s ease both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.site-head{display:none}body{background:#fff;font-size:11pt}
+ .branch,.gcard,.lens,.verse{box-shadow:none}}
+
+details.enblock{margin:1.6rem 0 0;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:0 1.15rem .2rem}
+details.enblock>summary{cursor:pointer;list-style:none;padding:.85rem 0;
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--plum)}
+details.enblock>summary::-webkit-details-marker{display:none}
+details.enblock>summary::before{content:"\25B8  "}
+details.enblock[open]>summary::before{content:"\25BE  "}
+details.enblock[open]{padding-bottom:1rem}
+.enbody{border-top:1px solid var(--line);padding-top:1rem}
+.enbody h5{font-family:var(--font-head);font-size:.95rem;margin:1.1rem 0 .35rem;font-weight:600;color:var(--ink)}
+.enbody h5:first-child{margin-top:0}
+.enbody p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:0 0 .7em}
+.enbody p:last-child{margin-bottom:0}
+.enbody table{min-width:520px}
+.enbody .breaks{margin-top:.7rem}
+
+.seednote{background:var(--bg-deep);border-left:3px solid var(--plum);border-radius:8px;
+  padding:.85rem 1.05rem;font-size:.86rem;line-height:1.85;color:var(--ink-soft);margin:0 0 1rem}
+.seednote strong{color:var(--ink);font-weight:600}
+.seednote a{color:var(--plum);text-decoration:underline;text-decoration-color:rgba(107,63,94,.35)}
+</style></head>
+<body>
+<header class="site-head"><div class="wrap"><span class="brand">சிவஞான சித்தியார் · சுபக்கம்</span>
+<nav><a href="padal-01-vinayaka-vanakkam.html">1</a><a href="padal-02-paraciva-vanakkam.html">2</a><a href="padal-03-nulin-vazhi.html">3</a><a href="padal-04-nutaliya-porul.html">4</a><a href="padal-05-avaiyadakkam-1.html">5</a><a href="padal-06-avaiyadakkam-2.html">6</a><a href="padal-07-muvakai-alavai.html">7</a><a href="padal-08-alavai-ilakkanam.html">8</a><a href="padal-09-naalvakai-kaatchi.html">9</a><a href="padal-10-paakupaadu.html">10</a><a href="padal-11-iyalpu-vaikal.html">11</a><a href="padal-12-indiriya-maanatha.html">12</a><a href="padal-13-thanvedhanai-yoga.html">13</a><a href="padal-14-thanporuttu-anumanam.html">14</a><a href="padal-15-moovagai-pakkam.html">15</a><a href="padal-21-pathi-unmai.html">21</a><a class="here" href="padal-22-ulagam-thotra-naasam.html">22</a><a href="padal-23-thotra-naasam-karutha.html">23</a><a href="padal-24-ithuvum-athu.html">24</a><a href="padal-25-ilporul-thondradhu.html">25</a><a href="padal-26-ullathu-thondrum.html">26</a><a href="padal-27-thaan-thondri.html">27</a><a href="padal-28-kaayam-pol.html">28</a><a href="class-verse-map.html">வரைபடம்</a><a href="#seeds">விதைகள்</a><a href="#sources">ஆதாரம்</a><a href="https://github.com/sm4607/Saiva-Siddhantam" target="_blank" rel="noopener">தொகுப்பு ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="crumbs">முதற் சூத்திரம் <span>/</span> பாடல் 22 <span>/</span> பக். 61–62</p>
+  <h1>அவர்கள் ஏற்கும் கருவியைக் கொண்டே மறுப்பு</h1>
+  <p class="sub">உலோகாயதர் காட்சியை மட்டுமே ஏற்கிறார்கள். பாடல் அனுமானத்தைத் தொடவில்லை: பூதங்கள் தோன்றி அழிவது கண்ணுக்கே தெரிகிறது.</p>
+  <div class="chips"><span class="chip">பாடல் 22 · மையம்</span><span class="chip">முதலதிகரணம் · (a)</span><span class="chip">உலோகாயதர் மறுப்பு</span><span class="chip"><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/22-ulagam-thotra-naasam/index.html" target="_blank" rel="noopener">மூலப் பக்கம் ↗</a></span></div>
+</section>
+<section>
+  <div class="legend">
+    <div class="voice v1"><span class="vn">குரல் 1</span><div class="vt">அருணந்தி சிவாச்சாரியார்</div><p class="vd">பாடல். நான்கு அடிகள்.</p></div>
+    <div class="voice v2"><span class="vn">குரல் 2</span><div class="vt">திரு. மு. திருவிளங்கம்</div><p class="vd">உரை. அதிகரணத்தின் நோக்கமும் உலோகாயதர் கொள்கையும்.</p></div>
+    <div class="voice v3"><span class="vn">குரல் 3</span><div class="vt">கம்பவாரிதி இலங்கை திரு. ஜெயராஜ் அய்யா</div><p class="vd">வகுப்பு 22 · 00:30 – 00:44. பாடல்கள் 22–24-ஐ ஒரே தலைப்பின் கீழ் தொடங்குகிறார்.</p></div>
+  </div>
+  <div class="callout"><strong>இந்தப் பக்கத்தை நம்பும் முன்.</strong> இந்தப் பக்கத்தின் குரல் 3 வகுப்பு 22-இலிருந்து (00:30:12 – 00:42:45), ஒரு அட்டை மட்டும் அதே வகுப்பின் இறுதியிலிருந்து (00:55:17). வகுப்பு 28-இல் இந்தப் பாடலின் மீள்பார்வை உண்டு; அதைப் பேசுபவர் அய்யா தானா என்பது உறுதியாகத் தெரியாததால் (இறுதியில் “ஐயா” என்று விளிக்கிறார்), அது இங்கே சேர்க்கப்படவில்லை. வகுப்புக் குறிப்புகள் தானியங்கி எழுத்துவடிவம் (ASR); கலைச்சொற்கள் மட்டும் பகுதியாகத் திருத்தப்பட்டவை — ஒலியோடு ஒப்பிடவில்லை. மாணவர் பகிர்வுகள் அய்யாவின் குரலில் சேர்க்கப்படவில்லை. பாடல் வரிகள் 1971 அச்சுப்படியின் ஸ்கேனோடு ஒப்பிடப்பட்டவை.</div>
+</section>
+<section class="song">
+  <div class="verse"><span class="vtag">குரல் 1 · மூலம்</span>
+    <p>உதிப்பது மீறு முண்டென் றுரைப்பதிங் கென்னை முன்னோர்</p>
+    <p>மதித்துல கநாதி யாக மன்னிய தென்ப ரென்னின்</p>
+    <p>இதற்கியா னநுமா னாதி யெடேனிப்பூ தாதி யெல்லாம்</p>
+    <p>விதிப்படி தோற்றி மாயக் காணலான் மேதி னிக்கே.</p>
+  </div>
+  <p class="artha"><b>சுருக்கம்.</b> தோன்றுதலும் அழிதலும் பிரத்தியட்சமாகக் காணப்படாமையால், உலகம் தோன்றி அழியும் என்பது பொருந்தாது என்பர் உலோகாயதர். பூதங்களும் இவற்றின் காரியமான தேகாதிப் பிரபஞ்சமும் தோன்றி அழிதல் பிரத்தியட்சமாய்க் காணப்படுதலின், இப்பூத காரியமான உலகமும் தோற்ற நாசங்களையுடையதாம்.</p>
+
+  <div class="sec"><span class="tagn">குரல் 2</span><h3>உரையாசிரியரின் மனவரைபடம்</h3></div>
+  <p class="sec-note">பாடல் முதலில் உலோகாயதர் சொல்வதை வைக்கிறது; பின் அவர்களே ஏற்கும் காட்சியைக் கொண்டே மறுக்கிறது. மூன்றாவது கிளை உரையாசிரியர் தரும் பின்னணி.</p>
+  <div class="tree"><div class="branch"><div class="branch-head"><span class="bnum">1</span><div><h4>உலோகாயதர் கொள்கை</h4>
+<p class="bh-sub">உலகம் அநாதியாக நிலைபெற்றுள்ளது.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">உதிப்பதும் ஈறும்</span><span class="nv">உலகிற்குத் தோற்றமும் நாசமும் உண்டென்று இங்கே கூறுவது என்னை?</span></div><div class="node"><span class="nk">முன்னோர் மதித்து</span><span class="nv">பிரத்தியட்சமாகக் காணப்படாதனவெல்லாம் பிரமாணமன்றென நிச்சயித்து.</span></div><div class="node"><span class="nk">உலகு அநாதியாக மன்னியது</span><span class="nv">இவ்வுலகம் எப்பொழுதும் நிலைபெற்றுள்ளது என்று சொல்வர்.</span></div><div class="node"><span class="nk">முன்னோர்</span><span class="nv">உலோகாயத நூலை உணர்ந்த அறிஞர் — பாடல் அவர்களை அப்படியே மதித்துப் பெயரிடுகிறது.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">2</span><div><h4>மறுப்பு — காட்சியைக் கொண்டே</h4>
+<p class="bh-sub">உலோகாயதர் ஏற்கும் ஒரே பிரமாணத்தாலேயே.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">இப்பூதாதி எல்லாம்</span><span class="nv">இப்பூதங்களும் இவற்றின் காரியமாகிய தேகாதிப் பிரபஞ்சமெல்லாம்.</span></div><div class="node"><span class="nk">விதிப்படி தோற்றி மாய</span><span class="nv">முதல்வன் நியமித்தபடி தோன்றி அழியப் பிரத்தியட்சமாய்க் காணப்படுதலால்.</span></div><div class="node"><span class="nk">மேதினிக்கே</span><span class="nv">பூமியின் கண்ணே.</span></div><div class="node"><span class="nk">அநுமானாதி எடேன்</span><span class="nv">இதைச் சாதிக்க அனுமானம் முதலிய பிரமாணங்களை எடுத்துக் கூறமாட்டேன்.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">3</span><div><h4>பின்னணி — உரைக் குறிப்புகள்</h4>
+<p class="bh-sub">இந்த அதிகரணத்தின் நோக்கமும் மறுக்கப்படும் மதங்களும்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">அதிகரணத்தின் நோக்கம்</span><span class="nv">பிரபஞ்சம் தோன்றி நின்று ஒடுங்கும்; சற்காரிய முறைப்படி; மாயை முதற்காரணம்; ஒரு கருத்தாவால்.</span></div><div class="node"><span class="nk">மறுக்கப்படும் மதங்கள்</span><span class="nv">உலோகாயதர், பௌத்தர், மீமாஞ்சகர், தார்க்கிகர் முதலியோர்.</span></div><div class="node"><span class="nk">காட்சிவாதிகள்</span><span class="nv">அனுமானமும் ஆகமமும் உடன்பாடின்மையால் உலோகாயதர் காட்சிவாதிகள் எனப்படுவர்.</span></div><div class="node"><span class="nk">நான்கு பூதங்கள்</span><span class="nv">உலகிற்கு முதற்காரணம் பிருதிவி, அப்பு, தேயு, வாயு என்பது அவர் கொள்கை.</span></div></div></div></div>
+
+  <div class="sec"><span class="tagn">குரல் 3</span><h3>அய்யாவின் வகுப்பு</h3></div>
+  <p class="sec-note">வகுப்பு 22 · 00:30:12 – 00:42:45, மற்றும் 00:55:17. ஒவ்வொரு அட்டையின் தலைப்பும் அந்த வரியின் இணைப்பு.</p>
+  <div class="gcards"><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L220" target="_blank" rel="noopener">வகுப்பு 22 · 00:30:12</a><h4>மூன்று பாடல், ஒரு தலைப்பு</h4><p class="pull">பாடல் 22 முதல் 24</p><p>உலகம் தோற்ற நாசங்களை உடையது என்பதும், அவற்றைத் தருபவன் ஒருவன் வேண்டும் என்பதும் — இந்த ஒரே தலைப்பின் கீழ் 22 முதல் 24 வரை வரும் என்று தொடங்குகிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L238" target="_blank" rel="noopener">வகுப்பு 22 · 00:32:14</a><h4>எதிராளியை மதித்தே தொடங்குகிறார்</h4><p class="pull">அவர்களை மரியாதை பண்ணி தான் சொன்னாங்க</p><p>பாடல் உலோகாயதரை “முன்னோர்” என்று குறிப்பதைச் சுட்டுகிறார்: மறுக்கப்போகும் தரப்பையும் அறிஞர்கள் என்றே அழைக்கிறார்கள். அடுத்த வரியில் இதை நூலாசிரியர்களின் பண்பாடு என்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L258" target="_blank" rel="noopener">வகுப்பு 22 · 00:34:26</a><h4>அழுகுவதைக் கண்ணால் காண்கிறோம்</h4><p class="pull">லோகாயர்கள் ஒத்துக்கொள்ளக்கூடிய காட்சி பிரமாணத்தை வைத்து</p><p>ஒரு பொருளின் ஒரு பகுதி அழுகுவதை, உடல் முதலியவை அழிவதைக் கண்ணால் காண்கிறோம்; அதிலிருந்து முழு உலகும் தோன்றி அழியும் என்று உணரலாம். அதை உலோகாயதர் ஏற்கும் காட்சியைக் கொண்டே சொல்கிறார் என்பதை அழுத்துகிறார்.</p></div><div class="gcard"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L266" target="_blank" rel="noopener">வகுப்பு 22 · 00:36:24</a><h4>இந்த அதிகரணம் என்ன சாதிக்கப் போகிறது</h4><p>முதல் குறிப்பை வாசிக்கிறார்: பிரபஞ்சம் தோன்றி நின்று ஒடுங்கும், சற்காரிய முறைப்படி, மாயை முதற்காரணமாக, ஒரு கருத்தாவால் — இவை சாதிக்கப்பட, உலோகாயதர், பௌத்தர், மீமாஞ்சகர் முதலியோர் கொள்கைகள் மறுக்கப்படுகின்றன.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L306" target="_blank" rel="noopener">வகுப்பு 22 · 00:40:19</a><h4>அனுமானம் தேவையில்லை</h4><p class="pull">காட்சி பிரமாணமே போதிய சான்று</p><p>பூதங்கள் தோன்றி அழிவதைக் காண்கிறோம்; ஆகவே அவற்றால் ஆன உலகும் தோன்றி அழியும் என்பதற்குக் காட்சியே போதும் — “யான் அநுமானாதி எடேன்” என்பதன் விளக்கம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L318" target="_blank" rel="noopener">வகுப்பு 22 · 00:42:45</a><h4>எதிர்த்தரப்பின் வாதம், அவர்கள் சொல்லிலேயே</h4><p class="pull">உலகம் தோன்றியதை நாங்கள் காணவில்லை</p><p>மறுவாசிப்புக்குப் பின் உலோகாயதர் நிலையைச் சுருக்குகிறார்: உலகம் தோன்றுவதை யாரும் காணவில்லை என்பதே அவர்களுடைய முதல் வாதம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md#L396" target="_blank" rel="noopener">வகுப்பு 22 · 00:55:17</a><h4>வாதத்தின் முறை</h4><p class="pull">ஒரு கருத்தை வைத்தால் அவருடைய கருத்தை கொண்டு அதை மறுத்துக் காட்ட வேண்டும்</p><p>வகுப்பின் இறுதியில் இந்த அதிகரணத்தின் முறையையே சொல்கிறார்: ஒருவர் ஒரு கருத்தை வைத்தால், அவருடைய கருத்தைக் கொண்டே மறுக்க வேண்டும். பாடல் 22 செய்வது இதுவே.</p></div></div>
+
+  <div class="meet">
+    <div class="mbox same"><h4>இருவரும் சந்திக்கும் இடம்</h4><ul>
+      <li>உலோகாயதர் காட்சி ஒன்றையே பிரமாணமாக ஏற்கிறார்கள்.</li>
+      <li>பூதங்களும் உடல் முதலியனவும் தோன்றி அழிவது காட்சியிலேயே தெரிகிறது.</li>
+      <li>ஆகவே அவற்றின் காரியமான உலகமும் தோன்றி அழியும்.</li>
+      <li>இதற்கு அனுமானம் முதலியவற்றை எடுக்கவில்லை.</li>
+    </ul></div>
+    <div class="mbox more"><h4>அய்யா சேர்ப்பது</h4><ul>
+      <li>22, 23, 24 மூன்றையும் ஒரே தலைப்பின் கீழ் வைக்கிறார்.</li>
+      <li>“முன்னோர்” என்ற சொல்லில் எதிர்த்தரப்பின் மேல் உள்ள மரியாதையைச் சுட்டுகிறார்.</li>
+      <li>அழுகும் ஒரு பகுதியிலிருந்து முழுமையை அறியும் அன்றாட எடுத்துக்காட்டு.</li>
+      <li>“அவருடைய கருத்தைக் கொண்டே மறுக்க வேண்டும்” என்று முறையைப் பெயரிட்டுச் சொல்கிறார்.</li>
+    </ul></div>
+  </div>
+
+  <div class="mine"><span class="mtag">என் புரிதல் · உதவியாளர் எழுதியது</span>
+    <p>உலோகாயதர் காட்சியை மட்டுமே ஏற்கிறார்கள். பாடல் அனுமானத்தைக் கொண்டு வந்தால் அவர்கள் அதை ஏற்கமாட்டார்கள். அதனால் ஆசிரியர் அவர்களுடைய கருவியையே எடுக்கிறார். அளவைப் பகுதியில் கற்ற பிரமாணப் பாகுபாடு இங்கே ஒரு வாத உத்தியாகிறது. பாடல் நிறுவுவது ஒன்றை மட்டுமே: உலகம் தோன்றி அழிகிறது. அதைச் செய்பவன் ஒருவன் வேண்டும் என்பது அடுத்த பாடலின் வேலை. இது உதவியாளரின் வாசிப்பு — நூலின் கூற்று அல்ல.</p></div>
+
+  <div class="sec" id="seeds"><span class="tagn">விதைகள் · Seeds</span><h3>இந்தப் பாடலின் வடிவம் இன்று எங்கே தெரிகிறது</h3></div>
+  <p class="seednote"><strong>இது ஒரு விதை — ஒரு கண்டுபிடிப்பு அல்ல.</strong> இங்கே சொல்வது ஒரு கட்டமைப்பு ஒற்றுமை மட்டுமே; நூலின் கூற்று அல்ல, பரிந்துரையும் அல்ல.</p>
+
+  <div class="lens" id="seed-22b"><div class="lens-head"><span class="lh">விதை 22B · Seed</span>
+    <h4>வணிகம் — எதிர்த்தரப்பு ஏற்கும் சான்றில் பேசு</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒரு நிதி அலுவலரிடம் ஒரு திட்டத்தை முன்வைக்கும்போது, அவர் ஏற்கும் சான்று — அவருடைய சொந்த எண்கள் — எதுவோ அதிலேயே பேசுவது. உங்கள் சொந்த அளவுகோலைக் கொண்டு வந்தால், வாதம் தொடங்கும் முன்பே முடிகிறது.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">பாடல் தரும் சோதனை: என் முடிவை, அவர் ஏற்கும் சான்றை மட்டும் கொண்டு நிறுவ முடியுமா? முடிந்தால், மற்ற சான்றுகள் தேவையில்லை.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        பாடலில் எதிர்த்தரப்பின் சான்றே உண்மையைத் தீர்க்கிறது. வணிகத்தில் எதிர்த்தரப்பின் அளவுகோல் தவறானதாக இருக்கலாம்; அதை ஏற்றுப் பேசுவது ஒரு தவறான அளவையை நிலைநிறுத்திவிடலாம். உத்தி ஒன்று; அதன் விலை வேறு.</div>
+    </div></div>
+
+  <div class="lens" id="seed-22s"><div class="lens-head"><span class="lh">விதை 22S · Seed</span>
+    <h4>அறிவியல் — இரு தரப்பும் ஏற்கும் அளவுகோலை முன்பே நிர்ணயித்தல்</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒரு சர்ச்சையைத் தீர்க்க, இரு தரப்பும் முன்பே ஏற்ற அளவுமுறையை (pre-registration) வைத்து அளப்பது — முடிவு வந்த பின் அளவுகோலை மாற்ற முடியாது.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">பாடலின் வடிவம் இதுவே: எதிராளி ஏற்கும் பிரமாணத்தை மட்டும் பயன்படுத்துவதால், முடிவை அவர் மறுக்க வழியில்லை.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        ஏற்றுக்கொண்ட அளவுமுறையே சார்புடையதாக இருக்கலாம்; ஒப்புதல் உண்மைக்கு உத்தரவாதம் அல்ல. மேலும் பாடல் பகுதியிலிருந்து முழுமைக்குச் செல்வதைக் காட்சி என்கிறது; அறிவியல் அதை ஓர் அனுமானமாகவே கணக்கிடும்.</div>
+    </div></div>
+
+  <details class="enblock"><summary>English version — the two seeds</summary><div class="enbody">
+  <p><em>Each of these is a seed: a structural echo, not a recommendation.</em></p>
+  <h5>Seed 22B — Business: argue in the evidence your counterpart accepts</h5>
+  <p>When putting a plan to a finance lead, argue in the evidence they already trust, their own numbers. Bring your own yardstick and the argument is over before it starts.</p>
+  <p>The test this verse suggests: can my conclusion be shown using only the evidence they accept? If so, nothing else is needed.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  In the verse the opponent's own standard settles the truth. In business the counterpart's metric may be the wrong one, and adopting it can entrench a bad measure. Same tactic, different cost.</div>
+  <h5>Seed 22S — Science: fix the yardstick both sides accept in advance</h5>
+  <p>To settle a dispute, measure with a method both sides agreed before the data came in (pre-registration); the yardstick cannot move after the result.</p>
+  <p>That is the verse's shape: by using only the proof the opponent accepts, the conclusion leaves them no way out.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  An agreed method can itself be biased; agreement is not a guarantee of truth. And the verse calls the step from parts to the whole perception, where science would count it as an inference.</div>
+  </div></details>
+
+  <div class="sec" id="sources"><span class="tagn">ஆதாரம்</span><h3>எங்கிருந்து வந்தது, எவ்வளவு நம்பலாம்</h3></div>
+  <div class="tblwrap"><table>
+  <thead><tr><th>பகுதி</th><th>மூலம்</th><th>நிலை</th></tr></thead><tbody>
+  <tr><td>பாடல் வரிகள், பொருள், மனவரைபடம்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/22-ulagam-thotra-naasam/index.html" target="_blank" rel="noopener"><code>22-ulagam-thotra-naasam/index.html</code></a><br><small>உரை: திரு. மு. திருவிளங்கம், 1971, பக். 61–62</small></td>
+    <td><span class="conf hi">உறுதி</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-22/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-22/transcript.md</code></a><br><small>வகுப்பு 22 · 00:30:12 – 00:42:45, 00:55:17</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>“என் புரிதல்”</td><td>இந்தப் பக்கத்திற்காக எழுதப்பட்ட வாசிப்பு — உதவியாளர் எழுதியது</td><td><span class="conf own">வாசிப்பு</span></td></tr>
+  <tr><td>விதைகள்</td><td>மேலே உள்ள மூலங்களிலிருந்து எழுதப்பட்ட ஒப்புமை</td><td><span class="conf mid">ஒப்புமை</span></td></tr>
+  </tbody></table></div>
+  <footer>உலகம் தோற்றநாசங்களையுடையது · முதற் சூத்திரம் · சிவஞான சித்தியார் சுபக்கம். இந்தப் பக்கம் ஒரு துணை, மாற்று அல்ல.</footer>
+</section></main></body></html>

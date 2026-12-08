@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>மூவகைப் பக்கங்கள் — பாடல் 15</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --bg-deep:#f3ede3; --surface:#fffdf9;
+  --ink:#2b2622; --ink-soft:#5c534a; --dim:#8a7f73;
+  --line:rgba(43,38,34,.13); --line-strong:rgba(43,38,34,.28);
+  --author:#b4441f; --author-dim:#f6e6de;
+  --book:#a9761a; --book-dim:#f7eed9;
+  --guru:#1b5a68; --guru-dim:#e0ecef;
+  --sage:#4f6b1e; --sage-dim:#eaf0dd;
+  --plum:#6b3f5e; --plum-dim:#f0e6ee;
+  --font-body:'Noto Sans Tamil','Latha',system-ui,sans-serif;
+  --font-head:'Noto Serif Tamil','Noto Sans Tamil',serif;
+  --font-mono:'IBM Plex Mono','Noto Sans Tamil',monospace;
+  --maxw:1040px; --radius:10px;
+  --shadow:0 1px 2px rgba(43,38,34,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 8% -6%,var(--bg-deep),transparent 70%);
+  background-repeat:no-repeat;background-attachment:fixed}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.32;font-weight:600}
+h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.62rem)}
+h3{font-size:1.1rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+a{color:var(--author);text-decoration:none}
+a:hover{text-decoration:underline}
+small{font-size:.86em;color:var(--dim)}
+.site-head{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;
+  background:rgba(250,247,242,.94);backdrop-filter:blur(10px)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:600;font-size:.98rem;color:var(--ink);margin-right:auto}
+.site-head nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-head nav a{color:var(--dim);font-size:.87rem;padding:.22rem .5rem;border-radius:6px}
+.site-head nav a:hover{color:var(--ink);background:var(--bg-deep);text-decoration:none}
+.site-head nav a.here{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.hero{padding:clamp(2rem,4.6vw,3.2rem) 0 1rem;max-width:800px}
+.hero h1{margin:.35rem 0 .85rem}
+.hero .sub{color:var(--ink-soft);font-size:1.02rem;line-height:1.95;margin:0}
+.crumbs{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);
+  margin:1.4rem 0 0;text-transform:uppercase}
+.crumbs span{margin:0 .4rem;opacity:.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0}
+.chip{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);
+  background:var(--surface);border-radius:100px;padding:.3rem .75rem;color:var(--ink-soft)}
+.chip a{color:var(--ink-soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:2rem 0 .5rem}
+@media(max-width:760px){.legend{grid-template-columns:1fr}}
+.voice{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:.95rem 1.05rem;border-top:3px solid var(--line)}
+.voice.v1{border-top-color:var(--author)} .voice.v2{border-top-color:var(--book)} .voice.v3{border-top-color:var(--guru)}
+.voice .vn{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.voice .vt{font-family:var(--font-head);font-weight:600;font-size:.96rem;margin:.25rem 0 .15rem}
+.voice .vd{font-size:.85rem;color:var(--ink-soft);line-height:1.7;margin:0}
+.callout{background:var(--bg-deep);border:1px solid var(--line);border-left:3px solid var(--dim);
+  border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;font-size:.89rem;
+  color:var(--ink-soft);line-height:1.8}
+.callout strong{color:var(--ink)}
+.sec{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0 .3rem}
+.sec .tagn{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.sec-note{color:var(--dim);font-size:.89rem;margin:.15rem 0 1.1rem;max-width:72ch}
+.verse{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--author);
+  border-radius:var(--radius);padding:1.35rem 1.5rem;margin:0 0 1rem;box-shadow:var(--shadow)}
+.verse p{font-family:var(--font-head);font-size:1.02rem;line-height:2.05;margin:0 0 .1em}
+.verse .vtag{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--author);
+  text-transform:uppercase;display:block;margin-bottom:.7rem}
+.artha{color:var(--ink-soft);font-size:.95rem;line-height:1.95;max-width:74ch;margin:1.1rem 0 0}
+.artha b{color:var(--ink);font-weight:600}
+.tree{display:grid;gap:.85rem;margin:0 0 .5rem}
+.branch{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden}
+.branch-head{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.15rem .85rem;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--book-dim),transparent)}
+.bnum{font-family:var(--font-mono);font-size:.7rem;color:var(--book);border:1px solid var(--book);
+  border-radius:50%;width:1.5rem;height:1.5rem;display:grid;place-items:center;flex:none;margin-top:.15rem}
+.branch-head h4{margin:0 0 .15rem}
+.branch-head .bh-sub{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media(max-width:700px){.nodes{grid-template-columns:1fr}}
+.node{padding:.75rem 1.15rem;border-bottom:1px solid var(--line);min-width:0}
+.node:nth-child(odd){border-right:1px solid var(--line)}
+@media(max-width:700px){.node:nth-child(odd){border-right:none}}
+.node:last-child,.node:nth-last-child(2):nth-child(odd){border-bottom:none}
+.nk{display:block;font-family:var(--font-head);font-weight:600;font-size:.93rem;color:var(--book);margin-bottom:.12rem}
+.nv{display:block;font-size:.86rem;color:var(--ink-soft);line-height:1.75}
+.gcards{display:grid;gap:.85rem}
+.gcard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--guru);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);min-width:0}
+.gcard h4{margin:.15rem 0 .45rem}
+.gcard p{font-size:.92rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .55em}
+.gcard p:last-child{margin-bottom:0}
+a.gmeta{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;color:var(--guru);
+  text-transform:uppercase;display:inline-block;margin-bottom:.3rem;border-bottom:1px dotted var(--guru)}
+a.gmeta:hover{text-decoration:none;background:var(--guru-dim)}
+.gcard.quote{border-left-color:var(--sage);background:linear-gradient(180deg,var(--sage-dim),var(--surface) 55%)}
+.gcard.quote a.gmeta{color:var(--sage);border-bottom-color:var(--sage)}
+.pull{font-family:var(--font-head);font-size:.99rem;line-height:1.85;color:var(--ink);margin:.2rem 0 .5rem}
+.pull::before{content:"\201C"} .pull::after{content:"\201D"}
+.meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 0}
+@media(max-width:760px){.meet{grid-template-columns:1fr}}
+.mbox{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;background:var(--surface);min-width:0}
+.mbox.same{border-top:3px solid var(--sage)} .mbox.more{border-top:3px solid var(--guru)}
+.mbox h4{margin:0 0 .55rem;font-size:.92rem}
+.mbox ul{margin:0;padding-left:1.05rem;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.mbox li{margin-bottom:.4rem} .mbox li:last-child{margin-bottom:0}
+.mine{background:var(--bg-deep);border:1px dashed var(--line-strong);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.1rem 0 0}
+.mine .mtag{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--dim);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.mine p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0}
+/* lens */
+.lens{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);
+  margin:1.2rem 0 0;overflow:hidden;box-shadow:var(--shadow)}
+.lens-head{padding:1.05rem 1.25rem .9rem;background:linear-gradient(180deg,var(--plum-dim),transparent);
+  border-bottom:1px solid var(--line)}
+.lens-head .lh{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;
+  color:var(--plum);text-transform:uppercase;display:block;margin-bottom:.2rem}
+.lens-head h4{font-size:1.05rem;margin:0 0 .2rem}
+.lens-head p{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.lbody{padding:1.1rem 1.25rem 1.25rem}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;margin:0 0 1.05rem}
+.step:last-of-type{margin-bottom:0}
+.snum{font-family:var(--font-mono);font-size:.66rem;color:var(--plum);border:1px solid var(--line-strong);
+  border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;flex:none;margin-top:.2rem}
+.step h5{font-family:var(--font-head);font-size:.93rem;margin:.05rem 0 .3rem;font-weight:600}
+.step p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .45em}
+.step p:last-child{margin:0}
+.step em.en{font-style:normal;color:var(--ink);font-weight:500}
+.breaks{background:var(--bg-deep);border-left:3px solid var(--author);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0 0;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.breaks b{color:var(--author);font-weight:600;display:block;margin-bottom:.2rem;
+  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase}
+.hypo{border:1px solid var(--plum);border-radius:var(--radius);background:var(--plum-dim);
+  padding:1rem 1.2rem;margin:1.2rem 0 0}
+.hypo .ht{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--plum);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.hypo p{font-size:.89rem;line-height:1.85;margin:0 0 .5em;color:var(--ink-soft)}
+.hypo p:last-child{margin:0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin:.8rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:560px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);background:var(--bg-deep)}
+tbody tr:nth-child(even){background:rgba(43,38,34,.018)}
+tbody tr:last-child td{border-bottom:none}
+td code{font-family:var(--font-mono);font-size:.75rem;background:var(--bg-deep);
+  padding:.1rem .3rem;border-radius:4px;overflow-wrap:anywhere}
+.conf{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:.12rem .45rem;border-radius:100px;white-space:nowrap;display:inline-block}
+.conf.hi{background:var(--sage-dim);color:var(--sage)}
+.conf.mid{background:var(--book-dim);color:var(--book)}
+.conf.own{background:var(--bg-deep);color:var(--dim);border:1px solid var(--line)}
+footer{margin:3rem 0 0;padding:1.6rem 0 3rem;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.83rem;line-height:1.8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.branch,.gcard,.lens{animation:fadeUp .45s ease both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.site-head{display:none}body{background:#fff;font-size:11pt}
+ .branch,.gcard,.lens,.verse{box-shadow:none}}
+
+details.enblock{margin:1.6rem 0 0;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:0 1.15rem .2rem}
+details.enblock>summary{cursor:pointer;list-style:none;padding:.85rem 0;
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--plum)}
+details.enblock>summary::-webkit-details-marker{display:none}
+details.enblock>summary::before{content:"\25B8  "}
+details.enblock[open]>summary::before{content:"\25BE  "}
+details.enblock[open]{padding-bottom:1rem}
+.enbody{border-top:1px solid var(--line);padding-top:1rem}
+.enbody h5{font-family:var(--font-head);font-size:.95rem;margin:1.1rem 0 .35rem;font-weight:600;color:var(--ink)}
+.enbody h5:first-child{margin-top:0}
+.enbody p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:0 0 .7em}
+.enbody p:last-child{margin-bottom:0}
+.enbody table{min-width:520px}
+.enbody .breaks{margin-top:.7rem}
+
+.seednote{background:var(--bg-deep);border-left:3px solid var(--plum);border-radius:8px;
+  padding:.85rem 1.05rem;font-size:.86rem;line-height:1.85;color:var(--ink-soft);margin:0 0 1rem}
+.seednote strong{color:var(--ink);font-weight:600}
+.seednote a{color:var(--plum);text-decoration:underline;text-decoration-color:rgba(107,63,94,.35)}
+</style></head>
+<body>
+<header class="site-head"><div class="wrap"><span class="brand">சிவஞான சித்தியார் · சுபக்கம்</span>
+<nav><a href="padal-01-vinayaka-vanakkam.html">1</a><a href="padal-02-paraciva-vanakkam.html">2</a><a href="padal-03-nulin-vazhi.html">3</a><a href="padal-04-nutaliya-porul.html">4</a><a href="padal-05-avaiyadakkam-1.html">5</a><a href="padal-06-avaiyadakkam-2.html">6</a><a href="padal-07-muvakai-alavai.html">7</a><a href="padal-08-alavai-ilakkanam.html">8</a><a href="padal-09-naalvakai-kaatchi.html">9</a><a href="padal-10-paakupaadu.html">10</a><a href="padal-11-iyalpu-vaikal.html">11</a><a href="padal-12-indiriya-maanatha.html">12</a><a href="padal-13-thanvedhanai-yoga.html">13</a><a href="padal-14-thanporuttu-anumanam.html">14</a><a class="here" href="padal-15-moovagai-pakkam.html">15</a><a href="padal-21-pathi-unmai.html">21</a><a href="padal-22-ulagam-thotra-naasam.html">22</a><a href="padal-23-thotra-naasam-karutha.html">23</a><a href="padal-24-ithuvum-athu.html">24</a><a href="padal-25-ilporul-thondradhu.html">25</a><a href="padal-26-ullathu-thondrum.html">26</a><a href="padal-27-thaan-thondri.html">27</a><a href="padal-28-kaayam-pol.html">28</a><a href="class-verse-map.html">வரைபடம்</a><a href="#seeds">விதைகள்</a><a href="#sources">ஆதாரம்</a><a href="https://github.com/sm4607/Saiva-Siddhantam" target="_blank" rel="noopener">தொகுப்பு ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="crumbs">ஞானபாதம் <span>/</span> பாடல் 15 <span>/</span> பக். 31–32</p>
+  <h1>பொருள் இருக்கும் இடம், உவமை, பொருள் இல்லாத இடம்</h1>
+  <p class="sub">அனுமானம் ஓர் இடத்தில் நின்று பேசுவதில்லை; மூன்று இடங்களில் நிற்கிறது. அவற்றுள் ஒன்று, துணியப்படும் பொருள் இல்லவே இல்லாத இடம்.</p>
+  <div class="chips"><span class="chip">பாடல் 15 · அறிமுகம்</span><span class="chip">3 பக்கங்கள்</span><span class="chip">பக்கம் · சபக்கம் · விபக்கம்</span><span class="chip"><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/15-moovagai-pakkam/index.html" target="_blank" rel="noopener">மூலப் பக்கம் ↗</a></span></div>
+</section>
+<section>
+  <div class="legend">
+    <div class="voice v1"><span class="vn">குரல் 1</span><div class="vt">அருணந்தி சிவாச்சாரியார்</div><p class="vd">பாடல். நான்கு அடிகள்.</p></div>
+    <div class="voice v2"><span class="vn">குரல் 2</span><div class="vt">திரு. மு. திருவிளங்கம்</div><p class="vd">உரை. மூன்று பக்கங்கள், மலை–அடுக்களை–தடாகம் எடுத்துக்காட்டு.</p></div>
+    <div class="voice v3"><span class="vn">குரல் 3</span><div class="vt">கம்பவாரிதி இலங்கை திரு. ஜெயராஜ் அய்யா</div><p class="vd">வகுப்பு 23 · 00:32 – 00:45. பாடல் 14-இன் போதே பக்கத்தை முன்னறிவிக்கிறார்.</p></div>
+  </div>
+  <div class="callout"><strong>இந்தப் பக்கத்தை நம்பும் முன்.</strong> இந்தப் பக்கத்தின் குரல் 3 வகுப்பு 23-இலிருந்து மட்டும். அதில் பெரும்பகுதி உரையை வாசிப்பது; அய்யாவின் சொந்த விளக்கம் சுருக்கமானது. பாடல் 14-இன் வாசிப்பின்போதே (00:28 – 00:30) பக்கத்தைப் பற்றிப் பேசுகிறார்; அதுவும் இங்கே உள்ளது. வகுப்புக் குறிப்புகள் தானியங்கி எழுத்துவடிவம் (ASR); கலைச்சொற்கள் மட்டும் பகுதியாகத் திருத்தப்பட்டவை — ஒலியோடு ஒப்பிடவில்லை. மாணவர் பகிர்வுகள் அய்யாவின் குரலில் சேர்க்கப்படவில்லை. பாடல் வரிகள் 1971 அச்சுப்படியின் ஸ்கேனோடு ஒப்பிடப்பட்டவை.</div>
+</section>
+<section class="song">
+  <div class="verse"><span class="vtag">குரல் 1 · மூலம்</span>
+    <p>மூன்று பக்கம் பக்கநிகர் பக்க நிகரில் பக்கமெனத்</p>
+    <p>தோன்றும் பக்கந் துணிபொருளுக் கிடமா முவமை நிகர்பக்கம்</p>
+    <p>ஆன்ற பொருள்சென் றடையாத விடமா நிகரில் பக்கமுதல்</p>
+    <p>ஏன்ற விரண்டும் பொருளுண்மைக் கிடமா மொன்று பொருளின்றாம்.</p>
+  </div>
+  <p class="artha"><b>சுருக்கம்.</b> பக்கம், சபக்கம், விபக்கம் எனப் பக்கம் மூன்றுவகைப்படும். கருத்தினாலே துணியப்படும் பொருளிருக்குமிடம் பக்கம்; அதற்கு உதாரணமாய்க் காட்சியினாலே துணிந்த பொருளிருக்குமிடம் சபக்கம்; துணிந்த பொருளில்லாதவிடம் விபக்கம். முன்னைய இரண்டும் பொருளுண்மையைச் சாதிக்கும்; பின்னையது அஃதில்லையென்றறிதற்கு இடமாம்.</p>
+
+  <div class="sec"><span class="tagn">குரல் 2</span><h3>உரையாசிரியரின் மனவரைபடம்</h3></div>
+  <p class="sec-note">பாடல் மூன்று இடங்களை வரையறுத்து, பின் அவற்றை இரண்டு பணிகளாகப் பிரிக்கிறது: பொருள் உண்டென்பதற்கு இரண்டு, இல்லையென்பதற்கு ஒன்று.</p>
+  <div class="tree"><div class="branch"><div class="branch-head"><span class="bnum">1</span><div><h4>பக்கம்</h4>
+<p class="bh-sub">துணிபொருளுக்கு இடம் — ஐயுற்றுத் துணியப்படும் பொருள் இருக்கும் இடம்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">எ.கா. மலை</span><span class="nv">“இம்மலை நெருப்புடைத்து” — துணியும் பொருள் நெருப்பு, அது இருக்குமிடம் மலை.</span></div><div class="node"><span class="nk">கருத்தினால் துணிதல்</span><span class="nv">இங்கே பொருள் கண்ணுக்குத் தெரியவில்லை; கருத்தினாலேயே துணியப்படுகிறது.</span></div><div class="node"><span class="nk">பக்கம் — சார்பு</span><span class="nv">உரையாசிரியர் தரும் சொற்பொருள்.</span></div><div class="node"><span class="nk">ஏது</span><span class="nv">புகை — நெருப்பை அறிவிக்கும் காரியவேது (பாடல் 16-இல் விரிவு).</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">2</span><div><h4>நிகர்பக்கம் · சபக்கம்</h4>
+<p class="bh-sub">உவமை — துணியப்படும் பொருளுக்கு உதாரணமாகும் இடம்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">எ.கா. அடுக்களை</span><span class="nv">காட்சியினாலே துணிந்த நெருப்பு இருக்குமிடம்.</span></div><div class="node"><span class="nk">காட்சியால் துணிந்தது</span><span class="nv">உதாரணமாகும் தகுதி — அங்கே பொருள் ஏற்கனவே கண்ணால் உறுதியானது.</span></div><div class="node"><span class="nk">சமபக்கம்</span><span class="nv">சமம் — நிகர்; அதை நோக்கி நிகர்பக்கம் என்றார்.</span></div><div class="node"><span class="nk">உண்மைக்கு இடம்</span><span class="nv">பக்கமும் சபக்கமும் பொருள் உண்டென அறிதற்கு இடமாம்.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">3</span><div><h4>நிகரில்பக்கம் · விபக்கம்</h4>
+<p class="bh-sub">ஆன்ற பொருள் சென்றடையாத இடம்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">எ.கா. தடாகம்</span><span class="nv">துணிந்த பொருள் — நெருப்பு — இல்லாத இடம்.</span></div><div class="node"><span class="nk">விஷமபக்கம்</span><span class="nv">விஷமம் — நிகரின்மை; அதை நோக்கி நிகரில்பக்கம் என்றார்.</span></div><div class="node"><span class="nk">இன்மைக்கு இடம்</span><span class="nv">“ஒன்று பொருளின்றாம்” — பொருள் இல்லையென்று அறிதற்கு இடம்.</span></div><div class="node"><span class="nk">மூன்றின் உணர்ச்சி</span><span class="nv">ஒருபொருளை அனுமித்தறிதற்கு மூன்றின் உணர்ச்சியும் வேண்டப்படும்.</span></div></div></div></div>
+
+  <div class="sec"><span class="tagn">குரல் 3</span><h3>அய்யாவின் வகுப்பு</h3></div>
+  <p class="sec-note">வகுப்பு 23 · 00:29:27 – 00:44:53 (பாடல் 14-இல் முன்னறிவிப்பு, பின் பாடல் 15 வாசிப்பும் மறுவாசிப்பும்). ஒவ்வொரு அட்டையின் தலைப்பும் அந்த வரியின் இணைப்பு.</p>
+  <div class="gcards"><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md#L252" target="_blank" rel="noopener">வகுப்பு 23 · 00:29:27</a><h4>பொருள் இல்லாத இடமும் ஒரு பாடம்</h4><p class="pull">பொருள் இல்லாத இடம் ஒன்று இருக்கிறது</p><p>பாடல் 14-ஐப் படிக்கும்போதே, பொருள் இருக்கும் இடம் மட்டுமல்ல, அது ஒருபோதும் இருக்காத இடமும் அனுமானத்தின் பகுதி என்று முன்னறிவிக்கிறார் — பாடல் 15-இன் விபக்கம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md#L272" target="_blank" rel="noopener">வகுப்பு 23 · 00:34:09</a><h4>பக்கம் என்பது முடிவெடுக்கும் இடம்</h4><p class="pull">நாங்கள் எங்கே ஒரு பொருளை தீர்மானிக்க போகிறோமோ அது அந்த இடமாக இருப்பது பக்கம்</p><p>“துணிபொருளுக்கு இடம்” என்ற உரையின் சொல்லை எளிமையாக்குகிறார்: நாம் எதைப் பற்றி முடிவு செய்யப் போகிறோமோ அந்த இடமே பக்கம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md#L284" target="_blank" rel="noopener">வகுப்பு 23 · 00:35:46</a><h4>இரண்டு உண்மைக்கு, ஒன்று இன்மைக்கு</h4><p class="pull">பக்கமும் சவக்கமும் பொருள் இருக்கிறது என்று சொல்வதற்கான இடம்</p><p>(ASR “சவக்கம்” = சபக்கம்.) அடுத்த வரியில் விபக்கம் பொருள் இல்லை என்பதைக் காட்டும் இடம் என்கிறார் — பாடலின் நான்காம் அடியின் பிரிவு.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md#L304" target="_blank" rel="noopener">வகுப்பு 23 · 00:39:34</a><h4>மலை, அடுக்களை, தடாகம்</h4><p class="pull">மூன்றின் உணர்ச்சியும் வேண்டப்படும்</p><p>உரையின் எடுத்துக்காட்டை முழுமையாக வாசிக்கிறார்: மலை பக்கம், அடுக்களை சபக்கம், தடாகம் விபக்கம். மூன்றையும் அறிந்தாலே அனுமானம் நிற்கும்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md#L310" target="_blank" rel="noopener">வகுப்பு 23 · 00:40:33</a><h4>சொற்களின் வேர்</h4><p class="pull">பக்கம் என்றால் சார்பு</p><p>இரண்டாம் குறிப்பை வாசிக்கிறார்: நிகர்பக்கம் சமபக்கத்தையும், நிகரில்பக்கம் விஷமபக்கத்தையும் நோக்கிய தமிழ்ப் பெயர்கள்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md#L334" target="_blank" rel="noopener">வகுப்பு 23 · 00:44:53</a><h4>மூன்று இடங்கள் முடிந்தன; அடுத்தது ஏது</h4><p class="pull">அடுத்ததாக ஏது வேண்டும்</p><p>பொருள் இருக்கும் இடம், அதற்கு நிகரான இடம், நிகரில்லாத இடம் என்று தொகுத்துவிட்டு, அனுமானத்துக்கு அடுத்துத் தேவையானது ஏது என்று பாடல் 16-க்கு வழிவிடுகிறார்.</p></div></div>
+
+  <div class="meet">
+    <div class="mbox same"><h4>இருவரும் சந்திக்கும் இடம்</h4><ul>
+      <li>பக்கம் மூன்று: பக்கம், நிகர்பக்கம் (சபக்கம்), நிகரில்பக்கம் (விபக்கம்).</li>
+      <li>மலை, அடுக்களை, தடாகம் என்ற ஒரே எடுத்துக்காட்டு.</li>
+      <li>முதல் இரண்டும் பொருள் உண்மைக்கு; மூன்றாவது இன்மைக்கு.</li>
+      <li>நிகர் — சமம், நிகரின்மை — விஷமம், பக்கம் — சார்பு.</li>
+    </ul></div>
+    <div class="mbox more"><h4>அய்யா சேர்ப்பது</h4><ul>
+      <li>பாடல் 14-இன் போதே, பொருள் இல்லாத இடத்தை முன்னறிவிக்கிறார்.</li>
+      <li>பக்கத்தை “நாம் முடிவு செய்யப் போகும் இடம்” என்று எளிமையாக்குகிறார்.</li>
+      <li>மூன்று இடங்களையும் ஒரே வரியில் தொகுத்து, ஏது என்ற அடுத்த படிக்கு இணைக்கிறார்.</li>
+      <li>இதற்கு முந்தைய வகுப்பு 22-இல், பாடல் 23-ஐ முடிக்கும்போதே, உண்மை சொல்ல “இந்தப் பக்கங்கள்” எல்லாம் வேண்டும் என்று முன்னறிவித்திருக்கிறார்.</li>
+    </ul></div>
+  </div>
+
+  <div class="mine"><span class="mtag">என் புரிதல் · உதவியாளர் எழுதியது</span>
+    <p>முதல் இரண்டு பக்கங்களை எதிர்பார்க்கலாம் — ஐயமுள்ள இடமும், உறுதியான உதாரணமும். பாடல் மூன்றாவதையும் கட்டாயமாக்குகிறது: பொருள் சென்றடையாத இடம். அதாவது ஓர் அனுமானம் ஓர் உதாரணத்தின் மேல் மட்டும் நிற்பதில்லை; எதிர் உதாரணமும் அதன் பகுதி. பாடல் 14 அவிநாபாவம் என்றது; அதைச் சோதிக்கும் இடம் இங்கே தரப்படுகிறது. இது உதவியாளரின் வாசிப்பு — நூலின் கூற்று அல்ல.</p></div>
+
+  <div class="sec" id="seeds"><span class="tagn">விதைகள் · Seeds</span><h3>இந்தப் பாடலின் வடிவம் இன்று எங்கே தெரிகிறது</h3></div>
+  <p class="seednote"><strong>இது ஒரு விதை — ஒரு கண்டுபிடிப்பு அல்ல.</strong> இங்கே சொல்வது ஒரு கட்டமைப்பு ஒற்றுமை மட்டுமே; நூலின் கூற்று அல்ல, பரிந்துரையும் அல்ல.</p>
+
+  <div class="lens" id="seed-15b"><div class="lens-head"><span class="lh">விதை 15B · Seed</span>
+    <h4>வணிகம் — ஒரு வாடிக்கையாளர் முடிவுக்கு மூன்று இடங்கள்</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">“இந்த வாடிக்கையாளருக்கு எங்கள் தீர்வு பொருந்தும்” என்பது ஒரு பக்கம் — முடிவு செய்ய வேண்டிய இடம். அதற்கு ஒரு சபக்கம் வேண்டும்: ஏற்கனவே கண்ணால் கண்டு உறுதியான ஒரு வாடிக்கையாளர் (reference customer).</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">பாடல் சேர்க்கும் மூன்றாவது இடம்தான் பெரும்பாலும் விடுபடுகிறது: தீர்வு பொருந்தாமல் போன வாடிக்கையாளர். அது எங்கே, ஏன் பொருந்தவில்லை என்று தெரியாவிட்டால், “பொருந்தும்” என்ற முடிவு ஒரு பக்க வாதமே.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        தடாகத்தில் நெருப்பு இல்லை என்பது இயல்பாகவே உறுதி; வணிகத்தில் “பொருந்தாத வாடிக்கையாளர்” பல காரணங்களால் வேறுபடுகிறார் — விலை, நேரம், ஆட்கள். ஆகவே அவரது இன்மை தூய்மையான சான்று அல்ல. மேலும் நூல் உறுதியைத் தேடுகிறது; வணிகம் பெறுவது நிகழ்தகவு மட்டுமே.</div>
+    </div></div>
+
+  <div class="lens" id="seed-15s"><div class="lens-head"><span class="lh">விதை 15S · Seed</span>
+    <h4>அறிவியல் — எதிர்க் கட்டுப்பாடு (negative control)</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒரு பரிசோதனையில், விளைவு எதிர்பார்க்கப்படும் மாதிரி (பக்கம்), விளைவு தெரிந்த நேர்க் கட்டுப்பாடு (சபக்கம்), விளைவு இருக்கக்கூடாத எதிர்க் கட்டுப்பாடு (விபக்கம்) — மூன்றும் வேண்டும்.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">எதிர்க் கட்டுப்பாட்டிலும் விளைவு தெரிந்தால், அளவீட்டிலேயே பிழை. பாடல் சொல்லும் “மூன்றின் உணர்ச்சியும் வேண்டும்” என்பதன் நடைமுறை வடிவம் இது.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        நூலின் விபக்கம் காட்சியால் ஏற்கனவே தெரிந்த இன்மை; அறிவியலின் கட்டுப்பாடு வடிவமைக்கப்பட்டு, சீரற்ற முறையில் ஒதுக்கப்படுகிறது, அதன் முடிவு புள்ளியியல் — உறுதி அல்ல. அமைப்பு ஒன்று; அறிவின் வகை வேறு.</div>
+    </div></div>
+
+  <details class="enblock"><summary>English version — the two seeds</summary><div class="enbody">
+  <p><em>Each of these is a seed: a structural echo, not a recommendation.</em></p>
+  <h5>Seed 15B — Business: three places for one customer decision</h5>
+  <p>“Our solution fits this customer” is the pakkam, the place to be decided. It needs a sapakkam: a reference customer where the fit has already been seen.</p>
+  <p>The verse adds the third place most teams skip: a customer where it did not fit. Without knowing where and why it failed, “it fits” is a one-sided argument.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  A pond lacks fire by its nature; a customer who did not fit differs in many ways at once — price, timing, people — so the absence is never clean. The verse seeks certainty; a business gets probability at best.</div>
+  <h5>Seed 15S — Science: the negative control</h5>
+  <p>An experiment needs the sample in question (pakkam), a positive control where the effect is known (sapakkam), and a negative control where the effect must not appear (vipakkam).</p>
+  <p>If the negative control shows the effect, the measurement itself is at fault. This is the working form of “all three must be known”.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  The verse's vipakkam is an absence already known by observation; a scientific control is designed and randomised, and its result is statistical, not certain. Same layout, different kind of knowing.</div>
+  </div></details>
+
+  <div class="sec" id="sources"><span class="tagn">ஆதாரம்</span><h3>எங்கிருந்து வந்தது, எவ்வளவு நம்பலாம்</h3></div>
+  <div class="tblwrap"><table>
+  <thead><tr><th>பகுதி</th><th>மூலம்</th><th>நிலை</th></tr></thead><tbody>
+  <tr><td>பாடல் வரிகள், பொருள், மனவரைபடம்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/15-moovagai-pakkam/index.html" target="_blank" rel="noopener"><code>15-moovagai-pakkam/index.html</code></a><br><small>உரை: திரு. மு. திருவிளங்கம், 1971, பக். 31–32</small></td>
+    <td><span class="conf hi">உறுதி</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-23/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-23/transcript.md</code></a><br><small>வகுப்பு 23 · 00:29:27 – 00:44:53</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>“என் புரிதல்”</td><td>இந்தப் பக்கத்திற்காக எழுதப்பட்ட வாசிப்பு — உதவியாளர் எழுதியது</td><td><span class="conf own">வாசிப்பு</span></td></tr>
+  <tr><td>விதைகள்</td><td>மேலே உள்ள மூலங்களிலிருந்து எழுதப்பட்ட ஒப்புமை</td><td><span class="conf mid">ஒப்புமை</span></td></tr>
+  </tbody></table></div>
+  <footer>மூவகைப் பக்கங்கள் · ஞானபாதம் · சிவஞான சித்தியார் சுபக்கம். இந்தப் பக்கம் ஒரு துணை, மாற்று அல்ல.</footer>
+</section></main></body></html>
