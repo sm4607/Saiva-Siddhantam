@@ -1,0 +1,5 @@
+line	time	wrong	right	term	evidence	certainty	decision	glossary
+10	00:00:25	கம்ப பாரதி	கம்பவாரிதி	கம்பவாரிதி	master list	ask	applied	
+44	00:02:52	நிகழ்ந்த தேவர்	மெய்கண்ட தேவர்	மெய்கண்ட தேவர்	master list	ask	applied	
+70	00:04:19	சிவபாதசுந்தரனார்	சிவபாத சுந்தரனார்	சிவபாத சுந்தரனார்	master list	auto	auto-applied	
+290	00:24:33	நாள்வாய்	நால்வாய்	நால்வாய்	master list	ask	applied	

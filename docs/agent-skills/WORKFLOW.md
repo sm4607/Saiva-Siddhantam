@@ -82,13 +82,13 @@ There is no guide for this step yet. These are the steps as agreed so far.
 
 This repository is public, so business proposals and firm details stay out of it.
 
-## Where things stand (2026-11-20, after batch 2)
+## Where things stand (2026-12-08, after batch 4)
 
 | Step | Done | Next |
 |---|---|---|
-| 1 | Mind maps for songs 1–15 and 21–23 · 152 words in the master list, 151 confirmed | Songs 16 onward, as classes reach them |
-| 2 | Classes 1–23 corrected for key terms, mapped as அறிமுகம் or மையம் | Classes 24 and 25 |
-| 3 | Pages for songs 1–12; song 12 uses classes 13, 15, 16, 17 | Songs 13, 14, 21 |
+| 1 | Mind maps for songs 1–15 and 21–28 · 172 words in the master list, 171 confirmed | Songs 29–39, which classes 26–31 already teach |
+| 2 | Classes 1–31 corrected for key terms and mapped; classes 24–31 came in processed with Sarvam.ai | Class 32 onward |
+| 3 | Pages for songs 1–14, 21, 24, 25; every pull quote is an exact substring of its cited line | Songs 15, 22, 23, 26–28 |
 | 4 | 24 seeds · three private business notes, the third from seed 8B | Your own seed picks |
 
 Open items:

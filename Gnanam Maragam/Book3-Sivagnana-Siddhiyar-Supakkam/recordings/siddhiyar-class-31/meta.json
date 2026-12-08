@@ -1,0 +1,20 @@
+{
+  "slug": "siddhiyar-class-31",
+  "date": "unknown",
+  "songs": [
+    39
+  ],
+  "status": "terms-corrected",
+  "source_file": "சித்தியார்_வகுப்பு_31.txt",
+  "audio_file": "சித்தியார் வகுப்பு 31.mp3",
+  "audio_committed": false,
+  "source_channel": "https://www.youtube.com/@KarkaUyarValluvam",
+  "source_url": "",
+  "model": "platform upload (json segments re-timed)",
+  "mode": "codemix",
+  "language": "ta-IN",
+  "diarization": true,
+  "keyterms_used": 172,
+  "duration_seconds": 3586,
+  "generated_at": "2026-12-08T12:07:15+00:00"
+}
