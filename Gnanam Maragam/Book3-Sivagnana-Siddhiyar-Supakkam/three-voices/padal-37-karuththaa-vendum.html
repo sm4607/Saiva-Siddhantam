@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>கருத்தா ஒருவன் வேண்டும் — பாடல் 37</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --bg-deep:#f3ede3; --surface:#fffdf9;
+  --ink:#2b2622; --ink-soft:#5c534a; --dim:#8a7f73;
+  --line:rgba(43,38,34,.13); --line-strong:rgba(43,38,34,.28);
+  --author:#b4441f; --author-dim:#f6e6de;
+  --book:#a9761a; --book-dim:#f7eed9;
+  --guru:#1b5a68; --guru-dim:#e0ecef;
+  --sage:#4f6b1e; --sage-dim:#eaf0dd;
+  --plum:#6b3f5e; --plum-dim:#f0e6ee;
+  --font-body:'Noto Sans Tamil','Latha',system-ui,sans-serif;
+  --font-head:'Noto Serif Tamil','Noto Sans Tamil',serif;
+  --font-mono:'IBM Plex Mono','Noto Sans Tamil',monospace;
+  --maxw:1040px; --radius:10px;
+  --shadow:0 1px 2px rgba(43,38,34,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 8% -6%,var(--bg-deep),transparent 70%);
+  background-repeat:no-repeat;background-attachment:fixed}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.32;font-weight:600}
+h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.62rem)}
+h3{font-size:1.1rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+a{color:var(--author);text-decoration:none}
+a:hover{text-decoration:underline}
+small{font-size:.86em;color:var(--dim)}
+.site-head{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;
+  background:rgba(250,247,242,.94);backdrop-filter:blur(10px)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:600;font-size:.98rem;color:var(--ink);margin-right:auto}
+.site-head nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-head nav a{color:var(--dim);font-size:.87rem;padding:.22rem .5rem;border-radius:6px}
+.site-head nav a:hover{color:var(--ink);background:var(--bg-deep);text-decoration:none}
+.site-head nav a.here{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.hero{padding:clamp(2rem,4.6vw,3.2rem) 0 1rem;max-width:800px}
+.hero h1{margin:.35rem 0 .85rem}
+.hero .sub{color:var(--ink-soft);font-size:1.02rem;line-height:1.95;margin:0}
+.crumbs{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);
+  margin:1.4rem 0 0;text-transform:uppercase}
+.crumbs span{margin:0 .4rem;opacity:.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0}
+.chip{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);
+  background:var(--surface);border-radius:100px;padding:.3rem .75rem;color:var(--ink-soft)}
+.chip a{color:var(--ink-soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:2rem 0 .5rem}
+@media(max-width:760px){.legend{grid-template-columns:1fr}}
+.voice{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:.95rem 1.05rem;border-top:3px solid var(--line)}
+.voice.v1{border-top-color:var(--author)} .voice.v2{border-top-color:var(--book)} .voice.v3{border-top-color:var(--guru)}
+.voice .vn{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.voice .vt{font-family:var(--font-head);font-weight:600;font-size:.96rem;margin:.25rem 0 .15rem}
+.voice .vd{font-size:.85rem;color:var(--ink-soft);line-height:1.7;margin:0}
+.callout{background:var(--bg-deep);border:1px solid var(--line);border-left:3px solid var(--dim);
+  border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;font-size:.89rem;
+  color:var(--ink-soft);line-height:1.8}
+.callout strong{color:var(--ink)}
+.sec{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0 .3rem}
+.sec .tagn{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.sec-note{color:var(--dim);font-size:.89rem;margin:.15rem 0 1.1rem;max-width:72ch}
+.verse{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--author);
+  border-radius:var(--radius);padding:1.35rem 1.5rem;margin:0 0 1rem;box-shadow:var(--shadow)}
+.verse p{font-family:var(--font-head);font-size:1.02rem;line-height:2.05;margin:0 0 .1em}
+.verse .vtag{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--author);
+  text-transform:uppercase;display:block;margin-bottom:.7rem}
+.artha{color:var(--ink-soft);font-size:.95rem;line-height:1.95;max-width:74ch;margin:1.1rem 0 0}
+.artha b{color:var(--ink);font-weight:600}
+.tree{display:grid;gap:.85rem;margin:0 0 .5rem}
+.branch{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden}
+.branch-head{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.15rem .85rem;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--book-dim),transparent)}
+.bnum{font-family:var(--font-mono);font-size:.7rem;color:var(--book);border:1px solid var(--book);
+  border-radius:50%;width:1.5rem;height:1.5rem;display:grid;place-items:center;flex:none;margin-top:.15rem}
+.branch-head h4{margin:0 0 .15rem}
+.branch-head .bh-sub{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media(max-width:700px){.nodes{grid-template-columns:1fr}}
+.node{padding:.75rem 1.15rem;border-bottom:1px solid var(--line);min-width:0}
+.node:nth-child(odd){border-right:1px solid var(--line)}
+@media(max-width:700px){.node:nth-child(odd){border-right:none}}
+.node:last-child,.node:nth-last-child(2):nth-child(odd){border-bottom:none}
+.nk{display:block;font-family:var(--font-head);font-weight:600;font-size:.93rem;color:var(--book);margin-bottom:.12rem}
+.nv{display:block;font-size:.86rem;color:var(--ink-soft);line-height:1.75}
+.gcards{display:grid;gap:.85rem}
+.gcard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--guru);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);min-width:0}
+.gcard h4{margin:.15rem 0 .45rem}
+.gcard p{font-size:.92rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .55em}
+.gcard p:last-child{margin-bottom:0}
+a.gmeta{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;color:var(--guru);
+  text-transform:uppercase;display:inline-block;margin-bottom:.3rem;border-bottom:1px dotted var(--guru)}
+a.gmeta:hover{text-decoration:none;background:var(--guru-dim)}
+.gcard.quote{border-left-color:var(--sage);background:linear-gradient(180deg,var(--sage-dim),var(--surface) 55%)}
+.gcard.quote a.gmeta{color:var(--sage);border-bottom-color:var(--sage)}
+.pull{font-family:var(--font-head);font-size:.99rem;line-height:1.85;color:var(--ink);margin:.2rem 0 .5rem}
+.pull::before{content:"\201C"} .pull::after{content:"\201D"}
+.meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 0}
+@media(max-width:760px){.meet{grid-template-columns:1fr}}
+.mbox{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;background:var(--surface);min-width:0}
+.mbox.same{border-top:3px solid var(--sage)} .mbox.more{border-top:3px solid var(--guru)}
+.mbox h4{margin:0 0 .55rem;font-size:.92rem}
+.mbox ul{margin:0;padding-left:1.05rem;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.mbox li{margin-bottom:.4rem} .mbox li:last-child{margin-bottom:0}
+.mine{background:var(--bg-deep);border:1px dashed var(--line-strong);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.1rem 0 0}
+.mine .mtag{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--dim);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.mine p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0}
+/* lens */
+.lens{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);
+  margin:1.2rem 0 0;overflow:hidden;box-shadow:var(--shadow)}
+.lens-head{padding:1.05rem 1.25rem .9rem;background:linear-gradient(180deg,var(--plum-dim),transparent);
+  border-bottom:1px solid var(--line)}
+.lens-head .lh{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;
+  color:var(--plum);text-transform:uppercase;display:block;margin-bottom:.2rem}
+.lens-head h4{font-size:1.05rem;margin:0 0 .2rem}
+.lens-head p{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.lbody{padding:1.1rem 1.25rem 1.25rem}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;margin:0 0 1.05rem}
+.step:last-of-type{margin-bottom:0}
+.snum{font-family:var(--font-mono);font-size:.66rem;color:var(--plum);border:1px solid var(--line-strong);
+  border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;flex:none;margin-top:.2rem}
+.step h5{font-family:var(--font-head);font-size:.93rem;margin:.05rem 0 .3rem;font-weight:600}
+.step p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .45em}
+.step p:last-child{margin:0}
+.step em.en{font-style:normal;color:var(--ink);font-weight:500}
+.breaks{background:var(--bg-deep);border-left:3px solid var(--author);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0 0;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.breaks b{color:var(--author);font-weight:600;display:block;margin-bottom:.2rem;
+  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase}
+.hypo{border:1px solid var(--plum);border-radius:var(--radius);background:var(--plum-dim);
+  padding:1rem 1.2rem;margin:1.2rem 0 0}
+.hypo .ht{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--plum);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.hypo p{font-size:.89rem;line-height:1.85;margin:0 0 .5em;color:var(--ink-soft)}
+.hypo p:last-child{margin:0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin:.8rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:560px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);background:var(--bg-deep)}
+tbody tr:nth-child(even){background:rgba(43,38,34,.018)}
+tbody tr:last-child td{border-bottom:none}
+td code{font-family:var(--font-mono);font-size:.75rem;background:var(--bg-deep);
+  padding:.1rem .3rem;border-radius:4px;overflow-wrap:anywhere}
+.conf{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:.12rem .45rem;border-radius:100px;white-space:nowrap;display:inline-block}
+.conf.hi{background:var(--sage-dim);color:var(--sage)}
+.conf.mid{background:var(--book-dim);color:var(--book)}
+.conf.own{background:var(--bg-deep);color:var(--dim);border:1px solid var(--line)}
+footer{margin:3rem 0 0;padding:1.6rem 0 3rem;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.83rem;line-height:1.8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.branch,.gcard,.lens{animation:fadeUp .45s ease both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.site-head{display:none}body{background:#fff;font-size:11pt}
+ .branch,.gcard,.lens,.verse{box-shadow:none}}
+
+details.enblock{margin:1.6rem 0 0;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:0 1.15rem .2rem}
+details.enblock>summary{cursor:pointer;list-style:none;padding:.85rem 0;
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--plum)}
+details.enblock>summary::-webkit-details-marker{display:none}
+details.enblock>summary::before{content:"\25B8  "}
+details.enblock[open]>summary::before{content:"\25BE  "}
+details.enblock[open]{padding-bottom:1rem}
+.enbody{border-top:1px solid var(--line);padding-top:1rem}
+.enbody h5{font-family:var(--font-head);font-size:.95rem;margin:1.1rem 0 .35rem;font-weight:600;color:var(--ink)}
+.enbody h5:first-child{margin-top:0}
+.enbody p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:0 0 .7em}
+.enbody p:last-child{margin-bottom:0}
+.enbody table{min-width:520px}
+.enbody .breaks{margin-top:.7rem}
+
+.seednote{background:var(--bg-deep);border-left:3px solid var(--plum);border-radius:8px;
+  padding:.85rem 1.05rem;font-size:.86rem;line-height:1.85;color:var(--ink-soft);margin:0 0 1rem}
+.seednote strong{color:var(--ink);font-weight:600}
+.seednote a{color:var(--plum);text-decoration:underline;text-decoration-color:rgba(107,63,94,.35)}
+</style></head>
+<body>
+<header class="site-head"><div class="wrap"><span class="brand">சிவஞான சித்தியார் · சுபக்கம்</span>
+<nav><a href="padal-01-vinayaka-vanakkam.html">1</a><a href="padal-02-paraciva-vanakkam.html">2</a><a href="padal-03-nulin-vazhi.html">3</a><a href="padal-04-nutaliya-porul.html">4</a><a href="padal-05-avaiyadakkam-1.html">5</a><a href="padal-06-avaiyadakkam-2.html">6</a><a href="padal-07-muvakai-alavai.html">7</a><a href="padal-08-alavai-ilakkanam.html">8</a><a href="padal-09-naalvakai-kaatchi.html">9</a><a href="padal-10-paakupaadu.html">10</a><a href="padal-11-iyalpu-vaikal.html">11</a><a href="padal-12-indiriya-maanatha.html">12</a><a href="padal-13-thanvedhanai-yoga.html">13</a><a href="padal-14-thanporuttu-anumanam.html">14</a><a href="padal-15-moovagai-pakkam.html">15</a><a href="padal-21-pathi-unmai.html">21</a><a href="padal-22-ulagam-thotra-naasam.html">22</a><a href="padal-23-thotra-naasam-karutha.html">23</a><a href="padal-24-ithuvum-athu.html">24</a><a href="padal-25-ilporul-thondradhu.html">25</a><a href="padal-26-ullathu-thondrum.html">26</a><a href="padal-27-thaan-thondri.html">27</a><a href="padal-28-kaayam-pol.html">28</a><a href="padal-29-orunge-azhiyum.html">29</a><a href="padal-30-kaalam-thunai.html">30</a><a href="padal-31-anukkal-mudhal-aagaa.html">31</a><a href="padal-32-maayai-mudharkaaranam.html">32</a><a href="padal-33-anu-kaariyap-porul.html">33</a><a href="padal-34-maayaikku-pramaanam.html">34</a><a href="padal-35-maayaiyil-odungi.html">35</a><a href="padal-36-prapanjam-niththam.html">36</a><a class="here" href="padal-37-karuththaa-vendum.html">37</a><a href="padal-38-moovagaik-kaaranam.html">38</a><a href="padal-39-thottruvikkum-murai.html">39</a><a href="class-verse-map.html">வரைபடம்</a><a href="#seeds">விதைகள்</a><a href="#sources">ஆதாரம்</a><a href="https://github.com/sm4607/Saiva-Siddhantam" target="_blank" rel="noopener">தொகுப்பு ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="crumbs">முதற் சூத்திரம் <span>/</span> பாடல் 37 <span>/</span> பக். 80</p>
+  <h1>மிஞ்சுவது ஒருவன்: பாரிசேடம்</h1>
+  <p class="sub">உலகம் குடம் போல ஒரு அறிவுடையவனால் செய்யப்படும் காரியம். ஆன்மா உடலும் கருவிகளும் பெற்றாலன்றி அறியாது. மாயை அறிவில்லாத சடம். ஆகவே இரண்டுக்கும் வேறாக, உலகைத் தோற்றி நிறுத்தி ஒடுக்கும் ஒருவன் வேண்டும்.</p>
+  <div class="chips"><span class="chip">பாடல் 37 · மையம்</span><span class="chip">முதலதிகரணம் · 4 (g)</span><span class="chip">பாரிசேடம்</span><span class="chip"><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/37-karuththaa-vendum/index.html" target="_blank" rel="noopener">மூலப் பக்கம் ↗</a></span></div>
+</section>
+<section>
+  <div class="legend">
+    <div class="voice v1"><span class="vn">குரல் 1</span><div class="vt">அருணந்தி சிவாச்சாரியார்</div><p class="vd">பாடல். நான்கு அடிகள்.</p></div>
+    <div class="voice v2"><span class="vn">குரல் 2</span><div class="vt">திரு. மு. திருவிளங்கம்</div><p class="vd">உரை. புத்திமத் காரியம், ஆன்மாவும் மாயையும் போதா, பாரிசேடப் பிரமாணம்.</p></div>
+    <div class="voice v3"><span class="vn">குரல் 3</span><div class="vt">கம்பவாரிதி இலங்கை திரு. ஜெயராஜ் அய்யா</div><p class="vd">வகுப்பு 30 · 00:13 – 00:26. முதல் பகுதியின் முடிவு, புத்திமத், “நாலாமவன் திருடன்”.</p></div>
+  </div>
+  <div class="callout"><strong>இந்தப் பக்கத்தை நம்பும் முன்.</strong> இந்தப் பக்கத்தின் குரல் 3 வகுப்பு 30-இலிருந்து (00:13:06 – 00:26:41). வகுப்பு 30 இப்பாடலின் மீள்பார்வையோடு தொடங்குகிறது; அது விரிவானது, மறுவாசிப்போடு முடிகிறது (00:26:36). பிறகு பாடல் 38-க்குச் செல்கிறது. பாரிசேட உதாரண வரிகளில் எழுத்துவடிவம் சிதைந்துள்ளது (“சேலம்”, “நாலாம் மோகன்”); அட்டை பொருளை மட்டும் தருகிறது. வகுப்புக் குறிப்புகள் தானியங்கி எழுத்துவடிவம் (ASR); கலைச்சொற்கள் மட்டும் பகுதியாகத் திருத்தப்பட்டவை — ஒலியோடு ஒப்பிடவில்லை. மாணவர் பகிர்வுகள் அய்யாவின் குரலில் சேர்க்கப்படவில்லை. பாடல் வரிகள் 1971 அச்சுப்படியின் ஸ்கேனோடு ஒப்பிடப்பட்டவை.</div>
+</section>
+<section class="song">
+  <div class="verse"><span class="vtag">குரல் 1 · மூலம்</span>
+    <p>புத்திமற் காரி யத்தாற் பூதாதி புருடன் றானும்</p>
+    <p>அத்தனு கரணம் பெற்றா லறிதலா லவற்றை மாயை</p>
+    <p>உய்த்திடு மதனான் மாயைக் குணர்வொன்று மில்லை யென்றே</p>
+    <p>வைத்திடு மதனா லெல்லாம் வருவிப்பா னொருவன் வேண்டும்.</p>
+  </div>
+  <p class="artha"><b>சுருக்கம்.</b> பிரபஞ்சம் ஒரு சேதனனாற் செய்யப்படுங் காரியமாயிருத்தலாலும், புருடன் மாயாகாரியமான தனுகரணங்களைப் பெற்றாலன்றி அறியமாட்டானாதலாலும், மாயை அறிவில்லாத சடப்பொருளாயிருத்தலாலும், இவ்விரண்டிற்கும் வேறாய்ப் பிரபஞ்சத்தைத் தோற்றுவித்து நிலைபெறுத்தி ஒடுக்குங் கருத்தா ஒருவன் வேண்டப்படுவன்.</p>
+
+  <div class="sec"><span class="tagn">குரல் 2</span><h3>உரையாசிரியரின் மனவரைபடம்</h3></div>
+  <p class="sec-note">பாடல் மூன்று காரணங்களை அடுக்கி, மிஞ்சியதை முடிவாக்குகிறது — உரை இதைப் பாரிசேடப் பிரமாணம் என்கிறது.</p>
+  <div class="tree"><div class="branch"><div class="branch-head"><span class="bnum">1</span><div><h4>உலகம் செய்யப்பட்டது</h4>
+<p class="bh-sub">பூதம் முதலிய பிரபஞ்சமெல்லாம் ஒரு சேதனனாற் செய்யப்படும் காரியம்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">பூதாதி</span><span class="nv">முழு உலகமும் இதில் அடங்கும்.</span></div><div class="node"><span class="nk">புத்திமத் காரியத்தால்</span><span class="nv">குடம் குயவனாற் செய்யப்படும் காரியமானதுபோல.</span></div><div class="node"><span class="nk">புத்திமத்</span><span class="nv">புத்திமான், சேதனன். புத்திமத் — வடமொழி.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">2</span><div><h4>ஆன்மாவும் மாயையும் போதா</h4>
+<p class="bh-sub">செய்பவனாக இருக்கக்கூடிய இரண்டு வேட்பாளர்களும் தகுதி இழக்கின்றனர்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">புருடன் தானும்</span><span class="nv">ஆன்மாவுக்கு அறிவு உண்டு — ஆனால் சார்ந்த அறிவு.</span></div><div class="node"><span class="nk">அத்தனு கரணம் பெற்றால் அறிதலால்</span><span class="nv">உடலும் கருவிகளும் இன்றி ஆன்மா அறியாது; அவையே மாயையின் காரியம்.</span></div><div class="node"><span class="nk">மாயை அவற்றை உய்த்திடும்</span><span class="nv">மாயையின் பங்கு ஒப்புக்கொள்ளப்படுகிறது.</span></div><div class="node"><span class="nk">மாயைக்கு உணர்வு ஒன்றும் இல்லை</span><span class="nv">மாயை சடம் — முன்பே நிறுவப்பட்டது.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">3</span><div><h4>மிச்சம்</h4>
+<p class="bh-sub">இரண்டும் விலக, மிஞ்சுவது இரண்டுக்கும் வேறான ஒருவன்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">எல்லாம் வருவிப்பான்</span><span class="nv">முத்தொழில் செய்பவன்.</span></div><div class="node"><span class="nk">ஒருவன் வேண்டும்</span><span class="nv">ஆன்மாவும் அல்ல, மாயையும் அல்ல.</span></div><div class="node"><span class="nk">பாரிசேடப் பிரமாணம்</span><span class="nv">மற்றவை விலக்கப்பட, மிஞ்சியதைக் கொள்ளும் அளவை.</span></div></div></div></div>
+
+  <div class="sec"><span class="tagn">குரல் 3</span><h3>அய்யாவின் வகுப்பு</h3></div>
+  <p class="sec-note">வகுப்பு 30 · 00:13:50 – 00:25:45. ஒவ்வொரு அட்டையின் தலைப்பும் அந்த வரியின் இணைப்பு.</p>
+  <div class="gcards"><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L154" target="_blank" rel="noopener">வகுப்பு 30 · 00:14:17</a><h4>சிந்திக்காதவர் ஒப்புக்கொண்டவரா?</h4><p class="pull">நாம் சிந்திக்காதவர்கள் எப்படி ஒத்துக்கொண்டவர்களாக முடியும்</p><p>இறை உண்மையை நாம் மறுக்காதவர்கள்; ஆனால் இதுபற்றிச் சிந்தித்ததே இல்லை (00:13:50). சிந்திக்காதவர் ஒப்புக்கொண்டவர் வரிசையில் வர முடியாது; அதனால்தான் இந்த முதல் பகுதியைப் படித்தோம் என்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L174" target="_blank" rel="noopener">வகுப்பு 30 · 00:17:45</a><h4>புத்திமத் என்ற சொல்</h4><p class="pull">புத்தி மத் என்ற சொல் எங்களுக்கு ஒரு புதுமையான ஒரு சொல்</p><p>பாடலின் “புத்திமத்” பயிற்சியில் இல்லாத ஒரு புதிய சொல் — அறிவுடையவன் என்ற பொருளில்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L182" target="_blank" rel="noopener">வகுப்பு 30 · 00:19:22</a><h4>மண்ணும் திரிகையும் இருந்தாலும்</h4><p class="pull">ஒரு குயவன் தேவை இருக்கிறது</p><p>மண்ணும் திரிகையும் இருந்தாலும் குடம் உருவாகாது; ஒரு குயவன் தேவை. உலகமும் அப்படி ஒரு அறிவுடையவனால் செய்யப்படும் காரியம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L188" target="_blank" rel="noopener">வகுப்பு 30 · 00:20:09</a><h4>ஆன்மா ஏன் அல்ல</h4><p class="pull">அவன் ஆன்மாவாக இருக்கக்கூடாதா</p><p>ஒருவன் தேவை என்றால் அது ஆன்மாவாக இருக்கக் கூடாதா? உடம்பும் கருவிகளும் இல்லாமல் ஆன்மாவுக்கு அறிவும் செயலும் இல்லை; அவையே மாயையிலிருந்து பெறப்படுகின்றன (00:21:02). ஆகவே ஆன்மா உலகைத் தோற்றுவிக்க முடியாது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L208" target="_blank" rel="noopener">வகுப்பு 30 · 00:23:00</a><h4>பாரிசேடம் = மிச்சம்</h4><p class="pull">மிகுதியை வைத்து கண்டுபிடிப்பது</p><p>பாரிசேடம் என்றால் மிச்சம். நால்வரில் மூவர் நல்லவர் என்று தெரிந்தால், நான்காமவனே திருடன் என்று முடிவு செய்வது போல (00:23:51).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L214" target="_blank" rel="noopener">வகுப்பு 30 · 00:24:51</a><h4>மாயையும் விலக்கப்படுகிறது</h4><p class="pull">மாயைக்கு அறிவில்லை அது சடம்</p><p>மாயைக்கு அறிவில்லை, அது சடம்; ஆகவே அதுவும் தோற்றுவித்திருக்க முடியாது. மிச்சமாக இருப்பது பதி ஒன்றே.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L224" target="_blank" rel="noopener">வகுப்பு 30 · 00:25:45</a><h4>பதி உண்மை நிறுவப்பட்டது</h4><p class="pull">ஆகவே மூன்றாவது பொருள் என்ற ஒன்றுதான் செய்திருக்க வேண்டும் என்று பதிவு உண்மை நிறுவப்பட்டது</p><p>மூன்று பொருள்களில் இரண்டு செய்திருக்க முடியாது; மூன்றாவதே செய்திருக்க வேண்டும். இதோடு பதி உண்மை நிறுவப்பட்டு முதல் பகுதி முடிகிறது. (எழுத்துவடிவில் “பதிவு” = பதி.)</p></div></div>
+
+  <div class="meet">
+    <div class="mbox same"><h4>இருவரும் சந்திக்கும் இடம்</h4><ul>
+      <li>உலகம் ஒரு சேதனனால் (புத்திமத்) செய்யப்படும் காரியம்.</li>
+      <li>ஆன்மா உடலும் கருவிகளும் பெற்றாலன்றி அறியாது; மாயை சடம்.</li>
+      <li>இரண்டும் விலக, மிஞ்சுவது ஒருவன் (பாரிசேடம்).</li>
+    </ul></div>
+    <div class="mbox more"><h4>அய்யா சேர்ப்பது</h4><ul>
+      <li>“சிந்திக்காதவர் ஒப்புக்கொண்டவர் ஆக முடியாது” — முதல் பகுதி ஏன் படிக்கப்பட்டது என்பதற்கான விடை.</li>
+      <li>பாரிசேடத்துக்கு அன்றாட உதாரணம்: நாலாமவன் திருடன்.</li>
+      <li>புத்திமத் என்ற புதிய சொல்.</li>
+      <li>பாடல்கள் 21–37 முழுவதையும் “மூன்றில் இரண்டு விலக, மூன்றாவது” என்று சுருக்குகிறார்.</li>
+    </ul></div>
+  </div>
+
+  <div class="mine"><span class="mtag">என் புரிதல் · உதவியாளர் எழுதியது</span>
+    <p>பாரிசேடம் ஒரு நீக்கல் முறை: வேட்பாளர்கள் முழுமையாக எண்ணப்பட்டிருந்தால் மட்டுமே அது வலிமையானது. பாடல்கள் 21–36 செய்தது அந்த எண்ணிக்கையை மூடுவது — பதி, பசு, பாசம் என்ற மூன்றுக்கு வெளியே வேட்பாளர் இல்லை என்பதை. அய்யாவின் “நாலாமவன் திருடன்” உதாரணம் அதே நிபந்தனையை அமைதியாகக் கொண்டிருக்கிறது: நால்வரில் ஒருவர்தான் என்று முன்பே தெரிய வேண்டும். இது உதவியாளரின் வாசிப்பு — நூலின் கூற்று அல்ல.</p></div>
+
+  <div class="sec" id="seeds"><span class="tagn">விதைகள் · Seeds</span><h3>இந்தப் பாடலின் வடிவம் இன்று எங்கே தெரிகிறது</h3></div>
+  <p class="seednote"><strong>இது ஒரு விதை — ஒரு கண்டுபிடிப்பு அல்ல.</strong> இங்கே சொல்வது ஒரு கட்டமைப்பு ஒற்றுமை மட்டுமே; நூலின் கூற்று அல்ல, பரிந்துரையும் அல்ல.</p>
+
+  <div class="lens" id="seed-37b"><div class="lens-head"><span class="lh">விதை 37B · Seed</span>
+    <h4>வணிகம் — நீக்கல் முறையால் மூலகாரணம்</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒரு incident-இன் மூலகாரணத்தைத் தேடும்போது: “வலைப்பின்னல் அல்ல, தரவுத்தளம் அல்ல, ஆகவே செயலிக் குறியீடு”. இது பாரிசேடம்.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">பாடலின் நிபந்தனையை எழுதி வை: வேட்பாளர் பட்டியல் முழுமையானதா? பட்டியலை ஆவணத்தில் எழுதி, ஒவ்வொன்றும் எப்படி விலக்கப்பட்டது என்று சான்றுடன் சொல்.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        பாடலின் பட்டியல் (பதி, பசு, பாசம்) தத்துவரீதியாக மூடப்பட்டது; ஒரு incident-இன் பட்டியல் ஒருபோதும் மூடப்படுவதில்லை — நமக்குத் தெரியாத ஐந்தாவது காரணம் எப்போதும் இருக்கலாம்.</div>
+    </div></div>
+
+  <div class="lens" id="seed-37s"><div class="lens-head"><span class="lh">விதை 37S · Seed</span>
+    <h4>அறிவியல் — மிச்சத்திலிருந்து கண்டுபிடிப்பு</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">யுரேனஸின் பாதையில் விளக்க முடியாத ஒரு மிச்சம் இருந்தது; தெரிந்த கோள்கள் எல்லாம் விலக்கப்பட, மிஞ்சியது ஒரு புதிய கோள் — நெப்டியூன் அப்படிக் கண்டுபிடிக்கப்பட்டது.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">நீக்கல் முறையும் மிச்சத்திலிருந்து அனுமானமும் அறிவியலின் கருவிகளே.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        அதே முறை புதன் கோளின் பாதைக்கு “வல்கன்” என்ற இல்லாத கோளைக் கணித்தது; உண்மையான விடை புதிய இயற்பியல் (பொதுச் சார்பியல்). மிச்சம் எப்போதும் புதிய பொருளைக் காட்டுவதில்லை; சில நேரம் பட்டியலே தவறு.</div>
+    </div></div>
+
+  <details class="enblock"><summary>English version — the two seeds</summary><div class="enbody">
+  <p><em>Each of these is a seed: a structural echo, not a recommendation.</em></p>
+  <h5>Seed 37B — Business: root cause by elimination</h5>
+  <p>Hunting an incident’s root cause: “not the network, not the database, so the application code”. That is pārisēṣa.</p>
+  <p>Write down the verse’s condition: is the candidate list complete? Put the list in the record and show, with evidence, how each was ruled out.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  The verse’s list (Lord, soul, bond) is closed philosophically; an incident’s list never is — there may always be a fifth cause you don’t know about.</div>
+  <h5>Seed 37S — Science: discovery from the residue</h5>
+  <p>Uranus’s orbit had an unexplained residue; with known planets ruled out, what remained was a new planet — Neptune was found that way.</p>
+  <p>Elimination and inference from the residue are tools of science.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  The same method predicted a non-existent planet “Vulcan” for Mercury’s orbit; the real answer was new physics (general relativity). The residue does not always point to a new thing; sometimes the list itself is wrong.</div>
+  </div></details>
+
+  <div class="sec" id="sources"><span class="tagn">ஆதாரம்</span><h3>எங்கிருந்து வந்தது, எவ்வளவு நம்பலாம்</h3></div>
+  <div class="tblwrap"><table>
+  <thead><tr><th>பகுதி</th><th>மூலம்</th><th>நிலை</th></tr></thead><tbody>
+  <tr><td>பாடல் வரிகள், பொருள், மனவரைபடம்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/37-karuththaa-vendum/index.html" target="_blank" rel="noopener"><code>37-karuththaa-vendum/index.html</code></a><br><small>உரை: திரு. மு. திருவிளங்கம், 1971, பக். 80</small></td>
+    <td><span class="conf hi">உறுதி</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-30/transcript.md</code></a><br><small>வகுப்பு 30 · 00:13:06 – 00:26:41</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>“என் புரிதல்”</td><td>இந்தப் பக்கத்திற்காக எழுதப்பட்ட வாசிப்பு — உதவியாளர் எழுதியது</td><td><span class="conf own">வாசிப்பு</span></td></tr>
+  <tr><td>விதைகள்</td><td>மேலே உள்ள மூலங்களிலிருந்து எழுதப்பட்ட ஒப்புமை</td><td><span class="conf mid">ஒப்புமை</span></td></tr>
+  </tbody></table></div>
+  <footer>கருத்தா ஒருவன் வேண்டும் · முதற் சூத்திரம் · சிவஞான சித்தியார் சுபக்கம். இந்தப் பக்கம் ஒரு துணை, மாற்று அல்ல.</footer>
+</section></main></body></html>

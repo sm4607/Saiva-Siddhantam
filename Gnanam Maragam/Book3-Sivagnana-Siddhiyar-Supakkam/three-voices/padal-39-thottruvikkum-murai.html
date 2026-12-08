@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>சிவன் பிரபஞ்சத்தைத் தோற்றுவிக்கும் முறை — பாடல் 39</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --bg-deep:#f3ede3; --surface:#fffdf9;
+  --ink:#2b2622; --ink-soft:#5c534a; --dim:#8a7f73;
+  --line:rgba(43,38,34,.13); --line-strong:rgba(43,38,34,.28);
+  --author:#b4441f; --author-dim:#f6e6de;
+  --book:#a9761a; --book-dim:#f7eed9;
+  --guru:#1b5a68; --guru-dim:#e0ecef;
+  --sage:#4f6b1e; --sage-dim:#eaf0dd;
+  --plum:#6b3f5e; --plum-dim:#f0e6ee;
+  --font-body:'Noto Sans Tamil','Latha',system-ui,sans-serif;
+  --font-head:'Noto Serif Tamil','Noto Sans Tamil',serif;
+  --font-mono:'IBM Plex Mono','Noto Sans Tamil',monospace;
+  --maxw:1040px; --radius:10px;
+  --shadow:0 1px 2px rgba(43,38,34,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 8% -6%,var(--bg-deep),transparent 70%);
+  background-repeat:no-repeat;background-attachment:fixed}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.32;font-weight:600}
+h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.62rem)}
+h3{font-size:1.1rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+a{color:var(--author);text-decoration:none}
+a:hover{text-decoration:underline}
+small{font-size:.86em;color:var(--dim)}
+.site-head{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;
+  background:rgba(250,247,242,.94);backdrop-filter:blur(10px)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:600;font-size:.98rem;color:var(--ink);margin-right:auto}
+.site-head nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-head nav a{color:var(--dim);font-size:.87rem;padding:.22rem .5rem;border-radius:6px}
+.site-head nav a:hover{color:var(--ink);background:var(--bg-deep);text-decoration:none}
+.site-head nav a.here{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.hero{padding:clamp(2rem,4.6vw,3.2rem) 0 1rem;max-width:800px}
+.hero h1{margin:.35rem 0 .85rem}
+.hero .sub{color:var(--ink-soft);font-size:1.02rem;line-height:1.95;margin:0}
+.crumbs{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);
+  margin:1.4rem 0 0;text-transform:uppercase}
+.crumbs span{margin:0 .4rem;opacity:.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0}
+.chip{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);
+  background:var(--surface);border-radius:100px;padding:.3rem .75rem;color:var(--ink-soft)}
+.chip a{color:var(--ink-soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:2rem 0 .5rem}
+@media(max-width:760px){.legend{grid-template-columns:1fr}}
+.voice{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:.95rem 1.05rem;border-top:3px solid var(--line)}
+.voice.v1{border-top-color:var(--author)} .voice.v2{border-top-color:var(--book)} .voice.v3{border-top-color:var(--guru)}
+.voice .vn{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.voice .vt{font-family:var(--font-head);font-weight:600;font-size:.96rem;margin:.25rem 0 .15rem}
+.voice .vd{font-size:.85rem;color:var(--ink-soft);line-height:1.7;margin:0}
+.callout{background:var(--bg-deep);border:1px solid var(--line);border-left:3px solid var(--dim);
+  border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;font-size:.89rem;
+  color:var(--ink-soft);line-height:1.8}
+.callout strong{color:var(--ink)}
+.sec{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0 .3rem}
+.sec .tagn{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.sec-note{color:var(--dim);font-size:.89rem;margin:.15rem 0 1.1rem;max-width:72ch}
+.verse{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--author);
+  border-radius:var(--radius);padding:1.35rem 1.5rem;margin:0 0 1rem;box-shadow:var(--shadow)}
+.verse p{font-family:var(--font-head);font-size:1.02rem;line-height:2.05;margin:0 0 .1em}
+.verse .vtag{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--author);
+  text-transform:uppercase;display:block;margin-bottom:.7rem}
+.artha{color:var(--ink-soft);font-size:.95rem;line-height:1.95;max-width:74ch;margin:1.1rem 0 0}
+.artha b{color:var(--ink);font-weight:600}
+.tree{display:grid;gap:.85rem;margin:0 0 .5rem}
+.branch{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden}
+.branch-head{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.15rem .85rem;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--book-dim),transparent)}
+.bnum{font-family:var(--font-mono);font-size:.7rem;color:var(--book);border:1px solid var(--book);
+  border-radius:50%;width:1.5rem;height:1.5rem;display:grid;place-items:center;flex:none;margin-top:.15rem}
+.branch-head h4{margin:0 0 .15rem}
+.branch-head .bh-sub{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media(max-width:700px){.nodes{grid-template-columns:1fr}}
+.node{padding:.75rem 1.15rem;border-bottom:1px solid var(--line);min-width:0}
+.node:nth-child(odd){border-right:1px solid var(--line)}
+@media(max-width:700px){.node:nth-child(odd){border-right:none}}
+.node:last-child,.node:nth-last-child(2):nth-child(odd){border-bottom:none}
+.nk{display:block;font-family:var(--font-head);font-weight:600;font-size:.93rem;color:var(--book);margin-bottom:.12rem}
+.nv{display:block;font-size:.86rem;color:var(--ink-soft);line-height:1.75}
+.gcards{display:grid;gap:.85rem}
+.gcard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--guru);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);min-width:0}
+.gcard h4{margin:.15rem 0 .45rem}
+.gcard p{font-size:.92rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .55em}
+.gcard p:last-child{margin-bottom:0}
+a.gmeta{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;color:var(--guru);
+  text-transform:uppercase;display:inline-block;margin-bottom:.3rem;border-bottom:1px dotted var(--guru)}
+a.gmeta:hover{text-decoration:none;background:var(--guru-dim)}
+.gcard.quote{border-left-color:var(--sage);background:linear-gradient(180deg,var(--sage-dim),var(--surface) 55%)}
+.gcard.quote a.gmeta{color:var(--sage);border-bottom-color:var(--sage)}
+.pull{font-family:var(--font-head);font-size:.99rem;line-height:1.85;color:var(--ink);margin:.2rem 0 .5rem}
+.pull::before{content:"\201C"} .pull::after{content:"\201D"}
+.meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 0}
+@media(max-width:760px){.meet{grid-template-columns:1fr}}
+.mbox{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;background:var(--surface);min-width:0}
+.mbox.same{border-top:3px solid var(--sage)} .mbox.more{border-top:3px solid var(--guru)}
+.mbox h4{margin:0 0 .55rem;font-size:.92rem}
+.mbox ul{margin:0;padding-left:1.05rem;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.mbox li{margin-bottom:.4rem} .mbox li:last-child{margin-bottom:0}
+.mine{background:var(--bg-deep);border:1px dashed var(--line-strong);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.1rem 0 0}
+.mine .mtag{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--dim);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.mine p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0}
+/* lens */
+.lens{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);
+  margin:1.2rem 0 0;overflow:hidden;box-shadow:var(--shadow)}
+.lens-head{padding:1.05rem 1.25rem .9rem;background:linear-gradient(180deg,var(--plum-dim),transparent);
+  border-bottom:1px solid var(--line)}
+.lens-head .lh{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;
+  color:var(--plum);text-transform:uppercase;display:block;margin-bottom:.2rem}
+.lens-head h4{font-size:1.05rem;margin:0 0 .2rem}
+.lens-head p{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.lbody{padding:1.1rem 1.25rem 1.25rem}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;margin:0 0 1.05rem}
+.step:last-of-type{margin-bottom:0}
+.snum{font-family:var(--font-mono);font-size:.66rem;color:var(--plum);border:1px solid var(--line-strong);
+  border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;flex:none;margin-top:.2rem}
+.step h5{font-family:var(--font-head);font-size:.93rem;margin:.05rem 0 .3rem;font-weight:600}
+.step p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .45em}
+.step p:last-child{margin:0}
+.step em.en{font-style:normal;color:var(--ink);font-weight:500}
+.breaks{background:var(--bg-deep);border-left:3px solid var(--author);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0 0;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.breaks b{color:var(--author);font-weight:600;display:block;margin-bottom:.2rem;
+  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase}
+.hypo{border:1px solid var(--plum);border-radius:var(--radius);background:var(--plum-dim);
+  padding:1rem 1.2rem;margin:1.2rem 0 0}
+.hypo .ht{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--plum);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.hypo p{font-size:.89rem;line-height:1.85;margin:0 0 .5em;color:var(--ink-soft)}
+.hypo p:last-child{margin:0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin:.8rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:560px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);background:var(--bg-deep)}
+tbody tr:nth-child(even){background:rgba(43,38,34,.018)}
+tbody tr:last-child td{border-bottom:none}
+td code{font-family:var(--font-mono);font-size:.75rem;background:var(--bg-deep);
+  padding:.1rem .3rem;border-radius:4px;overflow-wrap:anywhere}
+.conf{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:.12rem .45rem;border-radius:100px;white-space:nowrap;display:inline-block}
+.conf.hi{background:var(--sage-dim);color:var(--sage)}
+.conf.mid{background:var(--book-dim);color:var(--book)}
+.conf.own{background:var(--bg-deep);color:var(--dim);border:1px solid var(--line)}
+footer{margin:3rem 0 0;padding:1.6rem 0 3rem;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.83rem;line-height:1.8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.branch,.gcard,.lens{animation:fadeUp .45s ease both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.site-head{display:none}body{background:#fff;font-size:11pt}
+ .branch,.gcard,.lens,.verse{box-shadow:none}}
+
+details.enblock{margin:1.6rem 0 0;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:0 1.15rem .2rem}
+details.enblock>summary{cursor:pointer;list-style:none;padding:.85rem 0;
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--plum)}
+details.enblock>summary::-webkit-details-marker{display:none}
+details.enblock>summary::before{content:"\25B8  "}
+details.enblock[open]>summary::before{content:"\25BE  "}
+details.enblock[open]{padding-bottom:1rem}
+.enbody{border-top:1px solid var(--line);padding-top:1rem}
+.enbody h5{font-family:var(--font-head);font-size:.95rem;margin:1.1rem 0 .35rem;font-weight:600;color:var(--ink)}
+.enbody h5:first-child{margin-top:0}
+.enbody p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:0 0 .7em}
+.enbody p:last-child{margin-bottom:0}
+.enbody table{min-width:520px}
+.enbody .breaks{margin-top:.7rem}
+
+.seednote{background:var(--bg-deep);border-left:3px solid var(--plum);border-radius:8px;
+  padding:.85rem 1.05rem;font-size:.86rem;line-height:1.85;color:var(--ink-soft);margin:0 0 1rem}
+.seednote strong{color:var(--ink);font-weight:600}
+.seednote a{color:var(--plum);text-decoration:underline;text-decoration-color:rgba(107,63,94,.35)}
+</style></head>
+<body>
+<header class="site-head"><div class="wrap"><span class="brand">சிவஞான சித்தியார் · சுபக்கம்</span>
+<nav><a href="padal-01-vinayaka-vanakkam.html">1</a><a href="padal-02-paraciva-vanakkam.html">2</a><a href="padal-03-nulin-vazhi.html">3</a><a href="padal-04-nutaliya-porul.html">4</a><a href="padal-05-avaiyadakkam-1.html">5</a><a href="padal-06-avaiyadakkam-2.html">6</a><a href="padal-07-muvakai-alavai.html">7</a><a href="padal-08-alavai-ilakkanam.html">8</a><a href="padal-09-naalvakai-kaatchi.html">9</a><a href="padal-10-paakupaadu.html">10</a><a href="padal-11-iyalpu-vaikal.html">11</a><a href="padal-12-indiriya-maanatha.html">12</a><a href="padal-13-thanvedhanai-yoga.html">13</a><a href="padal-14-thanporuttu-anumanam.html">14</a><a href="padal-15-moovagai-pakkam.html">15</a><a href="padal-21-pathi-unmai.html">21</a><a href="padal-22-ulagam-thotra-naasam.html">22</a><a href="padal-23-thotra-naasam-karutha.html">23</a><a href="padal-24-ithuvum-athu.html">24</a><a href="padal-25-ilporul-thondradhu.html">25</a><a href="padal-26-ullathu-thondrum.html">26</a><a href="padal-27-thaan-thondri.html">27</a><a href="padal-28-kaayam-pol.html">28</a><a href="padal-29-orunge-azhiyum.html">29</a><a href="padal-30-kaalam-thunai.html">30</a><a href="padal-31-anukkal-mudhal-aagaa.html">31</a><a href="padal-32-maayai-mudharkaaranam.html">32</a><a href="padal-33-anu-kaariyap-porul.html">33</a><a href="padal-34-maayaikku-pramaanam.html">34</a><a href="padal-35-maayaiyil-odungi.html">35</a><a href="padal-36-prapanjam-niththam.html">36</a><a href="padal-37-karuththaa-vendum.html">37</a><a href="padal-38-moovagaik-kaaranam.html">38</a><a class="here" href="padal-39-thottruvikkum-murai.html">39</a><a href="class-verse-map.html">வரைபடம்</a><a href="#seeds">விதைகள்</a><a href="#sources">ஆதாரம்</a><a href="https://github.com/sm4607/Saiva-Siddhantam" target="_blank" rel="noopener">தொகுப்பு ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="crumbs">முதற் சூத்திரம் <span>/</span> பாடல் 39 <span>/</span> பக். 83–85</p>
+  <h1>மூன்று மாயைகள், மூன்று பிரபஞ்சங்கள்</h1>
+  <p class="sub">மூன்று மாயைகள், மூன்று பிரபஞ்சங்கள். சுத்தமாயையிலிருந்து வாக்குகள்; அசுத்தமாயையிலிருந்து காலம் முதலிய ஐந்து; பிரகிருதியிலிருந்து குணம் முதலிய இருபத்துநான்கு. இவை எல்லாம் சிவனுடைய சந்நிதியால் மட்டுமே காரியப்படுகின்றன.</p>
+  <div class="chips"><span class="chip">பாடல் 39 · மையம்</span><span class="chip">இரண்டாமதிகரணம் · I.2</span><span class="chip">3 மாயைகள் · 3 பிரபஞ்சங்கள்</span><span class="chip"><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/39-thottruvikkum-murai/index.html" target="_blank" rel="noopener">மூலப் பக்கம் ↗</a></span></div>
+</section>
+<section>
+  <div class="legend">
+    <div class="voice v1"><span class="vn">குரல் 1</span><div class="vt">அருணந்தி சிவாச்சாரியார்</div><p class="vd">பாடல். நான்கு அடிகள்.</p></div>
+    <div class="voice v2"><span class="vn">குரல் 2</span><div class="vt">திரு. மு. திருவிளங்கம்</div><p class="vd">உரை. மாயைகளின் வரிசை, வாக்குகள், சுத்தமாயையின் நித்தம், அனந்ததேவர்.</p></div>
+    <div class="voice v3"><span class="vn">குரல் 3</span><div class="vt">கம்பவாரிதி இலங்கை திரு. ஜெயராஜ் அய்யா</div><p class="vd">வகுப்பு 30 · 00:42 – 01:06; வகுப்பு 31 · 00:37 – 00:59. வாக்குகளின் முறை, ஜனாதிபதியும் கிராம அதிகாரியும், இறைவன் இறங்கி வருவது.</p></div>
+  </div>
+  <div class="callout"><strong>இந்தப் பக்கத்தை நம்பும் முன்.</strong> இந்தப் பக்கத்தின் குரல் 3 வகுப்பு 30 (00:42:15 – 01:06:40), வகுப்பு 31 (00:37:31 – 00:59:46) ஆகியவற்றிலிருந்து. வகுப்பு 30-இல் தொடங்குகிறது; வகுப்பு 31 பாடல் 38-இன் மீள்பார்வைக்குப் பிறகு இப்பாடலுக்கு மீண்டும் வருகிறது. சில வரிகளில் சொற்கள் சிதைந்துள்ளன (“அப்டேட்”, “வைஹரி”); அந்த இடங்கள் மேற்கோளாக இல்லை. வகுப்புக் குறிப்புகள் தானியங்கி எழுத்துவடிவம் (ASR); கலைச்சொற்கள் மட்டும் பகுதியாகத் திருத்தப்பட்டவை — ஒலியோடு ஒப்பிடவில்லை. மாணவர் பகிர்வுகள் அய்யாவின் குரலில் சேர்க்கப்படவில்லை. பாடல் வரிகள் 1971 அச்சுப்படியின் ஸ்கேனோடு ஒப்பிடப்பட்டவை.</div>
+</section>
+<section class="song">
+  <div class="verse"><span class="vtag">குரல் 1 · மூலம்</span>
+    <p>விந்துவின் மாயை யாகி மாயையி னவ்வி யத்தம்</p>
+    <p>வந்திடும் விந்துத் தன்பால் வைகரி யாதி மாயை</p>
+    <p>முந்திடு மராக மாதி முக்குண மாதி மூலந்</p>
+    <p>தந்திடுஞ் சிவன வன்றன் சந்நிதி தன்னி னின்றே.</p>
+  </div>
+  <p class="artha"><b>சுருக்கம்.</b> பரமசிவனது அருளாலே சுத்தமாயையிலிருந்து சூக்குமைவாக்கு முதலிய சுத்தப் பிரபஞ்சமும், அசுத்தமாயையிலிருந்து அராகமாதி சுத்தாசுத்தப் பிரபஞ்சமும், பிரகிருதிமாயையிலிருந்து குணதத்துவம் முதலிய அசுத்தப் பிரபஞ்சமும் தோன்றும்.</p>
+
+  <div class="sec"><span class="tagn">குரல் 2</span><h3>உரையாசிரியரின் மனவரைபடம்</h3></div>
+  <p class="sec-note">பாடல் முதலில் மாயைகளின் வரிசையைத் தருகிறது, பின் ஒவ்வொன்றிலிருந்தும் தோன்றுவதைச் சொல்கிறது, இறுதியில் எல்லாவற்றுக்கும் மூலமான சிவசந்நிதியை.</p>
+  <div class="tree"><div class="branch"><div class="branch-head"><span class="bnum">1</span><div><h4>மாயைகளின் வரிசை</h4>
+<p class="bh-sub">முதற்காரணம் மூன்று படிகளாக.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">விந்து</span><span class="nv">மலகன்மங்களோடு விரவாது சுத்தமாயிருப்பது.</span></div><div class="node"><span class="nk">விந்துவின் மாயை ஆகி</span><span class="nv">மாயை — அசுத்தமாயை; மலகன்மங்களோடு விரவி அசுத்தமுற்றிருப்பது.</span></div><div class="node"><span class="nk">மாயையின் அவ்வியத்தம்</span><span class="nv">அவ்வியத்தம் — வெளிப்படாதது; முக்குணங்களும் வெளிப்படாதிருத்தலால்.</span></div><div class="node"><span class="nk">பரிணாமம்</span><span class="nv">அவ்வியத்தம் அசுத்தமாயையின் தூல பரிணாமம்.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">2</span><div><h4>ஒவ்வொன்றிலிருந்தும்</h4>
+<p class="bh-sub">ஒவ்வொரு மாயையும் தனக்குரிய தத்துவங்களைத் தருகிறது.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">விந்துத் தன்பால் வைகரியாதி</span><span class="nv">சுத்தப் பிரபஞ்சம். நாதம், விந்து, பின் சூக்குமை, பைசந்தி, மத்திமை, வைகரி.</span></div><div class="node"><span class="nk">மாயை அராகமாதி முந்திடும்</span><span class="nv">சுத்தாசுத்தப் பிரபஞ்சம். பிரகிருதிக்கு முன் தோன்றுவதால் “முந்திடும்”.</span></div><div class="node"><span class="nk">முக்குணமாதி மூலம் தந்திடும்</span><span class="nv">அசுத்தப் பிரபஞ்சம். மூலம் — பிரகிருதிமாயை.</span></div><div class="node"><span class="nk">ஒடுங்கும் முறையும் தோன்றும் முறையும்</span><span class="nv">“வைகரியாதி”, “அராகமாதி” ஒடுங்கும் முறைபற்றி; “முக்குணமாதி” தோன்றும் முறைபற்றி.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">3</span><div><h4>சிவசந்நிதி</h4>
+<p class="bh-sub">இவை எல்லாம் பரமசிவனது சத்திரூப சந்நிதியினின்றே காரியப்படும்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">சுத்தப் பிரபஞ்சம்</span><span class="nv">பரமசிவன் சத்திகாரிய அருட்டிருமேனி கொண்டு தானே காரியப்படுத்துவர்.</span></div><div class="node"><span class="nk">சுத்தாசுத்தப் பிரபஞ்சம்</span><span class="nv">குறிப்பு 5.</span></div><div class="node"><span class="nk">அசுத்தப் பிரபஞ்சம்</span><span class="nv">குறிப்பு 5.</span></div><div class="node"><span class="nk">சந்நிதியின்றித் தொழிற்படா</span><span class="nv">மூவகைப் பிரபஞ்சங்களும் சிவசந்நிதியையின்றித் தொழிற்படா என்பது அறிதற்பாலது.</span></div></div></div></div>
+
+  <div class="sec"><span class="tagn">குரல் 3</span><h3>அய்யாவின் வகுப்பு</h3></div>
+  <p class="sec-note">வகுப்பு 30 · 00:46:58 – 01:04:42; வகுப்பு 31 · 00:38:43 – 00:57:50. ஒவ்வொரு அட்டையின் தலைப்பும் அந்த வரியின் இணைப்பு.</p>
+  <div class="gcards"><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L346" target="_blank" rel="noopener">வகுப்பு 30 · 00:47:10</a><h4>வாக்குகளின் முறை</h4><p class="pull">முதலில் சுகமாய் வாக்கு தோன்றி</p><p>வாக்குகள் தோன்றும் முறை: சூக்குமை, பைசந்தி, மத்திமை, வைகரி. (எழுத்துவடிவில் “சுகமாய்” = சூக்குமை.) உண்மையில் வாக்கு சூக்குமையிலிருந்தே வருகிறது (00:46:58).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L350" target="_blank" rel="noopener">வகுப்பு 30 · 00:47:32</a><h4>ஏன் “வைகரியாதி”</h4><p class="pull">முதலான வாக்கு என்று சொன்னது பிழை அல்லவா</p><p>தோற்ற முறை சூக்குமையிலிருந்து என்றால், பாடல் “வைகரியாதி” என்று வைகரியை முதலில் ஏன் சொல்கிறது? இது பிழை அல்லவா என்ற கேள்வியைத் தாமே எழுப்புகிறார். மனவரைபடம் சொல்வதுபோல, ஒடுங்கும் முறையில் வைகரி முதலில் வருகிறது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L384" target="_blank" rel="noopener">வகுப்பு 30 · 00:54:11</a><h4>சுத்தமாயையின் காரியமும் நித்தம்</h4><p class="pull">காரணம் நித்தம் என்ற படியால் காரியமும் நித்தம்</p><p>அசுத்தமாயை சுத்தமாயையின் காரியம்; காரணம் நித்தம் என்றபடியால் காரியமும் நித்தம் என்று நூலாசிரியர் கொள்கிறார் என உரை காட்டுகிறது; அதற்குச் சான்றாகப் பிற செய்யுள்களைச் சுட்டுகிறது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L402" target="_blank" rel="noopener">வகுப்பு 30 · 00:56:24</a><h4>பரிணாமம்</h4><p class="pull">பொருள் இன்னொரு பொருளாக மாறிய பிறகு பழையபடி முதல் பொருளாக மாறாது</p><p>ஒரு பொருள் இன்னொன்றாக மாறிய பிறகு பழையபடி முதல் பொருளாக மாறாது — துணி சட்டையாக மாறுவது போல. இதுவே பரிணாமம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L420" target="_blank" rel="noopener">வகுப்பு 30 · 00:59:14</a><h4>சுத்தப் பிரபஞ்சம்</h4><p class="pull">சுத்த பிரபஞ்சம் என்று சொல்கிறோம் என்கிறார்</p><p>நாதம், விந்து, சூக்குமை, பைசந்தி, மத்திமை, வைகரி — இந்த ஆறையும் சுத்தமாயையின் காரியம் அல்லது சுத்தப் பிரபஞ்சம் என்கிறோம்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L452" target="_blank" rel="noopener">வகுப்பு 30 · 01:03:21</a><h4>நேரடியாகவும், வழியாகவும்</h4><p class="pull">இறைவன் நேரடியாக தன்னுடைய சக்தி காரியமாகிய அருட்திருமேனி கொண்டு தானே சுத்த பிரபஞ்சத்தை நேராக இயக்குவான்</p><p>சுத்தப் பிரபஞ்சத்தை இறைவன் தன் அருட்திருமேனி கொண்டு நேராக இயக்குகிறான்; அசுத்தப் பிரபஞ்சத்தை அனந்ததேவரை அதிட்டித்து நின்று இயக்குகிறான் (01:02:32). ஜனாதிபதி மாளிகையில் நேரடியாக நடக்கும் வேலையும், கிராமத்தில் அதிகாரிகள் வழியே நடக்கும் வேலையும் போல (01:04:17).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L392" target="_blank" rel="noopener">வகுப்பு 31 · 00:38:43</a><h4>மாயை பலவாகாது</h4><p class="pull">மாயை பலவாகும் என்று எதிர்பார்க்கக் கூடாது</p><p>மூன்று மாயைகள் என்று பிரித்துச் சொல்வதால் மாயை பலவாகும் என்று எதிர்பார்க்கக் கூடாது — பாடல் 33-இல் சொன்ன “ஒன்றிலே தோன்றும் பல வடிவங்கள்”.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L418" target="_blank" rel="noopener">வகுப்பு 31 · 00:41:55</a><h4>பால்வெளிகளும் பிரகிருதியில்</h4><p class="pull">பிரகிருதிமாயிலே தோன்றிய</p><p>இன்று விஞ்ஞானிகள் சொல்லும் பல பால்வெளிகளை உள்ளடக்கிய ஆகாயம் முழுவதும் (00:41:41) பிரகிருதிமாயையில் தோன்றியதே என்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L436" target="_blank" rel="noopener">வகுப்பு 31 · 00:42:55</a><h4>முதலமைச்சரும் துணை முதலமைச்சரும்</h4><p class="pull">முதலமைச்சர் துணை முதலமைச்சர் போல</p><p>சுத்தமாயையின் பிரபஞ்சத்தைச் சிவமே நேராக இயக்குகிறது (00:42:40); அடுத்து அனந்ததேவர் — ஆன்மாக்களிலிருந்து மேலே போனவர் (00:43:03). முதலமைச்சரும் துணை முதலமைச்சரும் போல.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L482" target="_blank" rel="noopener">வகுப்பு 31 · 00:48:59</a><h4>தத்துவங்களின் எண்ணிக்கை</h4><p class="pull">24 தத்துவங்கள் இந்த பிரகதி மாயிலே தோன்றும் மேலே சொல்லப்படுகிற ஐந்து தத்துவங்கள் தோன்றும்</p><p>பிரகிருதிமாயையில் இருபத்துநான்கு தத்துவங்கள்; அதற்கு மேலே அசுத்தமாயையில் காலம், நியதி, கலை, வித்தை, அராகம் என்ற ஐந்து (வகுப்பு 30 · 00:59:43); அதற்கும் மேலே சுத்தமாயையில் நாதம், விந்து, வாக்குகள். புதிதாக வந்தவர்கள் கவலைப்பட வேண்டாம், இப்போதைக்குப் பேரளவில் கேட்டுக்கொள்ளுங்கள் என்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L512" target="_blank" rel="noopener">வகுப்பு 31 · 00:52:08</a><h4>இறைவன் இறங்கி வருகிறான்</h4><p class="pull">நம்மை காப்பாற்றுவதற்காக இறைவன் கொஞ்சம் கீழ இறங்கி வரவேண்டும்</p><p>நாதம், விந்து, சதாசிவம், ஈசுவரம், சுத்தவித்தை — இவை ஐந்தும் இறைவன் படிப்படியாக இறங்கும் நிலைகள். நம்மைக் காப்பாற்றுவதற்காக இறைவன் கொஞ்சம் கீழே இறங்கி வர வேண்டும் என்கிறார். நாம் அறிவு பெறுவதற்கான விடயத்தை இறைவன் தர வேண்டும் (00:49:50).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L552" target="_blank" rel="noopener">வகுப்பு 31 · 00:57:50</a><h4>நாம் வாழும் உலகம்</h4><p class="pull">நாங்கள் எல்லாம் வாழுகிற நாம் பெற்றிருக்கிற உடம்பு</p><p>அசுத்தமாயையிலிருந்து அடுத்த பிரபஞ்சம்; அதிலிருந்து வரும் பிரகிருதிமாயையிலிருந்து அசுத்தப் பிரபஞ்சம் — நாம் வாழும் உலகமும் நாம் பெற்ற உடம்பும் அதில் தோன்றியவை.</p></div></div>
+
+  <div class="meet">
+    <div class="mbox same"><h4>இருவரும் சந்திக்கும் இடம்</h4><ul>
+      <li>மாயைகளின் வரிசை: விந்து (சுத்தமாயை), மாயை (அசுத்தமாயை), பிரகிருதி.</li>
+      <li>ஒவ்வொன்றிலிருந்தும் அதற்குரிய தத்துவங்கள்: வைகரியாதி, அராகமாதி, முக்குணமாதி.</li>
+      <li>எல்லாம் சிவனது சந்நிதியால் மட்டுமே காரியப்படுகின்றன.</li>
+    </ul></div>
+    <div class="mbox more"><h4>அய்யா சேர்ப்பது</h4><ul>
+      <li>“வைகரியாதி” என்ற வரிசைக்கான கேள்வியைத் தாமே எழுப்புகிறார்.</li>
+      <li>ஜனாதிபதி / கிராம அதிகாரி, முதலமைச்சர் / துணை முதலமைச்சர் — நேரடியும் வழிவழியும்.</li>
+      <li>இன்றைய பால்வெளிகளும் பிரகிருதியில் அடங்கும்.</li>
+      <li>ஐந்து நிலைகள் இறைவன் இறங்கி வருவது — நம்மைக் காப்பதற்காக.</li>
+    </ul></div>
+  </div>
+
+  <div class="mine"><span class="mtag">என் புரிதல் · உதவியாளர் எழுதியது</span>
+    <p>பாடல் 38 “யார், எதைக் கொண்டு” என்றது; பாடல் 39 “எந்த வரிசையில்” என்கிறது. மூன்று மாயைகள் மூன்று பொருள்கள் அல்ல, ஒன்றின் படிகள் என்று அய்யா இரண்டு முறை எச்சரிக்கிறார் (வகுப்பு 27, வகுப்பு 31). அவருடைய மிக நெகிழ்ச்சியான வரி இந்த அமைப்புக்குக் காரணம் தருகிறது: இந்தப் படிகள் இறைவன் நம்மை நோக்கி இறங்கும் படிகள். இது உதவியாளரின் வாசிப்பு — நூலின் கூற்று அல்ல.</p></div>
+
+  <div class="sec" id="seeds"><span class="tagn">விதைகள் · Seeds</span><h3>இந்தப் பாடலின் வடிவம் இன்று எங்கே தெரிகிறது</h3></div>
+  <p class="seednote"><strong>இது ஒரு விதை — ஒரு கண்டுபிடிப்பு அல்ல.</strong> இங்கே சொல்வது ஒரு கட்டமைப்பு ஒற்றுமை மட்டுமே; நூலின் கூற்று அல்ல, பரிந்துரையும் அல்ல.</p>
+
+  <div class="lens" id="seed-39b"><div class="lens-head"><span class="lh">விதை 39B · Seed</span>
+    <h4>வணிகம் — நேரடியாக நடத்துவதும் வழியாக நடத்துவதும்</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒரு குழுமத்தில் தலைமை சில முக்கிய அமைப்புகளை நேரடியாக நடத்துகிறது; மற்றவற்றைப் போர்ட்ஃபோலியோ நிறுவனங்களின் தலைவர்கள் வழியே. பாடல் 39 இதே பிரிவைக் காட்டுகிறது: சுத்தப் பிரபஞ்சம் நேராக, அசுத்தப் பிரபஞ்சம் அனந்ததேவர் வழியே.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">இயக்க மாதிரியில் எழுதி வை: எந்த அமைப்புகள் மையத்தால் நேரடியாக, எவை வழியாக — அந்தக் கோடு எதனால் தீர்மானிக்கப்படுகிறது.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        பாடலில் அனந்ததேவர் சுதந்திரமாக முடிவெடுப்பவர் அல்ல; சந்நிதியால் இயங்குகிறார். ஒரு போர்ட்ஃபோலியோ தலைவருக்கு உண்மையான அதிகாரமும் பொறுப்பும் உண்டு. மேலும் பாடலில் “மேலே” உள்ளது தூயது; நிறுவனத்தில் மையம் தூயது அல்ல.</div>
+    </div></div>
+
+  <div class="lens" id="seed-39s"><div class="lens-head"><span class="lh">விதை 39S · Seed</span>
+    <h4>அறிவியல் — பெரிய வெடிப்புக்குப் பின் படிப்படியாக</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">அண்டவியல் பிரபஞ்சம் படிகளாக உருவானது என்கிறது: முதலில் ஆற்றலும் அடிப்படை விசைகளும், பிறகு துகள்கள், அணுக்கள், நட்சத்திரங்கள், பால்வெளிகள், கோள்கள். நுட்பத்திலிருந்து பருமைக்கு என்ற வரிசை பாடலின் வரிசையை நினைவூட்டுகிறது.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">அய்யா பால்வெளிகளைப் பிரகிருதியில் வைப்பதும் இந்த வரிசைக்கு ஒத்துப்போகிறது.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        பாடலின் முதல் படி வாக்கு — சொல், ஒலி; அண்டவியலின் முதல் படி ஆற்றலும் விசையும். பாடலின் வரிசை அருளால் நடக்கிறது; அண்டவியலின் வரிசை இயற்பியல் விதிகளால். ஒப்புமை வடிவத்தில் மட்டுமே.</div>
+    </div></div>
+
+  <details class="enblock"><summary>English version — the two seeds</summary><div class="enbody">
+  <p><em>Each of these is a seed: a structural echo, not a recommendation.</em></p>
+  <h5>Seed 39B — Business: run directly, run through others</h5>
+  <p>In a group, the centre runs some key systems directly and the rest through portfolio company leaders. Verse 39 shows the same split: the pure universe directly, the impure universe through Ananta.</p>
+  <p>Write it into the operating model: which systems the centre runs directly, which through others, and what decides the line.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  In the verse Ananta does not decide freely; he acts by the Lord’s presence. A portfolio leader has real authority and accountability. And in the verse what is “above” is pure; the centre of a firm is not.</div>
+  <h5>Seed 39S — Science: step by step after the Big Bang</h5>
+  <p>Cosmology says the universe formed in stages: first energy and the basic forces, then particles, atoms, stars, galaxies and planets. The order from subtle to gross recalls the verse’s order.</p>
+  <p>The Guru placing galaxies in prakṛti fits this order.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  The verse’s first stage is speech — word and sound; cosmology’s is energy and force. The verse’s order runs by grace; cosmology’s by physical law. The analogy is in shape only.</div>
+  </div></details>
+
+  <div class="sec" id="sources"><span class="tagn">ஆதாரம்</span><h3>எங்கிருந்து வந்தது, எவ்வளவு நம்பலாம்</h3></div>
+  <div class="tblwrap"><table>
+  <thead><tr><th>பகுதி</th><th>மூலம்</th><th>நிலை</th></tr></thead><tbody>
+  <tr><td>பாடல் வரிகள், பொருள், மனவரைபடம்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/39-thottruvikkum-murai/index.html" target="_blank" rel="noopener"><code>39-thottruvikkum-murai/index.html</code></a><br><small>உரை: திரு. மு. திருவிளங்கம், 1971, பக். 83–85</small></td>
+    <td><span class="conf hi">உறுதி</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-30/transcript.md</code></a><br><small>வகுப்பு 30 · 00:42:15 – 01:06:40</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-31/transcript.md</code></a><br><small>வகுப்பு 31 · 00:37:31 – 00:59:46</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>“என் புரிதல்”</td><td>இந்தப் பக்கத்திற்காக எழுதப்பட்ட வாசிப்பு — உதவியாளர் எழுதியது</td><td><span class="conf own">வாசிப்பு</span></td></tr>
+  <tr><td>விதைகள்</td><td>மேலே உள்ள மூலங்களிலிருந்து எழுதப்பட்ட ஒப்புமை</td><td><span class="conf mid">ஒப்புமை</span></td></tr>
+  </tbody></table></div>
+  <footer>சிவன் பிரபஞ்சத்தைத் தோற்றுவிக்கும் முறை · முதற் சூத்திரம் · சிவஞான சித்தியார் சுபக்கம். இந்தப் பக்கம் ஒரு துணை, மாற்று அல்ல.</footer>
+</section></main></body></html>

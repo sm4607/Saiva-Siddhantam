@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>முதல், துணை, நிமித்தம் — பாடல் 38</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@300;400;500;600&family=Noto+Serif+Tamil:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#faf7f2; --bg-deep:#f3ede3; --surface:#fffdf9;
+  --ink:#2b2622; --ink-soft:#5c534a; --dim:#8a7f73;
+  --line:rgba(43,38,34,.13); --line-strong:rgba(43,38,34,.28);
+  --author:#b4441f; --author-dim:#f6e6de;
+  --book:#a9761a; --book-dim:#f7eed9;
+  --guru:#1b5a68; --guru-dim:#e0ecef;
+  --sage:#4f6b1e; --sage-dim:#eaf0dd;
+  --plum:#6b3f5e; --plum-dim:#f0e6ee;
+  --font-body:'Noto Sans Tamil','Latha',system-ui,sans-serif;
+  --font-head:'Noto Serif Tamil','Noto Sans Tamil',serif;
+  --font-mono:'IBM Plex Mono','Noto Sans Tamil',monospace;
+  --maxw:1040px; --radius:10px;
+  --shadow:0 1px 2px rgba(43,38,34,.05);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:var(--font-body);font-size:17px;line-height:1.85;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(900px 420px at 8% -6%,var(--bg-deep),transparent 70%);
+  background-repeat:no-repeat;background-attachment:fixed}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 26px}
+h1,h2,h3,h4{font-family:var(--font-head);margin:0;line-height:1.32;font-weight:600}
+h1{font-size:clamp(1.85rem,4.6vw,2.9rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.3rem,3vw,1.62rem)}
+h3{font-size:1.1rem}
+h4{font-size:1rem}
+p{margin:0 0 1em}
+a{color:var(--author);text-decoration:none}
+a:hover{text-decoration:underline}
+small{font-size:.86em;color:var(--dim)}
+.site-head{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40;
+  background:rgba(250,247,242,.94);backdrop-filter:blur(10px)}
+.site-head .wrap{display:flex;align-items:center;gap:1rem;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--font-head);font-weight:600;font-size:.98rem;color:var(--ink);margin-right:auto}
+.site-head nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.site-head nav a{color:var(--dim);font-size:.87rem;padding:.22rem .5rem;border-radius:6px}
+.site-head nav a:hover{color:var(--ink);background:var(--bg-deep);text-decoration:none}
+.site-head nav a.here{color:var(--ink);background:var(--surface);box-shadow:inset 0 0 0 1px var(--line)}
+.hero{padding:clamp(2rem,4.6vw,3.2rem) 0 1rem;max-width:800px}
+.hero h1{margin:.35rem 0 .85rem}
+.hero .sub{color:var(--ink-soft);font-size:1.02rem;line-height:1.95;margin:0}
+.crumbs{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);
+  margin:1.4rem 0 0;text-transform:uppercase}
+.crumbs span{margin:0 .4rem;opacity:.5}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 0}
+.chip{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.04em;border:1px solid var(--line);
+  background:var(--surface);border-radius:100px;padding:.3rem .75rem;color:var(--ink-soft)}
+.chip a{color:var(--ink-soft)}
+.legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8rem;margin:2rem 0 .5rem}
+@media(max-width:760px){.legend{grid-template-columns:1fr}}
+.voice{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);
+  padding:.95rem 1.05rem;border-top:3px solid var(--line)}
+.voice.v1{border-top-color:var(--author)} .voice.v2{border-top-color:var(--book)} .voice.v3{border-top-color:var(--guru)}
+.voice .vn{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.voice .vt{font-family:var(--font-head);font-weight:600;font-size:.96rem;margin:.25rem 0 .15rem}
+.voice .vd{font-size:.85rem;color:var(--ink-soft);line-height:1.7;margin:0}
+.callout{background:var(--bg-deep);border:1px solid var(--line);border-left:3px solid var(--dim);
+  border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;font-size:.89rem;
+  color:var(--ink-soft);line-height:1.8}
+.callout strong{color:var(--ink)}
+.sec{display:flex;align-items:baseline;gap:.7rem;flex-wrap:wrap;margin:2.4rem 0 .3rem}
+.sec .tagn{font-family:var(--font-mono);font-size:.7rem;letter-spacing:.1em;color:var(--dim);text-transform:uppercase}
+.sec-note{color:var(--dim);font-size:.89rem;margin:.15rem 0 1.1rem;max-width:72ch}
+.verse{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--author);
+  border-radius:var(--radius);padding:1.35rem 1.5rem;margin:0 0 1rem;box-shadow:var(--shadow)}
+.verse p{font-family:var(--font-head);font-size:1.02rem;line-height:2.05;margin:0 0 .1em}
+.verse .vtag{font-family:var(--font-mono);font-size:.66rem;letter-spacing:.1em;color:var(--author);
+  text-transform:uppercase;display:block;margin-bottom:.7rem}
+.artha{color:var(--ink-soft);font-size:.95rem;line-height:1.95;max-width:74ch;margin:1.1rem 0 0}
+.artha b{color:var(--ink);font-weight:600}
+.tree{display:grid;gap:.85rem;margin:0 0 .5rem}
+.branch{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden}
+.branch-head{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.15rem .85rem;
+  border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--book-dim),transparent)}
+.bnum{font-family:var(--font-mono);font-size:.7rem;color:var(--book);border:1px solid var(--book);
+  border-radius:50%;width:1.5rem;height:1.5rem;display:grid;place-items:center;flex:none;margin-top:.15rem}
+.branch-head h4{margin:0 0 .15rem}
+.branch-head .bh-sub{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.nodes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0}
+@media(max-width:700px){.nodes{grid-template-columns:1fr}}
+.node{padding:.75rem 1.15rem;border-bottom:1px solid var(--line);min-width:0}
+.node:nth-child(odd){border-right:1px solid var(--line)}
+@media(max-width:700px){.node:nth-child(odd){border-right:none}}
+.node:last-child,.node:nth-last-child(2):nth-child(odd){border-bottom:none}
+.nk{display:block;font-family:var(--font-head);font-weight:600;font-size:.93rem;color:var(--book);margin-bottom:.12rem}
+.nv{display:block;font-size:.86rem;color:var(--ink-soft);line-height:1.75}
+.gcards{display:grid;gap:.85rem}
+.gcard{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--guru);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);min-width:0}
+.gcard h4{margin:.15rem 0 .45rem}
+.gcard p{font-size:.92rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .55em}
+.gcard p:last-child{margin-bottom:0}
+a.gmeta{font-family:var(--font-mono);font-size:.65rem;letter-spacing:.05em;color:var(--guru);
+  text-transform:uppercase;display:inline-block;margin-bottom:.3rem;border-bottom:1px dotted var(--guru)}
+a.gmeta:hover{text-decoration:none;background:var(--guru-dim)}
+.gcard.quote{border-left-color:var(--sage);background:linear-gradient(180deg,var(--sage-dim),var(--surface) 55%)}
+.gcard.quote a.gmeta{color:var(--sage);border-bottom-color:var(--sage)}
+.pull{font-family:var(--font-head);font-size:.99rem;line-height:1.85;color:var(--ink);margin:.2rem 0 .5rem}
+.pull::before{content:"\201C"} .pull::after{content:"\201D"}
+.meet{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;margin:1rem 0 0}
+@media(max-width:760px){.meet{grid-template-columns:1fr}}
+.mbox{border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;background:var(--surface);min-width:0}
+.mbox.same{border-top:3px solid var(--sage)} .mbox.more{border-top:3px solid var(--guru)}
+.mbox h4{margin:0 0 .55rem;font-size:.92rem}
+.mbox ul{margin:0;padding-left:1.05rem;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.mbox li{margin-bottom:.4rem} .mbox li:last-child{margin-bottom:0}
+.mine{background:var(--bg-deep);border:1px dashed var(--line-strong);border-radius:var(--radius);
+  padding:1rem 1.2rem;margin:1.1rem 0 0}
+.mine .mtag{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--dim);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.mine p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0}
+/* lens */
+.lens{border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);
+  margin:1.2rem 0 0;overflow:hidden;box-shadow:var(--shadow)}
+.lens-head{padding:1.05rem 1.25rem .9rem;background:linear-gradient(180deg,var(--plum-dim),transparent);
+  border-bottom:1px solid var(--line)}
+.lens-head .lh{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;
+  color:var(--plum);text-transform:uppercase;display:block;margin-bottom:.2rem}
+.lens-head h4{font-size:1.05rem;margin:0 0 .2rem}
+.lens-head p{font-size:.84rem;color:var(--ink-soft);margin:0;line-height:1.7}
+.lbody{padding:1.1rem 1.25rem 1.25rem}
+.step{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.85rem;margin:0 0 1.05rem}
+.step:last-of-type{margin-bottom:0}
+.snum{font-family:var(--font-mono);font-size:.66rem;color:var(--plum);border:1px solid var(--line-strong);
+  border-radius:50%;width:1.55rem;height:1.55rem;display:grid;place-items:center;flex:none;margin-top:.2rem}
+.step h5{font-family:var(--font-head);font-size:.93rem;margin:.05rem 0 .3rem;font-weight:600}
+.step p{font-size:.89rem;color:var(--ink-soft);line-height:1.85;margin:0 0 .45em}
+.step p:last-child{margin:0}
+.step em.en{font-style:normal;color:var(--ink);font-weight:500}
+.breaks{background:var(--bg-deep);border-left:3px solid var(--author);border-radius:8px;
+  padding:.8rem 1rem;margin:.9rem 0 0;font-size:.87rem;color:var(--ink-soft);line-height:1.8}
+.breaks b{color:var(--author);font-weight:600;display:block;margin-bottom:.2rem;
+  font-family:var(--font-mono);font-size:.64rem;letter-spacing:.09em;text-transform:uppercase}
+.hypo{border:1px solid var(--plum);border-radius:var(--radius);background:var(--plum-dim);
+  padding:1rem 1.2rem;margin:1.2rem 0 0}
+.hypo .ht{font-family:var(--font-mono);font-size:.64rem;letter-spacing:.1em;color:var(--plum);
+  text-transform:uppercase;display:block;margin-bottom:.35rem}
+.hypo p{font-size:.89rem;line-height:1.85;margin:0 0 .5em;color:var(--ink-soft)}
+.hypo p:last-child{margin:0}
+.tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);margin:.8rem 0 0}
+table{border-collapse:collapse;width:100%;font-size:.84rem;min-width:560px}
+th,td{text-align:left;padding:.6rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.7}
+th{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.07em;text-transform:uppercase;
+  color:var(--dim);background:var(--bg-deep)}
+tbody tr:nth-child(even){background:rgba(43,38,34,.018)}
+tbody tr:last-child td{border-bottom:none}
+td code{font-family:var(--font-mono);font-size:.75rem;background:var(--bg-deep);
+  padding:.1rem .3rem;border-radius:4px;overflow-wrap:anywhere}
+.conf{font-family:var(--font-mono);font-size:.63rem;letter-spacing:.05em;text-transform:uppercase;
+  padding:.12rem .45rem;border-radius:100px;white-space:nowrap;display:inline-block}
+.conf.hi{background:var(--sage-dim);color:var(--sage)}
+.conf.mid{background:var(--book-dim);color:var(--book)}
+.conf.own{background:var(--bg-deep);color:var(--dim);border:1px solid var(--line)}
+footer{margin:3rem 0 0;padding:1.6rem 0 3rem;border-top:1px solid var(--line);
+  color:var(--dim);font-size:.83rem;line-height:1.8}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.branch,.gcard,.lens{animation:fadeUp .45s ease both}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{.site-head{display:none}body{background:#fff;font-size:11pt}
+ .branch,.gcard,.lens,.verse{box-shadow:none}}
+
+details.enblock{margin:1.6rem 0 0;border:1px solid var(--line);border-radius:var(--radius);
+  background:var(--surface);padding:0 1.15rem .2rem}
+details.enblock>summary{cursor:pointer;list-style:none;padding:.85rem 0;
+  font-family:var(--font-mono);font-size:.66rem;letter-spacing:.09em;text-transform:uppercase;
+  color:var(--plum)}
+details.enblock>summary::-webkit-details-marker{display:none}
+details.enblock>summary::before{content:"\25B8  "}
+details.enblock[open]>summary::before{content:"\25BE  "}
+details.enblock[open]{padding-bottom:1rem}
+.enbody{border-top:1px solid var(--line);padding-top:1rem}
+.enbody h5{font-family:var(--font-head);font-size:.95rem;margin:1.1rem 0 .35rem;font-weight:600;color:var(--ink)}
+.enbody h5:first-child{margin-top:0}
+.enbody p{font-size:.9rem;line-height:1.8;color:var(--ink-soft);margin:0 0 .7em}
+.enbody p:last-child{margin-bottom:0}
+.enbody table{min-width:520px}
+.enbody .breaks{margin-top:.7rem}
+
+.seednote{background:var(--bg-deep);border-left:3px solid var(--plum);border-radius:8px;
+  padding:.85rem 1.05rem;font-size:.86rem;line-height:1.85;color:var(--ink-soft);margin:0 0 1rem}
+.seednote strong{color:var(--ink);font-weight:600}
+.seednote a{color:var(--plum);text-decoration:underline;text-decoration-color:rgba(107,63,94,.35)}
+</style></head>
+<body>
+<header class="site-head"><div class="wrap"><span class="brand">சிவஞான சித்தியார் · சுபக்கம்</span>
+<nav><a href="padal-01-vinayaka-vanakkam.html">1</a><a href="padal-02-paraciva-vanakkam.html">2</a><a href="padal-03-nulin-vazhi.html">3</a><a href="padal-04-nutaliya-porul.html">4</a><a href="padal-05-avaiyadakkam-1.html">5</a><a href="padal-06-avaiyadakkam-2.html">6</a><a href="padal-07-muvakai-alavai.html">7</a><a href="padal-08-alavai-ilakkanam.html">8</a><a href="padal-09-naalvakai-kaatchi.html">9</a><a href="padal-10-paakupaadu.html">10</a><a href="padal-11-iyalpu-vaikal.html">11</a><a href="padal-12-indiriya-maanatha.html">12</a><a href="padal-13-thanvedhanai-yoga.html">13</a><a href="padal-14-thanporuttu-anumanam.html">14</a><a href="padal-15-moovagai-pakkam.html">15</a><a href="padal-21-pathi-unmai.html">21</a><a href="padal-22-ulagam-thotra-naasam.html">22</a><a href="padal-23-thotra-naasam-karutha.html">23</a><a href="padal-24-ithuvum-athu.html">24</a><a href="padal-25-ilporul-thondradhu.html">25</a><a href="padal-26-ullathu-thondrum.html">26</a><a href="padal-27-thaan-thondri.html">27</a><a href="padal-28-kaayam-pol.html">28</a><a href="padal-29-orunge-azhiyum.html">29</a><a href="padal-30-kaalam-thunai.html">30</a><a href="padal-31-anukkal-mudhal-aagaa.html">31</a><a href="padal-32-maayai-mudharkaaranam.html">32</a><a href="padal-33-anu-kaariyap-porul.html">33</a><a href="padal-34-maayaikku-pramaanam.html">34</a><a href="padal-35-maayaiyil-odungi.html">35</a><a href="padal-36-prapanjam-niththam.html">36</a><a href="padal-37-karuththaa-vendum.html">37</a><a class="here" href="padal-38-moovagaik-kaaranam.html">38</a><a href="padal-39-thottruvikkum-murai.html">39</a><a href="class-verse-map.html">வரைபடம்</a><a href="#seeds">விதைகள்</a><a href="#sources">ஆதாரம்</a><a href="https://github.com/sm4607/Saiva-Siddhantam" target="_blank" rel="noopener">தொகுப்பு ↗</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="crumbs">முதற் சூத்திரம் <span>/</span> பாடல் 38 <span>/</span> பக். 81–83</p>
+  <h1>மண், திரிகை, குயவன்: மூன்று காரணங்கள்</h1>
+  <p class="sub">இரண்டாமதிகரணத்தின் முதல் பாடல். ஒரு காரியத்துக்கு மூன்று காரணங்கள் — குடத்துக்கு மண், திரிகை, குயவன். உலகுக்கு மாயை மண், சிவசத்தி திரிகை, சிவபெருமான் குயவன்.</p>
+  <div class="chips"><span class="chip">பாடல் 38 · மையம்</span><span class="chip">இரண்டாமதிகரணம் · I.1</span><span class="chip">3 காரணங்கள்</span><span class="chip"><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/38-moovagaik-kaaranam/index.html" target="_blank" rel="noopener">மூலப் பக்கம் ↗</a></span></div>
+</section>
+<section>
+  <div class="legend">
+    <div class="voice v1"><span class="vn">குரல் 1</span><div class="vt">அருணந்தி சிவாச்சாரியார்</div><p class="vd">பாடல். நான்கு அடிகள்.</p></div>
+    <div class="voice v2"><span class="vn">குரல் 2</span><div class="vt">திரு. மு. திருவிளங்கம்</div><p class="vd">உரை. இரண்டாமதிகரணத்தின் தொடக்கம், மூன்று காரணங்கள், மூன்று குறிப்புகள்.</p></div>
+    <div class="voice v3"><span class="vn">குரல் 3</span><div class="vt">கம்பவாரிதி இலங்கை திரு. ஜெயராஜ் அய்யா</div><p class="vd">வகுப்பு 30 · 00:26 – 00:42; வகுப்பு 31 · 00:11 – 00:37. நூலின் அமைப்பு, சக்தி துணைக்காரணம், சந்நிதி மாத்திரம்.</p></div>
+  </div>
+  <div class="callout"><strong>இந்தப் பக்கத்தை நம்பும் முன்.</strong> இந்தப் பக்கத்தின் குரல் 3 வகுப்பு 30 (00:26:41 – 00:42:15), வகுப்பு 31 (00:11:16 – 00:37:01) ஆகியவற்றிலிருந்து. அடி 1, 2-இல் அச்சில் “முதறுணை” என்று உள்ளது (முதல் + துணை); மனவரைபடம் அச்சுப்படியே வைக்கிறது. வகுப்பு 30 · 00:35:20 வரியில் காலத்தைப் பற்றிய ஒரு சொல் எழுத்துவடிவில் சிதைந்துள்ளது; அட்டை அந்தச் சொல்லை மேற்கோள் காட்டவில்லை. வகுப்புக் குறிப்புகள் தானியங்கி எழுத்துவடிவம் (ASR); கலைச்சொற்கள் மட்டும் பகுதியாகத் திருத்தப்பட்டவை — ஒலியோடு ஒப்பிடவில்லை. மாணவர் பகிர்வுகள் அய்யாவின் குரலில் சேர்க்கப்படவில்லை. பாடல் வரிகள் 1971 அச்சுப்படியின் ஸ்கேனோடு ஒப்பிடப்பட்டவை.</div>
+</section>
+<section class="song">
+  <div class="verse"><span class="vtag">குரல் 1 · மூலம்</span>
+    <p>காரிய கார ணங்கள் முதறுணை நிமித்தங் கண்டாம்</p>
+    <p>பாரின்மண் டிரிகை பண்ணு மவன்முத றுணைநி மித்தந்</p>
+    <p>தேரின்மண் மாயை யாகத் திரிகைதன் சத்தி யாக</p>
+    <p>ஆரியன் குலால னாய்நின் றாக்குவ னகில மெல்லாம்.</p>
+  </div>
+  <p class="artha"><b>சுருக்கம்.</b> பிரபஞ்சமாகிய காரியத்துக்கு வேண்டப்படும் காரணங்கள் முதற்காரணம் துணைக்காரணம் நிமித்தகாரணம் என மூன்றும். அவற்றுள்ளே மாயை முதற்காரணமாம். சிவசத்தி துணைக்காரணமாம். சிவபெருமான் நிமித்தகாரணனும்.</p>
+
+  <div class="sec"><span class="tagn">குரல் 2</span><h3>உரையாசிரியரின் மனவரைபடம்</h3></div>
+  <p class="sec-note">பாடல் முதலில் காரணங்களின் பொது வகைப்பாட்டைச் சொல்கிறது, குயவன் உவமையால் விளக்குகிறது, பின் உலகுக்குப் பொருத்துகிறது.</p>
+  <div class="tree"><div class="branch"><div class="branch-head"><span class="bnum">1</span><div><h4>பொது விதி</h4>
+<p class="bh-sub">ஒரு காரியம் நிகழ மூன்று காரணங்கள் வேண்டும்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">காரிய காரணங்கள்</span><span class="nv">ஆறாம் வேற்றுமைத் தொகை (குறிப்பு 1).</span></div><div class="node"><span class="nk">முதல்</span><span class="nv">காரியமாக மாறும் பொருள்.</span></div><div class="node"><span class="nk">துணை</span><span class="nv">செய்பவன் பயன்படுத்தும் கருவி.</span></div><div class="node"><span class="nk">நிமித்தம்</span><span class="nv">அறிவோடு செய்பவன்.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">2</span><div><h4>குயவன் உவமை</h4>
+<p class="bh-sub">பூமியின் கண்ணே காணும் குடம் செய்தல்.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">மண்</span><span class="nv">குடமாக மாறுவது மண்.</span></div><div class="node"><span class="nk">திரிகை</span><span class="nv">குயவனின் சக்கரம்.</span></div><div class="node"><span class="nk">பண்ணுமவன்</span><span class="nv">குடம் முதலியவற்றைச் செய்வோனாகிய குயவன்.</span></div></div></div><div class="branch"><div class="branch-head"><span class="bnum">3</span><div><h4>உலகுக்குப் பொருத்தம்</h4>
+<p class="bh-sub">ஆராயுமிடத்து, உலகத் தோற்றமும் இதே அமைப்பு.</p></div></div>
+<div class="nodes"><div class="node"><span class="nk">மண் மாயையாக</span><span class="nv">மாயை — சுத்தமாயை (குறிப்பு 3).</span></div><div class="node"><span class="nk">திரிகை தன் சத்தியாக</span><span class="nv">சிவசத்தி துணைக்காரணம்.</span></div><div class="node"><span class="nk">ஆரியன் குலாலனாய் நின்று</span><span class="nv">ஆரியன் — சிவபெருமான்; குலாலன் — குயவன்.</span></div><div class="node"><span class="nk">அகிலம் எல்லாம் ஆக்குவன்</span><span class="nv">அகிலமெல்லாம் — சுத்தம், சுத்தாசுத்தம், அசுத்தம் என்னும் காரியப் பிரபஞ்சங்கள் (குறிப்பு 2).</span></div></div></div></div>
+
+  <div class="sec"><span class="tagn">குரல் 3</span><h3>அய்யாவின் வகுப்பு</h3></div>
+  <p class="sec-note">வகுப்பு 30 · 00:29:22 – 00:40:34; வகுப்பு 31 · 00:12:08 – 00:36:37. ஒவ்வொரு அட்டையின் தலைப்பும் அந்த வரியின் இணைப்பு.</p>
+  <div class="gcards"><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L244" target="_blank" rel="noopener">வகுப்பு 30 · 00:29:22</a><h4>நூலின் இரண்டாம் கூறு</h4><p class="pull">38 முதல் 90 வரை என்பது இரண்டாம் கூறு</p><p>பாடல்கள் 21–37 பதி உண்டு என்று நிறுவின; 38 முதல் 90 வரை பதியின் இலக்கணம். “எப்படி இருப்பார்” என்று சொல்லாமல், உலகத்தை அவன் எப்படிக் காரியப்படுத்துகிறான் என்பதன் மூலம் இலக்கணம் சொல்லப்படும் (00:30:07).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L250" target="_blank" rel="noopener">வகுப்பு 30 · 00:30:54</a><h4>பிரித்துத் தருவது உதவி</h4><p class="pull">பிரித்து தருவதே நம்முடைய விளக்கத்திற்கு அது ஒரு பெரிய உதவி</p><p>பதி பிரபஞ்சத்தைக் காரியப்படுத்தும் முறை பாடல்கள் 38–57-இல் இரு பிரிவுகளாகப் பிரிக்கப்பட்டுள்ளது; இப்படிப் பிரித்துத் தருவதே புரிதலுக்குப் பெரிய உதவி என்கிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L266" target="_blank" rel="noopener">வகுப்பு 30 · 00:34:17</a><h4>இறைவன் எந்தக் காரணம்</h4><p class="pull">அவன் முதல் காரணமும் அல்ல துணை காரணம் அல்ல</p><p>இறைவன் உலகுக்கு முதற்காரணமும் அல்ல, துணைக்காரணமும் அல்ல; நிமித்தகாரணம் என்று சொல்லவே இந்தப் பாடல். (எழுத்துவடிவில் “நினைத்த”, “நித்த” = நிமித்த.)</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L274" target="_blank" rel="noopener">வகுப்பு 30 · 00:35:20</a><h4>காலம் அல்ல, சக்தி</h4><p class="pull">உண்மையிலேயே துணைக் காரணம் எது என்றால் சக்தி</p><p>பாடல் 30-இல் காலம் துணைக்காரணம் என்று சொல்லப்பட்டது (00:35:05); உண்மையில் துணைக்காரணம் சக்தி, அது இந்தப் பாடலில் நிறுவப்படுகிறது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L278" target="_blank" rel="noopener">வகுப்பு 30 · 00:36:08</a><h4>தெரிந்ததுதான், சொற்கள் புதிது</h4><p class="pull">இது ஒன்றும் புதிதாக படிப்பதில்லை</p><p>குடம் செய்ய ஒரு குயவன் வேண்டும் என்பது எல்லோருக்கும் தெரிந்தது. மண் முதற்காரணம், குயவன் நிமித்தகாரணம் என்ற சொற்களின் ஊடாக இதை மற்றவர்களுக்கு விளங்கச் சொல்லத் தெரிந்திருக்கவில்லை; இப்போதுதான் அது தெரிகிறது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L282" target="_blank" rel="noopener">வகுப்பு 30 · 00:36:39</a><h4>துணைக்காரணம் எதுவரை</h4><p class="pull">அந்த பொருள் உண்டாகும் வரைக்கும் அதற்கு துணை செய்வது</p><p>முதற்காரணம் உண்டான பொருளோடு எப்போதும் இருக்க வேண்டியது (00:36:28); துணைக்காரணம் பொருள் உண்டாகும் வரைக்கும் மட்டும் துணை செய்வது. வகுப்பு 31-இல் அதையே மீண்டும் சொல்கிறார் (00:12:08, 00:12:15).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L300" target="_blank" rel="noopener">வகுப்பு 30 · 00:39:29</a><h4>சக்தியை ஏன் பிரிக்கிறார்கள்</h4><p class="pull">இறைவன் இறைவனையும் சக்தியையும் பிரிக்கிறார்கள்</p><p>இறைவன் உலகோடு நேரடியாகத் தொடர்பு கொண்டால் அது அவனுடைய நிர்மலத் தன்மைக்கு மாசாகும்; ஆகவே சக்தியைத் துணைக்காரணமாக வைக்கிறார்கள்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md#L306" target="_blank" rel="noopener">வகுப்பு 30 · 00:40:34</a><h4>இங்கே மாயை = சுத்தமாயை</h4><p class="pull">பாட்டிலே வருகிற மாயை என்ற சொல் சுத்தமாய் குறிக்கிறது</p><p>மூன்றாம் குறிப்பு: மூன்று மாயைகள் இருக்கும்போது பாட்டில் வரும் “மாயை” சுத்தமாயையைக் குறிக்கிறது.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L242" target="_blank" rel="noopener">வகுப்பு 31 · 00:20:52</a><h4>பின்னால் சொன்னது வலிமையானது</h4><p class="pull">முதலிலே காலத்தை துணைக் காரணம் என்று சொன்னார்கள்</p><p>நூலின் தொடக்கத்தில் காலம் துணைக்காரணம் என்றார்கள் (00:19:54); பின்னால் சொல்லப்படும் கூற்றுக்கு வலிமை அதிகம் என்பது தர்க்கசாஸ்திர விதி (00:20:12). பத்து மணிக்குப் பசிக்கவில்லை, பன்னிரண்டு மணிக்குப் பசிக்கிறது என்றால் பின்னதே நிற்கும். அதுபோல இப்போது சக்தியே துணைக்காரணம் (00:19:50).</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L256" target="_blank" rel="noopener">வகுப்பு 31 · 00:21:50</a><h4>சந்நிதி மாத்திரம்</h4><p class="pull">சன்னிதானம் மாத்திரையால் நடக்கும்</p><p>இறைவன் தொடக்குறாமல் சக்தியின் ஊடாகச் செய்வார் (00:21:36). எப்படி? சந்நிதி மாத்திரத்தால். ஆசிரியர் வகுப்புக்குள் வந்து அமர்ந்ததும் மாணவர்கள் அமைதியாகிவிடுவது போல (00:22:21) என்கிறார். இதை ஆழமாகச் சிந்தித்தால் சித்தாந்திகளின் பேரறிவு புலனாகும்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L342" target="_blank" rel="noopener">வகுப்பு 31 · 00:32:21</a><h4>சக்தி எனக்குள்ளேயே</h4><p class="pull">என்னுடைய உயிரினுடைய ஒரு பகுதிதான் சக்தி</p><p>சக்தி எங்கே இருந்தது? எனக்குள்ளே இருந்த ஒன்றுதான் (00:32:11). என் உயிரின் ஒரு பகுதியே சக்தி — இறைவனுக்கும் அப்படியே என்று ஒப்பிடுகிறார்.</p></div><div class="gcard quote"><a class="gmeta" href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md#L384" target="_blank" rel="noopener">வகுப்பு 31 · 00:36:37</a><h4>சிந்திக்கத் தகுதியுள்ளவர்களுக்கு</h4><p class="pull">சிந்திக்க தகுதி உள்ளவர்கள் இதை இருந்து சிந்தித்து பாருங்கள்</p><p>பற்றில்லாமல் செயல்படுவது எப்படி என்று இறைவன் தானே செய்து காட்டி, முத்தி நிலையில் நம்மையும் அந்த நிலைக்குக் கொண்டுவருகிறான் என்கிறார். பற்றில்லாமல் செயல்படுவது பற்றி முன்பு படித்ததை இங்கே இணைக்கிறார் (00:34:57).</p></div></div>
+
+  <div class="meet">
+    <div class="mbox same"><h4>இருவரும் சந்திக்கும் இடம்</h4><ul>
+      <li>ஒரு காரியத்துக்கு மூன்று காரணங்கள்: முதல், துணை, நிமித்தம்.</li>
+      <li>குடத்துக்கு: மண், திரிகை, குயவன்.</li>
+      <li>உலகுக்கு: மாயை, சிவசத்தி, சிவபெருமான்.</li>
+    </ul></div>
+    <div class="mbox more"><h4>அய்யா சேர்ப்பது</h4><ul>
+      <li>நூலின் அமைப்பு: 21–37 பதி உண்மை, 38–90 பதி இலக்கணம்.</li>
+      <li>பாடல் 30-இன் “காலம் துணைக்காரணம்” என்பதைத் திருத்தி, பின் சொல்வது வலிமையானது என்ற தர்க்க விதியைச் சொல்கிறார்.</li>
+      <li>சந்நிதி மாத்திரம் — ஆசிரியர் உள்ளே வந்ததும் வகுப்பு அமைதியாவது.</li>
+      <li>சக்தி உயிரின் ஒரு பகுதி; பற்றில்லாத செயல்.</li>
+    </ul></div>
+  </div>
+
+  <div class="mine"><span class="mtag">என் புரிதல் · உதவியாளர் எழுதியது</span>
+    <p>பாடல் 30-இல் காலம் துணைக்காரணமாக வைக்கப்பட்டது; இங்கே சக்தி. அய்யா இதை முரணாகக் காட்டவில்லை, ஒரு படிமுறையாகக் காட்டுகிறார் — பின் சொன்னது முன் சொன்னதைச் செம்மைப்படுத்துகிறது. சந்நிதி உதாரணம் இந்தப் பாடலின் நுட்பமான கேள்விக்கு விடை: தொடாமல் செய்வது எப்படி? இருப்பதாலேயே மாற்றம் நிகழ்கிறது. வகுப்பு 30 பற்றிய உங்கள் குறிப்பு “35 தத்துவங்கள்” என்கிறது — இது உங்கள் முந்தைய கல்வியிலிருந்து வந்த சொல்; அய்யா அந்த எண்ணைச் சொல்லவில்லை, ஆனால் பொருளில் அதையே விரிக்கிறார். பிரகிருதியில் இருபத்துநான்கு, அசுத்தமாயையில் ஐந்து, மேலே சுத்தமாயையில் நாதம் முதலியவை என்ற அந்த விளக்கம் பாடல் 39-இன் போது வருவதால், அட்டை பாடல் 39-இன் பக்கத்தில் உள்ளது. இது உதவியாளரின் வாசிப்பு — நூலின் கூற்று அல்ல.</p></div>
+
+  <div class="sec" id="seeds"><span class="tagn">விதைகள் · Seeds</span><h3>இந்தப் பாடலின் வடிவம் இன்று எங்கே தெரிகிறது</h3></div>
+  <p class="seednote"><strong>இது ஒரு விதை — ஒரு கண்டுபிடிப்பு அல்ல.</strong> இங்கே சொல்வது ஒரு கட்டமைப்பு ஒற்றுமை மட்டுமே; நூலின் கூற்று அல்ல, பரிந்துரையும் அல்ல.</p>
+
+  <div class="lens" id="seed-38b"><div class="lens-head"><span class="lh">விதை 38B · Seed</span>
+    <h4>வணிகம் — மூன்று காரணங்கள், மூன்று பொறுப்புகள்</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒரு AI தயாரிப்புக்கு: தரவு முதற்காரணம் (முடிவில் உள்ளே இருப்பது), தளமும் கருவிகளும் துணைக்காரணம் (கட்டும் வரை தேவை), தயாரிப்பின் உரிமையாளர் நிமித்தகாரணம் (முடிவெடுப்பவர்).</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">ஒவ்வொரு திட்ட ஆவணத்திலும் மூன்றையும் தனித்தனியாகப் பெயரிடு. “கருவி மாறினால் தயாரிப்பு மாற வேண்டுமா?” — துணைக்காரணம் மாறலாம், முதற்காரணம் மாறக்கூடாது.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        பாடலின் நிமித்தகாரணன் தொடாமல், சந்நிதியாலேயே செய்கிறான்; ஒரு உரிமையாளர் அப்படிச் செய்வதில்லை — அவருடைய நேரடி முடிவுகள் தேவை. மேலும் தயாரிப்பில் தரவு “என்றும் உள்ளே” இருப்பதில்லை; அதுவும் மாறுகிறது.</div>
+    </div></div>
+
+  <div class="lens" id="seed-38s"><div class="lens-head"><span class="lh">விதை 38S · Seed</span>
+    <h4>அறிவியல் — வினையூக்கி</h4><p>சுருக்கமாக, ஒரு கருத்து மட்டும்.</p></div>
+    <div class="lbody">
+      <p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">வேதியியலில் வினையூக்கி ஒரு வினையை நடத்துகிறது, ஆனால் வினையின் முடிவில் தான் மாறாமல் வெளியே நிற்கிறது; விளைபொருளின் பகுதியாக ஆவதில்லை. இது துணைக்காரணத்தின் வரையறைக்கு நெருக்கமானது: பொருள் உண்டாகும் வரை மட்டும் துணை.</p><p style="font-size:.9rem;color:var(--ink-soft);line-height:1.9">அய்யாவின் சந்நிதி உதாரணமும் இதை நினைவூட்டுகிறது: இருப்பதால் மாற்றம்.</p>
+      <div class="breaks"><b>ஒப்புமை உடையும் இடம்</b>
+        வினையூக்கி உண்மையில் வினையில் பங்கேற்று மீண்டும் வெளிவருகிறது — தொடாமல் செய்வதில்லை. மேலும் வினையூக்கிக்கு அறிவோ நோக்கமோ இல்லை; பாடலின் சக்தி இறைவனின் அருள்.</div>
+    </div></div>
+
+  <details class="enblock"><summary>English version — the two seeds</summary><div class="enbody">
+  <p><em>Each of these is a seed: a structural echo, not a recommendation.</em></p>
+  <h5>Seed 38B — Business: three causes, three responsibilities</h5>
+  <p>For an AI product: the data is the material cause (it is inside the result), the platform and tools are the auxiliary cause (needed until it is built), and the product owner is the efficient cause (the one who decides).</p>
+  <p>Name all three separately in every project document. “If the tool changes, must the product change?” — the auxiliary cause may change; the material cause must not.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  The verse’s efficient cause acts without touching, by presence alone; an owner does not — their direct decisions are needed. And in a product the data is not “always inside”; it changes too.</div>
+  <h5>Seed 38S — Science: the catalyst</h5>
+  <p>In chemistry a catalyst drives a reaction but stands outside it unchanged at the end; it does not become part of the product. This is close to the definition of the auxiliary cause: help only until the thing is made.</p>
+  <p>The Guru’s presence example echoes it: change happens because something is there.</p>
+  <div class="breaks"><b>Where the analogy breaks</b>
+  A catalyst actually takes part in the reaction and comes out again — it does not act without touching. And a catalyst has no knowledge or purpose; the verse’s Śakti is the Lord’s grace.</div>
+  </div></details>
+
+  <div class="sec" id="sources"><span class="tagn">ஆதாரம்</span><h3>எங்கிருந்து வந்தது, எவ்வளவு நம்பலாம்</h3></div>
+  <div class="tblwrap"><table>
+  <thead><tr><th>பகுதி</th><th>மூலம்</th><th>நிலை</th></tr></thead><tbody>
+  <tr><td>பாடல் வரிகள், பொருள், மனவரைபடம்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/38-moovagaik-kaaranam/index.html" target="_blank" rel="noopener"><code>38-moovagaik-kaaranam/index.html</code></a><br><small>உரை: திரு. மு. திருவிளங்கம், 1971, பக். 81–83</small></td>
+    <td><span class="conf hi">உறுதி</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-30/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-30/transcript.md</code></a><br><small>வகுப்பு 30 · 00:26:41 – 00:42:15</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>குரல் 3 — அட்டைகள்</td>
+    <td><a href="https://github.com/sm4607/Saiva-Siddhantam/blob/main/Gnanam%20Maragam/Book3-Sivagnana-Siddhiyar-Supakkam/recordings/siddhiyar-class-31/transcript.md" target="_blank" rel="noopener"><code>recordings/siddhiyar-class-31/transcript.md</code></a><br><small>வகுப்பு 31 · 00:11:16 – 00:37:01</small></td>
+    <td><span class="conf mid">ASR · கலைச்சொல் திருத்தம்</span></td></tr>
+  <tr><td>“என் புரிதல்”</td><td>இந்தப் பக்கத்திற்காக எழுதப்பட்ட வாசிப்பு — உதவியாளர் எழுதியது</td><td><span class="conf own">வாசிப்பு</span></td></tr>
+  <tr><td>விதைகள்</td><td>மேலே உள்ள மூலங்களிலிருந்து எழுதப்பட்ட ஒப்புமை</td><td><span class="conf mid">ஒப்புமை</span></td></tr>
+  </tbody></table></div>
+  <footer>முதல், துணை, நிமித்தம் · முதற் சூத்திரம் · சிவஞான சித்தியார் சுபக்கம். இந்தப் பக்கம் ஒரு துணை, மாற்று அல்ல.</footer>
+</section></main></body></html>
