@@ -89,7 +89,7 @@ This repository is public, so business proposals and firm details stay out of it
 | 1 | Mind maps for songs 1–15 and 21–39 · 230 words in the master list, 229 confirmed | Song 16 and songs 40 onward, as classes reach them |
 | 2 | Classes 1–31 corrected for key terms and mapped; classes 24–31 came in processed with Sarvam.ai | Class 32 onward |
 | 3 | Pages for songs 1–15 and 21–28; every pull quote is an exact substring of its cited line | Songs 29–39 (classes 26–31) |
-| 4 | 24 seeds · three private business notes, the third from seed 8B | Seeds from the class 26–27 notes · your own seed picks |
+| 4 | 24 seeds · four private business notes, the fourth from the class 26–27 notes | Your own seed picks |
 
 Open items:
 
